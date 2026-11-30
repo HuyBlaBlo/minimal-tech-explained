@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Claude Code Instructions
 
 Follow [`AGENTS.md`](AGENTS.md) as the primary coding and review standard for this project. Do not duplicate or override its rules here.
