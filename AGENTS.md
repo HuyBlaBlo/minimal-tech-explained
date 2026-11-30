@@ -22,6 +22,7 @@ Maintain a reusable **React + TypeScript + Remotion** production system for 3–
 ## Implementation rules
 
 - **Work on the requested scope only.** Implement one clearly defined component, scene, or change at a time.
+- **Do not edit `content/templates/` directly.** Templates are master references; all episode work must be done inside `content/<episode-id>/`.
 - Reuse existing code in `src/theme/`, `src/components/`, and `src/compositions/` whenever possible.
 - Use TypeScript with well-defined props and predictable component behavior. Avoid unnecessary abstractions and dependencies.
 - Keep design tokens centralized; do not duplicate colors, font settings, spacing, or animation presets in individual components.
@@ -45,8 +46,9 @@ Maintain a reusable **React + TypeScript + Remotion** production system for 3–
 - Keep each episode's research, script, storyboard, metadata, voice, and assets under `content/<episode-id>/`.
 - Write **narration and public-facing video copy in English**. User-facing workflow documentation may be in Vietnamese.
 - Review research and script before implementing visuals. Follow the approved storyboard scene by scene.
+- Recorded voice-over is the primary timing reference. Implement visual structures first, but only finalize scene durations and animation cues after actual narration audio has been measured.
 - Keep original media and editing assets separate from generated renders. Place files needed by Remotion's `staticFile()` in `public/`.
-- Choose a clear audio-finishing workflow (Remotion or an external editor) and avoid embedding the same voice-over twice.
+- Choose a clear audio-finishing workflow (Remotion or an external editor like Kdenlive) and avoid embedding the same voice-over twice.
 
 ## Validation and handoff
 

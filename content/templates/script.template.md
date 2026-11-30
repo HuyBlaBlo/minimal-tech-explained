@@ -1,8 +1,8 @@
 # English Narration Script — [Video Topic]
 
 - **Episode ID:** [NNN-topic]
-- **Target duration:** 3–5 minutes (verify using recorded narration)
-- **Initial draft length:** approximately 350–500 words, adjustable for actual pacing
+- **Target duration:** 3–5 minutes (verify strictly using recorded narration)
+- **Initial draft length:** approximately 400–650 words (based on 130 WPM technical pacing with visual pauses)
 - **Audience:** Beginner software developers
 - **Research file:** `content/[NNN-topic]/research.md`
 - **Status:** Draft / Fact-checked / Approved / Recorded

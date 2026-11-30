@@ -1,72 +1,98 @@
 # Hướng dẫn tài nguyên, thu âm và phụ đề
 
-## 1. Lưu file ở đâu?
+## 1. Vị trí lưu trữ file media
 
-| Loại | Vị trí đề xuất |
-|---|---|
-| Research, script, storyboard | `content/NNN-topic/` |
-| WAV gốc và bản xử lý | `content/NNN-topic/voice/` |
-| SVG, ảnh, SFX riêng của tập | `content/NNN-topic/assets/` |
-| Asset cần đọc bằng `staticFile()` | `public/episodes/NNN-topic/` |
-| Nhạc / SFX dùng chung | `public/music/`, `public/sounds/` |
-| File xuất | `out/` |
+Để đảm bảo tính tổ chức và hiệu năng khi render bằng Remotion, phân định rõ ràng giữa **tài nguyên nguồn** và **tài nguyên phục vụ render**:
 
-Giữ **bản gốc** riêng với file dùng trong render. `staticFile()` chỉ tìm asset trong `public/`; không trỏ trực tiếp vào `content/` bằng đường dẫn tùy ý.
+| Loại tài nguyên | Vị trí lưu trữ | Mục đích |
+|---|---|---|
+| Kịch bản, research, storyboard, checklist | `content/NNN-topic/` | Hồ sơ sản xuất Markdown |
+| WAV gốc và file xử lý Audacity | `content/NNN-topic/voice/` | Lưu trữ file âm thanh gốc chất lượng cao |
+| SVG, vector, icon, diagram thô riêng của tập | `content/NNN-topic/assets/` | Asset nguồn chưa qua xử lý bundle |
+| Voice phục vụ render Remotion (`staticFile`) | `public/episodes/NNN-topic/voice/` | File WAV nén/sạch để Remotion đọc |
+| Nhạc nền dùng chung | `public/music/` | Các bài nhạc nền có bản quyền |
+| Hiệu ứng âm thanh (SFX) dùng chung | `public/sounds/` | Tiếng click, pop, packet, warning |
+| Video thành phẩm đã render | `out/` | File MP4 xuất bản (không commit lên Git) |
 
-## 2. Thu voice-over
+> **Nguyên tắc cốt lõi:** Hàm `staticFile()` của Remotion chỉ có thể truy cập các tệp nằm trong thư mục `public/`. Không cố gắng truyền đường dẫn tương đối trỏ ngược vào thư mục `content/`. File gốc trong `content/` đóng vai trò là backup an toàn.
 
-1. Chốt script trước khi thu chính thức.
-2. Chọn phòng yên tĩnh, micro cách miệng khoảng 15–20cm, tránh hơi thổi thẳng vào mic.
-3. Ghi 10 giây thử và nghe lại bằng tai nghe.
-4. Audacity: thu **48 kHz, mono** và xuất **WAV**.
-5. Thu từng đoạn theo scene để dễ thay thế câu đọc lỗi.
-6. Cắt lỗi, giảm nhiễu nhẹ nếu cần, compression/normalize vừa phải; đừng xử lý quá mạnh làm méo giọng.
-7. Giữ bản ghi gốc và đo thời lượng cuối của từng đoạn để cập nhật storyboard.
+## 2. Quy trình thu âm và xử lý voice-over (Audacity)
 
-Ví dụ:
+Kịch bản quyết định nội dung, nhưng bản thu âm thực tế mới là thước đo căn chỉnh khung hình (timing reference).
 
-```text
-content/001-load-balancer/voice/
-├── 01_hook.wav
-├── 02_problem.wav
-├── 03_explanation.wav
-├── 04_flow.wav
-├── 05_tradeoffs.wav
-└── 06_summary.wav
-```
+### Thiết lập phòng thu và Audacity
+1. Chốt và duyệt `script.md` trước khi bấm máy thu âm chính thức.
+2. Phòng thu yên tĩnh, micro cách miệng khoảng 15–20cm, dùng pop-filter để hạn chế tiếng bật hơi (plosives).
+3. Thiết lập thông số dự án trong Audacity:
+   - **Sample Rate:** `48000 Hz` (48 kHz).
+   - **Channels:** `1 (Mono)` — giúp âm lượng tập trung và file nhẹ, đồng đều ở hai tai nghe.
+4. Thu từng đoạn riêng biệt tương ứng với từng scene (ví dụ: `01_hook.wav`, `02_problem.wav`,...). Cách này giúp khi cần đọc lại một câu sai, ta chỉ cần thu lại đúng scene đó mà không làm hỏng timing của cả video.
 
-## 3. Ghép voice, nhạc và SFX
+### Chuỗi xử lý âm thanh chuẩn (DSP Chain)
+1. **Noise Reduction:** Bôi đen 1–2 giây tạp âm phòng trống để lấy Noise Profile. Áp dụng Noise Reduction nhẹ: `6–9 dB`, `Sensitivity: 6`, `Frequency smoothing: 3`. Không khử quá mạnh gây méo giọng (robotic sound).
+2. **High-pass filter / Low Roll-off:** Cắt tần số thấp dưới 80 Hz để loại bỏ tiếng rung bàn hoặc ù gió điều hòa.
+3. **Compressor:** Cân bằng khoảng cách âm lượng giữa từ nói nhỏ và từ nhấn mạnh (Threshold `-18 dB`, Ratio `2.5:1`, Attack `20ms`, Release `100ms`).
+4. **Loudness Normalization:** Đưa mức âm lượng trung bình về chuẩn YouTube: **-14 LUFS** (dung sai $\pm 1$ LUFS, True Peak không quá `-1.0 dB`).
+5. **Cắt tỉa (Trimming):** Xóa các khoảng im lặng chết ở đầu và cuối file, giữ lại 0.2 giây tự nhiên.
+6. **Xuất file:** Export sang **WAV (Microsoft) signed 16-bit PCM, 48000 Hz**.
 
-**Phương án Remotion:** copy WAV dùng để xuất qua `public/episodes/NNN-topic/voice/`, sử dụng `staticFile()` và các component audio trong timeline. Phù hợp với sản xuất tự động bằng code.
+## 3. Chuyển đổi thời lượng voice sang Frame (30 FPS)
 
-**Phương án Kdenlive:** render hình từ Remotion, import video và voice sang Kdenlive. Gợi ý track `V1` animation, `A1` voice, `A2` nhạc nền, `A3` SFX. Phù hợp với việc căn waveform và chỉnh sửa trực quan.
+Tại tốc độ khung hình chuẩn của kênh (**30 FPS**):
+$$\text{Số frames} = \text{round}(\text{Thời lượng tính bằng giây} \times 30)$$
 
-- Chọn **một** nguồn phát voice cho MP4 cuối; không phát trùng ở cả Remotion và Kdenlive.
-- Voice luôn phải rõ hơn music. Chỉ dùng SFX khi nó làm rõ request, warning, failure hoặc chuyển đoạn.
-- Kiểm âm lượng trên tai nghe, loa laptop và điện thoại; tránh clipping, im lặng bất thường và chênh lệch âm lượng giữa các đoạn.
+- Ví dụ: File `01_hook.wav` dài `12.4` giây $\to$ Số frame $= \text{round}(12.4 \times 30) = 372$ frames. Ta thường làm tròn lên `380` hoặc `390` frames để có khoảng đệm 0.5 giây cho chuyển cảnh mượt mà.
+- Xác định rõ các mốc hành động (narration cues): Nghe trong Audacity thấy từ khóa xuất hiện ở giây thứ `3.2` $\to$ Frame hành động $= \text{round}(3.2 \times 30) = 96$ (local frame của scene).
 
-## 4. Phụ đề
+### Cách xử lý khi thu âm lại một câu (Re-recording)
+Nếu phát hiện một câu đọc sai và phải thu âm lại:
+1. Chỉ ghi âm và xuất lại đúng file WAV của scene bị lỗi.
+2. Đo lại độ dài WAV mới trong Audacity và cập nhật lại `durationInFrames` của riêng scene đó.
+3. Nhờ kiến trúc Remotion sử dụng `<Series>` hoặc sequence theo biến độ dài, các scene phía sau sẽ tự động trôi theo thời lượng mới mà **không bị xô lệch bất kỳ animation cue nội bộ nào**.
 
-1. Tạo SRT từ audio cuối bằng Faster-Whisper hoặc nhập thủ công.
-2. Đối chiếu với script và sửa lỗi thuật ngữ chuyên môn.
-3. Kiểm timecode, dấu câu, độ dài từng cue và sự đồng bộ.
-4. Lưu `content/NNN-topic/NNN-topic.srt`.
-5. Chọn **upload subtitle rời** lên YouTube hoặc **burn-in** vào video; không để hai lớp phụ đề trùng nhau.
+## 4. Hai phương án hoàn thiện âm thanh (Audio Finishing Workflows)
 
-## 5. Bản quyền và giấy phép
+Để tránh hiện tượng chèn âm thanh hai lần (duplicate audio) dẫn đến vang, vọng hoặc lệch tiếng, hãy chọn **duy nhất một phương án**:
 
-- Ưu tiên hình sơ đồ do mình tự tạo trong Remotion.
-- Font Inter và JetBrains Mono được load từ `@remotion/google-fonts`; cần tuân thủ giấy phép font khi phân phối.
-- Music/SFX: ưu tiên YouTube Audio Library hoặc nguồn cho phép sử dụng thương mại và có điều kiện ghi công rõ ràng.
-- Tránh tải lại nhạc/ảnh/video của người khác khi không có quyền sử dụng.
-- Với mỗi tài nguyên bên ngoài, ghi **tên file, nguồn, người tạo, license, quyền sử dụng thương mại, yêu cầu credit** vào `assets-license.md`.
-- Không suy đoán giấy phép chỉ từ việc asset được tải xuống miễn phí.
+### Phương án A: Trực tiếp trong Remotion (Khuyến nghị cho tự động hóa)
+- Copy toàn bộ WAV đã đo đạc vào `public/episodes/NNN-topic/voice/`.
+- Nhạc nền đặt trong `public/music/`, SFX đặt trong `public/sounds/`.
+- Sử dụng thẻ `<Audio>` của Remotion:
+  ```tsx
+  import { Audio, staticFile } from "remotion";
 
-## 6. Trước khi xuất bản
+  // Voice narration: 100% volume
+  <Audio src={staticFile("episodes/001-load-balancer/voice/01_hook.wav")} volume={1.0} />
 
-- [ ] Voice không rè, méo hoặc clipping.
-- [ ] Lời nói khớp hình ảnh và không bị cắt cuối scene.
-- [ ] Music/SFX không che voice.
-- [ ] SRT đã đối chiếu với audio cuối.
-- [ ] Mọi tài nguyên có quyền sử dụng phù hợp, lưu đủ attribution nếu cần.
-- [ ] Đã xem và nghe toàn bộ MP4 cuối.
+  // Background music: hạ nhỏ âm lượng (-22dB đến -26dB, tương đương 0.05 - 0.08)
+  <Audio src={staticFile("music/calm-tech-ambient.mp3")} volume={0.06} loop />
+  ```
+- File render xuất ra từ Remotion là bản hoàn chỉnh có đầy đủ âm thanh.
+
+### Phương án B: Hậu kỳ bằng Kdenlive (Cho kiểm soát waveform trực quan)
+- Trong Remotion, **không chèn audio** (hoặc chỉ chèn để preview căn frame, sau đó tắt trước khi render).
+- Chạy lệnh render xuất video animation câm: `out/NNN-topic-animation.mp4`.
+- Mở Kdenlive, thiết lập Project Profile: **1080p 30 FPS**.
+- Sắp xếp các track:
+  - `V1`: Video animation từ Remotion.
+  - `A1`: Voice narration (các file WAV theo thứ tự).
+  - `A2`: Background music (có bộ lọc Gain/Volume tự động ducking khi có giọng đọc).
+  - `A3`: Sound effects (SFX).
+- Xuất file cuối từ Kdenlive: định dạng **MP4 H.264 / AAC 320kbps**.
+
+## 5. Tạo và hiệu đính phụ đề (Subtitles)
+
+1. **Sinh phụ đề tự động:** Dùng file âm thanh tổng hợp chạy qua Faster-Whisper, WhisperX hoặc Subtitle Edit để sinh file `.srt`.
+2. **Hiệu đính chính tả chuyên ngành:** Whisper thường nhận diện sai các thuật ngữ kỹ thuật viết tắt. Cần rà soát và sửa thủ công:
+   - Viết hoa đúng chuẩn: *Kubernetes, NGINX, HAProxy, Envoy, Redis, PostgreSQL, gRPC, WebSocket, TCP/IP, Round Robin, Least Connections*.
+3. **Căn chỉnh nhịp hiển thị:** Mỗi dòng phụ đề không nên dài quá 35–40 ký tự; chia câu tự nhiên theo hơi thở.
+4. **Lựa chọn phân phối:**
+   - **Upload phụ đề rời (Closed Captions - khuyến nghị):** Tải file `.srt` lên YouTube Studio. Giúp video chuyên nghiệp, người xem có thể bật/tắt và hỗ trợ SEO tìm kiếm trên YouTube.
+   - **Burn-in subtitle (Phụ đề gắn chết vào video):** Chỉ dùng nếu muốn định dạng chữ nghệ thuật trong Remotion. Tuyệt đối không bật cả burn-in lẫn phụ đề rời của YouTube cùng lúc để tránh che khuất màn hình.
+
+## 6. Quản lý giấy phép và bản quyền (Licensing)
+
+- Ưu tiên tối đa các sơ đồ hệ thống tự vẽ bằng code component SVG trong Remotion.
+- **Font chữ:** Inter và JetBrains Mono được nhúng thông qua `@remotion/google-fonts` (giấy phép mã nguồn mở OFL - Open Font License).
+- **Nhạc nền & SFX:** Chỉ lấy từ **YouTube Audio Library** hoặc các thư viện bản quyền thương mại rõ ràng (Pixabay, FreePD...).
+- Ghi chép đầy đủ vào `content/NNN-topic/assets-license.md`: Tên file, nguồn gốc, tác giả, loại giấy phép, điều kiện thương mại và yêu cầu ghi công (attribution).
