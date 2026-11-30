@@ -5,10 +5,15 @@ Follow [`AGENTS.md`](AGENTS.md) as the primary coding and review standard for th
 ## Project context
 
 - Stack: React, TypeScript, and Remotion.
-- Purpose: reusable, English-language technical explainer videos (1920 × 1080, 30 FPS).
-- Visual rules: `docs/STYLE_GUIDE.md` and `docs/ANIMATION_GUIDE.md`.
+- Purpose: reusable, English-language technical explainer videos (1920 × 1080, 30 FPS, 16:9).
+- Visual and animation rules: `docs/STYLE_GUIDE.md` and `docs/ANIMATION_GUIDE.md`.
 - Episode process: `docs/WORKFLOW.md` and `docs/VIDEO_PRODUCTION_STEP_BY_STEP.md`.
-- Existing code and component APIs are authoritative; inspect them before proposing changes.
+- Existing code and component APIs in `src/` are authoritative; inspect them before proposing changes.
+
+## Claude Chat vs Claude Code role separation
+
+- **Claude Chat (Web / Desktop):** Use for ideation, technical research synthesis, fact-checking sources, drafting/refining the English narration script, pronunciation guides, and reviewing the storyboard.
+- **Claude Code (CLI):** Use strictly for codebase execution: project scaffolding, implementing or updating React/Remotion components and compositions, running linter checks, and diagnosing build/render issues.
 
 ## Remotion skills
 

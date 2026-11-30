@@ -6,7 +6,7 @@ Use this guide for all compositions, scenes, diagrams, titles, UI panels and thu
 
 - Production canvas: **1920 × 1080**, **30 FPS**, **16:9**.
 - Safe margins: **80px horizontal** and **60px vertical**, as defined by `LAYOUT.safeZone` in `src/theme/layout.ts`.
-- Maintain consistent visual alignment and gaps. Keep labels, nodes, packets and arrowheads inside their containers.
+- Maintain consistent visual alignment and gaps. Keep labels, nodes, packets and arrowheads inside their containers and safe zones.
 - Prefer left-to-right layouts for request flows; use top-to-bottom layouts for hierarchy or secondary paths.
 - Empty space is useful for focus, but avoid large unexplained dead zones in final video scenes.
 
@@ -42,7 +42,7 @@ Use `SEMANTIC_COLORS` for borders, node types, status indicators, connections an
 
 ## Components and diagrams
 
-- Reuse existing `SceneTitle`, `Label`, `InfoCard`, `Badge`, `CodePanel`, node, connection, packet and effect components.
+- Reuse existing `SceneTitle`, `Label`, `InfoCard`, `Badge`, `CodePanel`, node, connection, packet and effect components located in `src/components/`.
 - Diagram nodes: dark rounded card, semantic border, recognizable icon, short title, optional secondary line.
 - Keep connections attached to **node boundaries**, not through the centers of nodes or text.
 - Arrowheads should clearly indicate request versus response direction. Labels must not cover paths or moving packets.

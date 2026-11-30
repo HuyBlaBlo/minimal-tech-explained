@@ -4,53 +4,36 @@
 
 - **Format:** Faceless English-language educational videos using original diagrams and motion graphics.
 - **Topics:** System Design, Backend Engineering, Networking, Databases, Distributed Systems and Cloud Computing.
-- **Audience:** Software engineering students, beginner/junior developers and curious developers learning how systems work.
-- **Target length:** 3–5 minutes per video; confirm the actual duration against recorded narration.
+- **Audience:** Software engineering students, beginner/junior developers and curious developers learning how production systems work.
+- **Target length:** 3–5 minutes per video; confirm the actual duration against recorded narration (typically 400–650 spoken words).
 - **Output:** 1920 × 1080, 16:9, 30 FPS.
-- **Tone:** Clear, calm, practical and accurate. No filler, exaggerated claims or unnecessary jargon.
+- **Tone:** Clear, calm, practical and accurate. No filler, clickbait, exaggerated claims or unnecessary buzzwords.
 
 ## Content pillars
 
-| Pillar | Examples |
+| Pillar | Focus Areas & Topic Examples |
 |---|---|
-| System Design | Load balancing, caching, rate limiting, high availability |
-| Backend | API gateways, message queues, service communication |
-| Networking | DNS, HTTP, TCP, TLS, WebSockets |
-| Databases | Indexes, replication, transactions, isolation |
-| Distributed Systems | Consistency, failure handling, partitioning |
-| Cloud | Containers, basic infrastructure, observability |
+| **System Design** | Load balancing, caching strategies, rate limiting, high availability, message queues |
+| **Backend Engineering** | API gateways, asynchronous job workers, service-to-service communication, RPC |
+| **Networking** | DNS resolution, HTTP/1.1 vs HTTP/2 vs HTTP/3, TCP handshakes, TLS termination, WebSockets |
+| **Databases** | B-Tree indexing, write-ahead logging, replication lag, ACID transactions, isolation levels |
+| **Distributed Systems** | CAP theorem in practice, consensus basics, failure detection, partitioning, idempotency |
+| **Cloud Computing** | Containerization fundamentals, reverse proxies, ingress controllers, basic observability |
 
 ## Narrative structure
 
-Each video answers **one central question** and leaves viewers with **two or three key takeaways**.
+Each video answers **one central technical question** and leaves viewers with **two or three key actionable takeaways**.
 
-1. **Hook:** Show an interesting problem or practical question.
-2. **Problem:** Explain why the simplest approach has a limitation.
-3. **Mechanism:** Introduce the solution using a clear technical diagram.
-4. **Request flow:** Show what happens step by step, including the response where relevant.
-5. **Trade-offs:** Explain one important limitation or failure case.
-6. **Takeaway:** Summarize the system in plain English.
+1. **Hook (0:00–0:30):** Show an interesting problem, outage scenario, or practical engineering challenge.
+2. **Problem (0:30–1:00):** Explain why the simplest/naive approach fails under load or scale.
+3. **Core Mechanism (1:00–2:30):** Introduce the architectural solution step by step using clear system diagrams.
+4. **Step-by-Step Flow (2:30–3:30):** Trace a complete request through the system, including the return response path.
+5. **Trade-offs / Failure (3:30–4:30):** Explain one crucial limitation, edge case, failure mode, or trade-off (e.g. latency vs consistency).
+6. **Summary & Takeaways (4:30–5:00):** Recap the main mechanism and state 2–3 actionable lessons.
 
-Combine or split scenes as needed. Do not force six scenes when a topic is clearer with fewer.
+## Editorial and visual standards
 
-## Writing rules
-
-- Prefer short, natural English sentences and concrete examples.
-- Explain a new technical term the first time it appears.
-- Use an initial **350–500-word script** as a planning guideline, not a strict duration guarantee. Adjust the script and pauses after a voice test.
-- Base important technical claims on verifiable documentation (official docs, RFCs or reliable engineering sources).
-- Distinguish general principles from product-specific implementations.
-- Do not invent benchmarks, percentages, failure rates or quotes.
-- Use fictional service names, IP addresses and metrics as clearly illustrative examples, never as real-world evidence.
-
-## Visual storytelling rules
-
-- Prefer one clear diagram over a dense slide full of text.
-- Make arrows, packet movement, labels and failure states technically meaningful.
-- Introduce information progressively; do not animate everything simultaneously.
-- Optimize readability for phones, not only a full-size desktop preview.
-- Follow [STYLE_GUIDE.md](STYLE_GUIDE.md) and [ANIMATION_GUIDE.md](ANIMATION_GUIDE.md).
-
-## Quality standard
-
-A video is ready when a beginner can explain the main mechanism after watching, the technical facts have been checked, the English narration is understandable, the motion matches the narration, and the final exported video has passed QA.
+- **Technical accuracy is non-negotiable:** Every architecture claim must be backed by official documentation or RFCs. Never fabricate benchmark numbers.
+- **Sync visuals strictly with speech:** The diagram elements (nodes, arrows, packets) appear only as the narration mentions them.
+- **Restrained motion:** Animations exist solely to explain data flow or state changes, never for purely decorative distraction.
+- **Safe margins and contrast:** Ensure all text remains legible when downscaled to mobile screens.

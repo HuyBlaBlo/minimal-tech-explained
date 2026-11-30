@@ -1,123 +1,120 @@
 # Minimal Tech Explainer
 
-Project **React + TypeScript + Remotion** dùng chung để sản xuất video YouTube **faceless bằng tiếng Anh** về System Design, Backend, Networking, Databases và Cloud Computing.
+Project **React + TypeScript + Remotion** dùng chung để sản xuất chuỗi video YouTube **faceless bằng tiếng Anh** về System Design, Backend, Networking, Databases, Distributed Systems và Cloud Computing.
 
-- **Định dạng:** 1920 × 1080, 30 FPS, 16:9.
-- **Thời lượng mục tiêu:** 3–5 phút/video.
-- **Phong cách:** Dark minimalist, sơ đồ hệ thống và motion graphics.
-- **Nguyên tắc:** Một project cho cả kênh; mỗi video có nội dung riêng và tái sử dụng thư viện component.
+- **Định dạng video:** 1920 × 1080, 30 FPS, tỷ lệ 16:9, MP4 H.264.
+- **Thời lượng mục tiêu:** 3–5 phút/video (xác định chính xác bằng voice-over thực tế).
+- **Phong cách thị giác:** Dark minimalist, sơ đồ hệ thống kỹ thuật rõ ràng và chuyển động có chủ đích.
+- **Nguyên tắc cốt lõi:** Duy nhất một project cho toàn bộ kênh; mỗi video có một thư mục nội dung riêng và tái sử dụng tối đa thư viện component sẵn có.
 
-## 1. Cài đặt và chạy project
+---
 
-Yêu cầu: Node.js tương thích với `package.json`, npm và Git.
+## 1. Cài đặt và khởi chạy
+
+Yêu cầu môi trường: **Node.js** (tương thích `package.json`, khuyến nghị v20+ hoặc v22+), **npm** và **Git**.
 
 Mở terminal tại thư mục gốc của project (nơi chứa `package.json`):
 
 ```bash
-# Cài dependency khi thiết lập môi trường lần đầu
+# 1. Cài đặt các gói phụ thuộc (dependencies)
 npm ci
 
-# Mở Remotion Studio
+# 2. Khởi chạy Remotion Studio xem trước trực quan
 npm run dev
-```
 
-Mở đường dẫn do terminal hiển thị. Trong Remotion Studio, chọn composition cần xem (ví dụ: `ComponentShowcase`) và nhấn **Play** hoặc kéo timeline.
-
-Kiểm tra ESLint và TypeScript:
-
-```bash
+# 3. Kiểm tra lỗi linter và kiểu dữ liệu TypeScript
 npm run lint
 ```
+
+Mở đường dẫn hiển thị trên terminal (mặc định: `http://localhost:3000`). Trong Remotion Studio, chọn composition cần xem (ví dụ: `ComponentShowcase` để duyệt kho component hoặc composition của tập video đang làm).
+
+---
 
 ## 2. Cấu trúc project
 
 ```text
 minimal-tech-explainer/
-├── AGENTS.md                    # Quy tắc làm việc cho coding agents
-├── CLAUDE.md                    # Hướng dẫn bổ sung cho Claude Code
-├── docs/                        # Quy chuẩn hình ảnh và hướng dẫn sản xuất
+├── AGENTS.md                    # Quy tắc bắt buộc cho coding agents
+├── CLAUDE.md                    # Hướng dẫn adapter dành riêng cho Claude Code CLI
+├── docs/                        # Quy chuẩn thiết kế và tài liệu quy trình sản xuất
+│   ├── CHANNEL_BRIEF.md         # Định hướng biên tập, khán giả và trụ cột nội dung
+│   ├── STYLE_GUIDE.md           # Hệ thống token màu, font chữ, bố cục và node card
+│   ├── ANIMATION_GUIDE.md       # Quy chuẩn chuyển động frame-based và timing
+│   ├── WORKFLOW.md              # Tổng quan quy trình chuẩn 18 bước sản xuất
+│   ├── VIDEO_PRODUCTION_STEP_BY_STEP.md # Hướng dẫn chi tiết thao tác 18 bước
+│   ├── ASSETS_AND_AUDIO.md      # Quy chuẩn voice, nhạc, SFX, phụ đề và giấy phép
+│   ├── VIDEO_QA_CHECKLIST.md    # Checklist kiểm tra chất lượng trước khi xuất bản
+│   └── GIT_AND_BACKUP.md        # Hướng dẫn commit an toàn và sao lưu media
 ├── content/
-│   ├── templates/               # Mẫu research, script, storyboard, metadata...
-│   └── NNN-topic/               # Nội dung riêng của từng video
+│   ├── templates/               # Các file mẫu (research, script, storyboard, metadata...)
+│   └── 001-load-balancer/       # Thư mục nội dung riêng của từng tập
+│       ├── research.md
+│       ├── script.md
+│       ├── storyboard.md
+│       ├── metadata.md
+│       ├── assets-license.md
+│       ├── qa.md
+│       ├── analytics.md
+│       ├── voice/               # File WAV gốc thu âm từ Audacity
+│       └── assets/              # Tài nguyên thô riêng của tập
 ├── src/
-│   ├── theme/                   # Màu, font, spacing, animation tokens
-│   ├── components/              # Node, connection, text, UI và effects
-│   ├── compositions/            # Composition được đăng ký trong Root.tsx
-│   ├── Root.tsx                 # Danh sách composition
-│   └── index.ts                 # Remotion entrypoint
-├── public/                      # Media được đưa vào Remotion bằng staticFile()
-└── out/                         # File render (không đưa lên Git)
+│   ├── theme/                   # Tokens tập trung (colors, fonts, typography, layout, animations)
+│   ├── components/              # Thư viện component tái sử dụng (diagrams, typography, ui, effects)
+│   ├── compositions/            # Master compositions và scene của từng tập video
+│   ├── Composition.tsx          # Composition sandbox mẫu
+│   ├── Root.tsx                 # Đăng ký các Composition với Remotion
+│   └── index.ts                 # Điểm đầu vào Remotion
+├── public/                      # Asset đọc bằng staticFile() (voice, music, sounds)
+└── out/                         # Thư mục chứa video đã render (bỏ qua khỏi Git)
 ```
 
-Một số thư mục như `content/NNN-topic/` chỉ được tạo khi làm tập mới. Không cần tạo trước toàn bộ thư mục trống.
+---
 
-## 3. Quy trình làm một video mới
+## 3. Quy trình sản xuất một video mới (18 bước chuẩn hóa)
 
-**Bắt đầu từ:** [Hướng dẫn từng bước](docs/VIDEO_PRODUCTION_STEP_BY_STEP.md).
+Xem toàn bộ chỉ dẫn thao tác, câu lệnh và prompt mẫu tại: [VIDEO_PRODUCTION_STEP_BY_STEP.md](docs/VIDEO_PRODUCTION_STEP_BY_STEP.md).
 
-1. **Chọn chủ đề, tạo thư mục tập** dưới `content/` và sao chép các file mẫu từ `content/templates/`.
-2. **Nghiên cứu và kiểm chứng** nội dung kỹ thuật; lưu nguồn trong `research.md`.
-3. **Viết kịch bản tiếng Anh**, đọc thử và chốt nội dung trong `script.md`.
-4. **Làm storyboard**: chia scene, chỉ định lời thoại, hình minh họa và thời lượng dự kiến.
-5. **Tạo từng scene bằng Remotion**: dùng component sẵn có, preview và sửa trước khi làm scene tiếp theo.
-6. **Thu voice-over**, ghi thời lượng thực tế và đồng bộ animation với giọng đọc.
-7. **Hoàn thiện âm thanh**, nhạc/SFX, phụ đề; render và xem lại toàn bộ MP4.
-8. **Chuẩn bị thumbnail, metadata**, kiểm tra chất lượng và đăng YouTube.
+Tóm tắt các giai đoạn chính:
+1. **Nội dung & Kịch bản:** Tạo thư mục tập `content/NNN-topic/` từ `content/templates/` $\to$ Nghiên cứu tài liệu chính thống $\to$ Fact-check và duyệt `research.md` $\to$ Viết, đọc thử và duyệt kịch bản tiếng Anh `script.md` (400–650 từ) $\to$ Lập `storyboard.md` sơ bộ.
+2. **Âm thanh & Đo đạc thời lượng:** Thu voice từng scene bằng Audacity (48kHz, mono) $\to$ Xử lý tiếng ồn và chuẩn hóa âm lượng (-14 LUFS) $\to$ Đo thời lượng thực tế của từng file WAV và chuyển đổi sang frames (30 FPS) $\to$ Chốt thông số thời gian vào storyboard.
+3. **Lập trình Remotion:** Dựng từng scene bằng component có sẵn trong `src/components/` $\to$ Preview và căn khớp animation với tiếng nói trong Remotion Studio $\to$ Ghép master composition trong `src/compositions/` và đăng ký vào `src/Root.tsx`.
+4. **Hoàn thiện & Xuất bản:** Thêm nhạc nền và SFX (chọn 1 workflow dứt điểm: Remotion hoặc Kdenlive) $\to$ Sinh và hiệu đính phụ đề `NNN-topic.srt` $\to$ Render file video `out/NNN-topic-final.mp4` và xem trọn vẹn từ đầu đến cuối $\to$ Tạo thumbnail 1280x720 và metadata $\to$ Kiểm tra đạt toàn bộ tiêu chí trong [VIDEO_QA_CHECKLIST.md](docs/VIDEO_QA_CHECKLIST.md) $\to$ Đăng tải lên YouTube Studio.
 
-Ví dụ thư mục một tập:
+---
 
-```text
-content/001-load-balancer/
-├── research.md
-├── script.md
-├── storyboard.md
-├── metadata.md
-├── assets-license.md
-├── qa.md
-├── analytics.md
-├── voice/
-└── assets/
-```
+## 4. Lệnh kết xuất video (Render CLI)
 
-File trong `content/` lưu nội dung và tài nguyên nguồn của tập. Nếu muốn Remotion đọc media bằng `staticFile()`, đặt bản cần render vào `public/` theo đường dẫn phù hợp.
-
-## 4. Xem và render video
-
-Liệt kê các composition đã đăng ký:
+Liệt kê danh sách các composition đã đăng ký:
 
 ```bash
 npx remotion compositions src/index.ts
 ```
 
-Render thử composition có sẵn:
+Render bản demo linh kiện:
 
 ```bash
 mkdir -p out
 npx remotion render src/index.ts ComponentShowcase out/component-showcase.mp4
 ```
 
-Khi sản xuất video thật, thay `ComponentShowcase` bằng **Composition ID thực tế** được đăng ký trong `src/Root.tsx`, rồi chọn tên file đầu ra tương ứng.
+Khi xuất bản video chính thức của tập, sử dụng ID tương ứng đã đăng ký trong `src/Root.tsx`:
 
-Trước khi xuất bản, kiểm tra độ phân giải, FPS, voice-over, âm lượng, lỗi font, clipping, animation và phụ đề trên **file MP4 cuối cùng** — không chỉ trong Studio.
+```bash
+npx remotion render src/index.ts Episode001LoadBalancer out/001-load-balancer-final.mp4
+```
 
-## 5. Tài liệu sử dụng
+> **Lưu ý:** Lệnh `npm run build` trong `package.json` thực thi `remotion bundle` (đóng gói mã nguồn để kiểm tra build), không phải lệnh render file MP4 thành phẩm.
 
-- [CHANNEL_BRIEF.md](docs/CHANNEL_BRIEF.md): định hướng nội dung và đối tượng người xem.
-- [STYLE_GUIDE.md](docs/STYLE_GUIDE.md): màu sắc, font, bố cục và đồ họa.
-- [ANIMATION_GUIDE.md](docs/ANIMATION_GUIDE.md): quy tắc chuyển động trong Remotion.
-- [WORKFLOW.md](docs/WORKFLOW.md): tổng quan các bước sản xuất.
-- [VIDEO_PRODUCTION_STEP_BY_STEP.md](docs/VIDEO_PRODUCTION_STEP_BY_STEP.md): hướng dẫn thực hiện chi tiết.
-- [ASSETS_AND_AUDIO.md](docs/ASSETS_AND_AUDIO.md): voice-over, media, phụ đề và giấy phép.
-- [VIDEO_QA_CHECKLIST.md](docs/VIDEO_QA_CHECKLIST.md): checklist kiểm tra video.
-- [GIT_AND_BACKUP.md](docs/GIT_AND_BACKUP.md): quản lý code và backup.
+---
 
-Quy tắc dành cho AI/coding agent nằm trong [AGENTS.md](AGENTS.md).
+## 5. Tài liệu tham khảo
 
-## 6. Nguyên tắc cần giữ
-
-- Tái sử dụng theme, component và scene trước khi viết mới.
-- Kiểm chứng thông tin kỹ thuật; storyboard phải khớp lời thoại.
-- Làm và kiểm tra từng scene; không giao toàn bộ video cho AI trong một lượt.
-- Chỉ dùng font, hình ảnh, âm thanh có quyền sử dụng phù hợp.
-- Không commit `node_modules/`, `.env`, `out/` hoặc file render nặng.
-- Lưu riêng bản gốc voice-over, tài nguyên và file dựng để có thể sửa video sau này.
+- [CHANNEL_BRIEF.md](docs/CHANNEL_BRIEF.md): Định hướng nội dung, đối tượng người xem và tiêu chuẩn kịch bản.
+- [STYLE_GUIDE.md](docs/STYLE_GUIDE.md): Quy chuẩn thiết kế thị giác, bảng màu và typography.
+- [ANIMATION_GUIDE.md](docs/ANIMATION_GUIDE.md): Quy tắc chuyển động theo frame, sequence và timing.
+- [WORKFLOW.md](docs/WORKFLOW.md): Bảng tổng quan 18 bước sản xuất video.
+- [VIDEO_PRODUCTION_STEP_BY_STEP.md](docs/VIDEO_PRODUCTION_STEP_BY_STEP.md): Cẩm nang chi tiết từng bước sản xuất có kèm prompt.
+- [ASSETS_AND_AUDIO.md](docs/ASSETS_AND_AUDIO.md): Hướng dẫn thu âm Audacity, Kdenlive, phụ đề và giấy phép.
+- [VIDEO_QA_CHECKLIST.md](docs/VIDEO_QA_CHECKLIST.md): Checklist kiểm tra chất lượng toàn diện trước khi đăng.
+- [GIT_AND_BACKUP.md](docs/GIT_AND_BACKUP.md): Hướng dẫn quản lý Git và sao lưu dữ liệu media.
+- [AGENTS.md](AGENTS.md) & [CLAUDE.md](CLAUDE.md): Hướng dẫn dành riêng cho coding agents và Claude Code.
