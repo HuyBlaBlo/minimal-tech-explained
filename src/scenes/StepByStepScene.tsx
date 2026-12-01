@@ -7,11 +7,13 @@ import {
   FONT_FAMILIES,
   FONT_SIZES,
   FONT_WEIGHTS,
+  LINE_HEIGHTS,
   RADIUS,
   SPRING_PRESETS,
 } from "../theme";
 import { Badge, BadgeState, Label, SceneTitle, CodePanel } from "../components";
 import { ProcessStep } from "./types";
+import { SceneSideNote } from "./SceneSideNote";
 
 export interface StepByStepSceneProps {
   sectionTag?: string;
@@ -89,23 +91,7 @@ export const StepByStepScene: React.FC<StepByStepSceneProps> = ({
         </div>
 
         {sideNote && (
-          <div
-            style={{
-              maxWidth: 380,
-              backgroundColor: BASE_COLORS.surface,
-              border: `1px solid ${BASE_COLORS.surfaceHover}`,
-              borderRadius: 12,
-              padding: `${SPACING.sm}px ${SPACING.md}px`,
-              textAlign: "right",
-            }}
-          >
-            <Label mono size="badge" variant="muted">
-              ARCHITECTURE NOTE
-            </Label>
-            <div style={{ marginTop: 4, color: BASE_COLORS.text, fontSize: 15, lineHeight: 1.4 }}>
-              {sideNote}
-            </div>
-          </div>
+          <SceneSideNote heading="ARCHITECTURE NOTE">{sideNote}</SceneSideNote>
         )}
       </div>
 
@@ -227,8 +213,8 @@ export const StepByStepScene: React.FC<StepByStepSceneProps> = ({
                   <div
                     style={{
                       fontFamily: FONT_FAMILIES.primary,
-                      fontSize: 14,
-                      lineHeight: 1.4,
+                      fontSize: FONT_SIZES.label,
+                      lineHeight: LINE_HEIGHTS.normal,
                       color: isCurrent ? BASE_COLORS.text : BASE_COLORS.muted,
                     }}
                   >
@@ -323,7 +309,7 @@ export const StepByStepScene: React.FC<StepByStepSceneProps> = ({
                     alignItems: "center",
                     justifyContent: "center",
                     fontFamily: FONT_FAMILIES.code,
-                    fontSize: 24,
+                    fontSize: FONT_SIZES.body,
                     fontWeight: FONT_WEIGHTS.bold,
                     color: BASE_COLORS.primary,
                     boxShadow: `0 0 24px ${BASE_COLORS.primary}40`,
@@ -331,10 +317,25 @@ export const StepByStepScene: React.FC<StepByStepSceneProps> = ({
                 >
                   0{activeStep.stepNumber}
                 </div>
-                <div style={{ color: BASE_COLORS.text, fontSize: 18, fontWeight: FONT_WEIGHTS.semiBold }}>
+                <div
+                  style={{
+                    fontFamily: FONT_FAMILIES.primary,
+                    color: BASE_COLORS.text,
+                    fontSize: FONT_SIZES.bodyLarge,
+                    fontWeight: FONT_WEIGHTS.semiBold,
+                  }}
+                >
                   {activeStep.title}
                 </div>
-                <div style={{ color: BASE_COLORS.muted, fontSize: 15, maxWidth: 440, lineHeight: 1.5 }}>
+                <div
+                  style={{
+                    fontFamily: FONT_FAMILIES.primary,
+                    color: BASE_COLORS.muted,
+                    fontSize: FONT_SIZES.label,
+                    maxWidth: 480,
+                    lineHeight: LINE_HEIGHTS.normal,
+                  }}
+                >
                   {activeStep.description}
                 </div>
               </div>

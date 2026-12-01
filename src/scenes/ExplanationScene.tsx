@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { BASE_COLORS, LAYOUT, SPACING } from "../theme";
 import { Badge, BadgeState, Label, SceneTitle } from "../components";
+import { SceneSideNote } from "./SceneSideNote";
 
 export interface ExplanationSceneProps {
   stepNumber?: number;
@@ -69,23 +70,7 @@ export const ExplanationScene: React.FC<ExplanationSceneProps> = ({
         </div>
 
         {sideNote && (
-          <div
-            style={{
-              maxWidth: 360,
-              backgroundColor: BASE_COLORS.surface,
-              border: `1px solid ${BASE_COLORS.surfaceHover}`,
-              borderRadius: 12,
-              padding: `${SPACING.sm}px ${SPACING.md}px`,
-              textAlign: "right",
-            }}
-          >
-            <Label mono size="badge" variant="muted">
-              ENGINEERING NOTE
-            </Label>
-            <div style={{ marginTop: 4, color: BASE_COLORS.text, fontSize: 15, lineHeight: 1.4 }}>
-              {sideNote}
-            </div>
-          </div>
+          <SceneSideNote heading="ENGINEERING NOTE">{sideNote}</SceneSideNote>
         )}
       </div>
 

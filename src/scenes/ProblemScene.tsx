@@ -1,6 +1,13 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { BASE_COLORS, LAYOUT, SPACING } from "../theme";
+import {
+  BASE_COLORS,
+  FONT_FAMILIES,
+  FONT_SIZES,
+  FONT_WEIGHTS,
+  LAYOUT,
+  SPACING,
+} from "../theme";
 import { Badge, InfoCard, Label, SceneTitle } from "../components";
 import { FadeIn } from "../components/effects";
 
@@ -106,10 +113,10 @@ export const ProblemScene: React.FC<ProblemSceneProps> = ({
                     >
                       <span
                         style={{
-                          fontSize: 28,
-                          fontWeight: 700,
+                          fontSize: FONT_SIZES.bodyLarge,
+                          fontWeight: FONT_WEIGHTS.bold,
                           color: metric.state === "error" ? BASE_COLORS.error : metric.state === "warning" ? BASE_COLORS.warning : BASE_COLORS.text,
-                          fontFamily: "JetBrains Mono, monospace",
+                          fontFamily: FONT_FAMILIES.code,
                         }}
                       >
                         {metric.value}
@@ -118,7 +125,14 @@ export const ProblemScene: React.FC<ProblemSceneProps> = ({
                         {metric.label}
                       </Label>
                       {metric.sublabel && (
-                        <span style={{ fontSize: 13, color: BASE_COLORS.muted, opacity: 0.8 }}>
+                        <span
+                          style={{
+                            fontFamily: FONT_FAMILIES.primary,
+                            fontSize: FONT_SIZES.badge,
+                            color: BASE_COLORS.muted,
+                            opacity: 0.8,
+                          }}
+                        >
                           {metric.sublabel}
                         </span>
                       )}

@@ -25,6 +25,7 @@ import {
   renderDiagramNode,
   ResolvedDiagramConnection,
 } from "./diagramUtils";
+import { SceneSideNote } from "./SceneSideNote";
 
 export interface FailureSceneProps {
   sectionTag?: string;
@@ -208,23 +209,7 @@ export const FailureScene: React.FC<FailureSceneProps> = ({
         </div>
 
         {sideNote && (
-          <div
-            style={{
-              maxWidth: 380,
-              backgroundColor: BASE_COLORS.surface,
-              border: `1px solid ${BASE_COLORS.surfaceHover}`,
-              borderRadius: 12,
-              padding: `${SPACING.sm}px ${SPACING.md}px`,
-              textAlign: "right",
-            }}
-          >
-            <Label mono size="badge" variant="muted">
-              FAILURE PROFILE
-            </Label>
-            <div style={{ marginTop: 4, color: BASE_COLORS.text, fontSize: 15, lineHeight: 1.4 }}>
-              {sideNote}
-            </div>
-          </div>
+          <SceneSideNote heading="FAILURE PROFILE">{sideNote}</SceneSideNote>
         )}
       </div>
 
@@ -393,7 +378,7 @@ export const FailureScene: React.FC<FailureSceneProps> = ({
                 <span
                   style={{
                     fontFamily: FONT_FAMILIES.primary,
-                    fontSize: 13,
+                    fontSize: FONT_SIZES.label,
                     color: BASE_COLORS.muted,
                   }}
                 >

@@ -10,3 +10,4 @@ export * from "./StepByStepScene";
 export * from "./FailureScene";
 export * from "./ComparisonScene";
 
+export * from "./SceneSideNote";

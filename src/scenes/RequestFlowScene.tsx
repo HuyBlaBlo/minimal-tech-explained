@@ -22,6 +22,7 @@ import {
   getNodeAnchor,
   createConnectionPath,
 } from "../components/diagrams/geometry";
+import { SceneSideNote } from "./SceneSideNote";
 
 export interface RequestFlowSceneProps {
   sectionTag?: string;
@@ -133,23 +134,7 @@ export const RequestFlowScene: React.FC<RequestFlowSceneProps> = ({
         </div>
 
         {sideNote && (
-          <div
-            style={{
-              maxWidth: 380,
-              backgroundColor: BASE_COLORS.surface,
-              border: `1px solid ${BASE_COLORS.surfaceHover}`,
-              borderRadius: 12,
-              padding: `${SPACING.sm}px ${SPACING.md}px`,
-              textAlign: "right",
-            }}
-          >
-            <Label mono size="badge" variant="muted">
-              FLOW SPECIFICATION
-            </Label>
-            <div style={{ marginTop: 4, color: BASE_COLORS.text, fontSize: 15, lineHeight: 1.4 }}>
-              {sideNote}
-            </div>
-          </div>
+          <SceneSideNote heading="FLOW SPECIFICATION">{sideNote}</SceneSideNote>
         )}
       </div>
 
