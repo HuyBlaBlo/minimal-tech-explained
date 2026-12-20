@@ -1,0 +1,692 @@
+[
+ {
+  "index": 1,
+  "scene": "01",
+  "startFrame": 17,
+  "endFrame": 93,
+  "lines": [
+   "Imagine an online shop on launch day."
+  ],
+  "firstWord": 0,
+  "lastWord": 6
+ },
+ {
+  "index": 2,
+  "scene": "01",
+  "startFrame": 111,
+  "endFrame": 226,
+  "lines": [
+   "A viral post sends many visitors",
+   "to the site."
+  ],
+  "firstWord": 7,
+  "lastWord": 15
+ },
+ {
+  "index": 3,
+  "scene": "01",
+  "startFrame": 241,
+  "endFrame": 317,
+  "lines": [
+   "One server handles every request."
+  ],
+  "firstWord": 16,
+  "lastWord": 20
+ },
+ {
+  "index": 4,
+  "scene": "01",
+  "startFrame": 334,
+  "endFrame": 497,
+  "lines": [
+   "It slows down. Then it crashes,",
+   "and the whole shop goes offline."
+  ],
+  "firstWord": 21,
+  "lastWord": 32
+ },
+ {
+  "index": 5,
+  "scene": "01",
+  "startFrame": 523,
+  "endFrame": 679,
+  "lines": [
+   "How do websites avoid this?",
+   "Most of them put a load balancer"
+  ],
+  "firstWord": 33,
+  "lastWord": 44
+ },
+ {
+  "index": 6,
+  "scene": "01",
+  "startFrame": 680,
+  "endFrame": 810,
+  "lines": [
+   "in front of their servers.",
+   "Let's see how it works."
+  ],
+  "firstWord": 45,
+  "lastWord": 54
+ },
+ {
+  "index": 7,
+  "scene": "02",
+  "startFrame": 833,
+  "endFrame": 970,
+  "lines": [
+   "Why does one server fail?",
+   "A single machine has limited CPU,"
+  ],
+  "firstWord": 0,
+  "lastWord": 10
+ },
+ {
+  "index": 8,
+  "scene": "02",
+  "startFrame": 971,
+  "endFrame": 1037,
+  "lines": [
+   "memory, and connections."
+  ],
+  "firstWord": 11,
+  "lastWord": 13
+ },
+ {
+  "index": 9,
+  "scene": "02",
+  "startFrame": 1055,
+  "endFrame": 1157,
+  "lines": [
+   "And if it breaks, nothing else can answer."
+  ],
+  "firstWord": 14,
+  "lastWord": 21
+ },
+ {
+  "index": 10,
+  "scene": "02",
+  "startFrame": 1171,
+  "endFrame": 1259,
+  "lines": [
+   "This is called a single point of failure."
+  ],
+  "firstWord": 22,
+  "lastWord": 29
+ },
+ {
+  "index": 11,
+  "scene": "02",
+  "startFrame": 1273,
+  "endFrame": 1342,
+  "lines": [
+   "So we add more servers."
+  ],
+  "firstWord": 30,
+  "lastWord": 34
+ },
+ {
+  "index": 12,
+  "scene": "02",
+  "startFrame": 1350,
+  "endFrame": 1440,
+  "lines": [
+   "But extra servers help only"
+  ],
+  "firstWord": 35,
+  "lastWord": 39
+ },
+ {
+  "index": 13,
+  "scene": "02",
+  "startFrame": 1441,
+  "endFrame": 1544,
+  "lines": [
+   "if something spreads the requests",
+   "between them."
+  ],
+  "firstWord": 40,
+  "lastWord": 46
+ },
+ {
+  "index": 14,
+  "scene": "02",
+  "startFrame": 1564,
+  "endFrame": 1660,
+  "lines": [
+   "That is the job of a load balancer."
+  ],
+  "firstWord": 47,
+  "lastWord": 54
+ },
+ {
+  "index": 15,
+  "scene": "03",
+  "startFrame": 1693,
+  "endFrame": 1812,
+  "lines": [
+   "A load balancer is software",
+   "or hardware that sits"
+  ],
+  "firstWord": 0,
+  "lastWord": 8
+ },
+ {
+  "index": 16,
+  "scene": "03",
+  "startFrame": 1813,
+  "endFrame": 1970,
+  "lines": [
+   "in front of several servers. It decides",
+   "which server handles each request."
+  ],
+  "firstWord": 9,
+  "lastWord": 20
+ },
+ {
+  "index": 17,
+  "scene": "03",
+  "startFrame": 1978,
+  "endFrame": 2084,
+  "lines": [
+   "The group of servers",
+   "behind it is called the backend pool."
+  ],
+  "firstWord": 21,
+  "lastWord": 31
+ },
+ {
+  "index": 18,
+  "scene": "03",
+  "startFrame": 2104,
+  "endFrame": 2200,
+  "lines": [
+   "In our shop, the pool has three servers:"
+  ],
+  "firstWord": 32,
+  "lastWord": 39
+ },
+ {
+  "index": 19,
+  "scene": "03",
+  "startFrame": 2204,
+  "endFrame": 2353,
+  "lines": [
+   "App-1, App-2, and App-3.",
+   "Usually, the shop's address points"
+  ],
+  "firstWord": 40,
+  "lastWord": 48
+ },
+ {
+  "index": 20,
+  "scene": "03",
+  "startFrame": 2354,
+  "endFrame": 2466,
+  "lines": [
+   "to the load balancer, not to one server."
+  ],
+  "firstWord": 49,
+  "lastWord": 56
+ },
+ {
+  "index": 21,
+  "scene": "03",
+  "startFrame": 2485,
+  "endFrame": 2659,
+  "lines": [
+   "Customers talk to the balancer.",
+   "The balancer talks to the servers."
+  ],
+  "firstWord": 57,
+  "lastWord": 67
+ },
+ {
+  "index": 22,
+  "scene": "03",
+  "startFrame": 2673,
+  "endFrame": 2788,
+  "lines": [
+   "To choose a server,",
+   "the balancer uses an algorithm."
+  ],
+  "firstWord": 68,
+  "lastWord": 76
+ },
+ {
+  "index": 23,
+  "scene": "03",
+  "startFrame": 2793,
+  "endFrame": 2923,
+  "lines": [
+   "That just means a rule.",
+   "The simplest rule is round robin:"
+  ],
+  "firstWord": 77,
+  "lastWord": 87
+ },
+ {
+  "index": 24,
+  "scene": "03",
+  "startFrame": 2932,
+  "endFrame": 3046,
+  "lines": [
+   "server one, server two,",
+   "server three, and then again."
+  ],
+  "firstWord": 88,
+  "lastWord": 96
+ },
+ {
+  "index": 25,
+  "scene": "03",
+  "startFrame": 3053,
+  "endFrame": 3196,
+  "lines": [
+   "Other rules exist. Least connections,",
+   "for example, picks the server"
+  ],
+  "firstWord": 97,
+  "lastWord": 106
+ },
+ {
+  "index": 26,
+  "scene": "03",
+  "startFrame": 3197,
+  "endFrame": 3358,
+  "lines": [
+   "with the fewest active connections.",
+   "But the balancer must also know"
+  ],
+  "firstWord": 107,
+  "lastWord": 117
+ },
+ {
+  "index": 27,
+  "scene": "03",
+  "startFrame": 3359,
+  "endFrame": 3478,
+  "lines": [
+   "which servers are working.",
+   "So it runs health checks."
+  ],
+  "firstWord": 118,
+  "lastWord": 126
+ },
+ {
+  "index": 28,
+  "scene": "03",
+  "startFrame": 3485,
+  "endFrame": 3583,
+  "lines": [
+   "An active health check is a test request,"
+  ],
+  "firstWord": 127,
+  "lastWord": 134
+ },
+ {
+  "index": 29,
+  "scene": "03",
+  "startFrame": 3587,
+  "endFrame": 3697,
+  "lines": [
+   "like GET slash health, sent on a timer."
+  ],
+  "firstWord": 135,
+  "lastWord": 142
+ },
+ {
+  "index": 30,
+  "scene": "03",
+  "startFrame": 3702,
+  "endFrame": 3801,
+  "lines": [
+   "A passive health check",
+   "watches real traffic."
+  ],
+  "firstWord": 143,
+  "lastWord": 149
+ },
+ {
+  "index": 31,
+  "scene": "03",
+  "startFrame": 3807,
+  "endFrame": 3944,
+  "lines": [
+   "If real requests fail or time out,",
+   "the server is marked as failed."
+  ],
+  "firstWord": 150,
+  "lastWord": 162
+ },
+ {
+  "index": 32,
+  "scene": "03",
+  "startFrame": 3959,
+  "endFrame": 4030,
+  "lines": [
+   "A failed server gets no new requests."
+  ],
+  "firstWord": 163,
+  "lastWord": 169
+ },
+ {
+  "index": 33,
+  "scene": "04",
+  "startFrame": 4074,
+  "endFrame": 4206,
+  "lines": [
+   "Now let's follow one request.",
+   "App-2 is failing its health checks."
+  ],
+  "firstWord": 0,
+  "lastWord": 10
+ },
+ {
+  "index": 34,
+  "scene": "04",
+  "startFrame": 4217,
+  "endFrame": 4283,
+  "lines": [
+   "A customer opens the product page."
+  ],
+  "firstWord": 11,
+  "lastWord": 16
+ },
+ {
+  "index": 35,
+  "scene": "04",
+  "startFrame": 4291,
+  "endFrame": 4414,
+  "lines": [
+   "The browser sends GET slash products",
+   "to the load balancer."
+  ],
+  "firstWord": 17,
+  "lastWord": 26
+ },
+ {
+  "index": 36,
+  "scene": "04",
+  "startFrame": 4423,
+  "endFrame": 4576,
+  "lines": [
+   "The balancer checks the pool.",
+   "App-1 is healthy. App-2 is unhealthy."
+  ],
+  "firstWord": 27,
+  "lastWord": 37
+ },
+ {
+  "index": 37,
+  "scene": "04",
+  "startFrame": 4584,
+  "endFrame": 4752,
+  "lines": [
+   "App-3 is healthy. Round robin now",
+   "runs over the healthy servers only."
+  ],
+  "firstWord": 38,
+  "lastWord": 49
+ },
+ {
+  "index": 38,
+  "scene": "04",
+  "startFrame": 4762,
+  "endFrame": 4875,
+  "lines": [
+   "It picks App-3.",
+   "The balancer forwards the request"
+  ],
+  "firstWord": 50,
+  "lastWord": 57
+ },
+ {
+  "index": 39,
+  "scene": "04",
+  "startFrame": 4876,
+  "endFrame": 4996,
+  "lines": [
+   "to App-3, and adds headers",
+   "such as X-Forwarded-For."
+  ],
+  "firstWord": 58,
+  "lastWord": 65
+ },
+ {
+  "index": 40,
+  "scene": "04",
+  "startFrame": 5020,
+  "endFrame": 5110,
+  "lines": [
+   "App-3 sends 200 OK back to the balancer."
+  ],
+  "firstWord": 66,
+  "lastWord": 73
+ },
+ {
+  "index": 41,
+  "scene": "04",
+  "startFrame": 5113,
+  "endFrame": 5209,
+  "lines": [
+   "The balancer sends 200 OK to the browser."
+  ],
+  "firstWord": 74,
+  "lastWord": 81
+ },
+ {
+  "index": 42,
+  "scene": "04",
+  "startFrame": 5225,
+  "endFrame": 5383,
+  "lines": [
+   "The customer gets one answer,",
+   "and never knows which server replied."
+  ],
+  "firstWord": 82,
+  "lastWord": 92
+ },
+ {
+  "index": 43,
+  "scene": "04",
+  "startFrame": 5393,
+  "endFrame": 5527,
+  "lines": [
+   "In the background, health checks keep",
+   "running. App-2 stays out of the pool"
+  ],
+  "firstWord": 93,
+  "lastWord": 105
+ },
+ {
+  "index": 44,
+  "scene": "04",
+  "startFrame": 5528,
+  "endFrame": 5591,
+  "lines": [
+   "until it passes enough checks"
+  ],
+  "firstWord": 106,
+  "lastWord": 110
+ },
+ {
+  "index": 45,
+  "scene": "04",
+  "startFrame": 5592,
+  "endFrame": 5735,
+  "lines": [
+   "in a row. This is the proxy model.",
+   "Some designs forward traffic without"
+  ],
+  "firstWord": 111,
+  "lastWord": 123
+ },
+ {
+  "index": 46,
+  "scene": "04",
+  "startFrame": 5736,
+  "endFrame": 5841,
+  "lines": [
+   "ending the client connection.",
+   "We will keep it simple here."
+  ],
+  "firstWord": 124,
+  "lastWord": 133
+ },
+ {
+  "index": 47,
+  "scene": "05",
+  "startFrame": 5896,
+  "endFrame": 6001,
+  "lines": [
+   "A load balancer is powerful,",
+   "but it has limits."
+  ],
+  "firstWord": 0,
+  "lastWord": 8
+ },
+ {
+  "index": 48,
+  "scene": "05",
+  "startFrame": 6006,
+  "endFrame": 6138,
+  "lines": [
+   "First, detection takes time.",
+   "Active checks find problems early."
+  ],
+  "firstWord": 9,
+  "lastWord": 17
+ },
+ {
+  "index": 49,
+  "scene": "05",
+  "startFrame": 6151,
+  "endFrame": 6289,
+  "lines": [
+   "Passive checks learn from real errors,",
+   "so some users may see a failure first."
+  ],
+  "firstWord": 18,
+  "lastWord": 31
+ },
+ {
+  "index": 50,
+  "scene": "05",
+  "startFrame": 6304,
+  "endFrame": 6445,
+  "lines": [
+   "Second, the balancer itself can fail.",
+   "If you have only one, everything behind"
+  ],
+  "firstWord": 32,
+  "lastWord": 44
+ },
+ {
+  "index": 51,
+  "scene": "05",
+  "startFrame": 6446,
+  "endFrame": 6602,
+  "lines": [
+   "it becomes unreachable. So production",
+   "systems use redundant balancers."
+  ],
+  "firstWord": 45,
+  "lastWord": 53
+ },
+ {
+  "index": 52,
+  "scene": "05",
+  "startFrame": 6606,
+  "endFrame": 6759,
+  "lines": [
+   "That adds cost and complexity.",
+   "A balancer also cannot fix a single-server"
+  ],
+  "firstWord": 54,
+  "lastWord": 65
+ },
+ {
+  "index": 53,
+  "scene": "05",
+  "startFrame": 6760,
+  "endFrame": 6882,
+  "lines": [
+   "setup. With only one backend,",
+   "there is nothing to fail over to."
+  ],
+  "firstWord": 66,
+  "lastWord": 77
+ },
+ {
+  "index": 54,
+  "scene": "06",
+  "startFrame": 6902,
+  "endFrame": 7034,
+  "lines": [
+   "So, a load balancer spreads requests",
+   "across several servers,"
+  ],
+  "firstWord": 0,
+  "lastWord": 8
+ },
+ {
+  "index": 55,
+  "scene": "06",
+  "startFrame": 7038,
+  "endFrame": 7146,
+  "lines": [
+   "and it avoids the broken ones.",
+   "It does not make one server"
+  ],
+  "firstWord": 9,
+  "lastWord": 20
+ },
+ {
+  "index": 56,
+  "scene": "06",
+  "startFrame": 7147,
+  "endFrame": 7242,
+  "lines": [
+   "faster. Health checks are",
+   "what create availability."
+  ],
+  "firstWord": 21,
+  "lastWord": 27
+ },
+ {
+  "index": 57,
+  "scene": "06",
+  "startFrame": 7264,
+  "endFrame": 7374,
+  "lines": [
+   "And every choice has a trade-off,",
+   "even the balancer itself,"
+  ],
+  "firstWord": 28,
+  "lastWord": 37
+ },
+ {
+  "index": 58,
+  "scene": "06",
+  "startFrame": 7383,
+  "endFrame": 7507,
+  "lines": [
+   "which needs a backup.",
+   "Next time you see a slash health endpoint,"
+  ],
+  "firstWord": 38,
+  "lastWord": 49
+ },
+ {
+  "index": 59,
+  "scene": "06",
+  "startFrame": 7509,
+  "endFrame": 7562,
+  "lines": [
+   "you will know why it is there."
+  ],
+  "firstWord": 50,
+  "lastWord": 56
+ }
+]

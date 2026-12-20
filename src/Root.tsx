@@ -11,6 +11,7 @@ import { Scene04RequestFlow, SCENE_04_FRAMES } from "./compositions/001-load-bal
 import { Scene05TradeOffs, SCENE_05_FRAMES } from "./compositions/001-load-balancer/Scene05TradeOffs";
 import { Scene06Summary, SCENE_06_FRAMES } from "./compositions/001-load-balancer/Scene06Summary";
 import { ConnectionShowcase } from "./compositions/ConnectionShowcase";
+import { Episode001Master, MASTER_FRAMES } from "./compositions/001-load-balancer/Master";
 import { StyleShowcase, STYLE_SHOWCASE_FRAMES } from "./compositions/StyleShowcase";
 import { ConnectionAudit } from "./components/diagrams";
 import { LAYOUT } from "./theme";
@@ -100,6 +101,17 @@ export const RemotionRoot: React.FC = () => {
         id="StyleShowcase"
         component={StyleShowcase}
         durationInFrames={STYLE_SHOWCASE_FRAMES}
+        fps={LAYOUT.fps}
+        width={LAYOUT.width}
+        height={LAYOUT.height}
+      />
+
+      {/* Episode 001 master (workflow step 12): all six scenes at their global starts, voice once */}
+      <Composition
+        id="Episode001Master"
+        component={Episode001Master}
+        defaultProps={{ music: null, subtitles: null }}
+        durationInFrames={MASTER_FRAMES}
         fps={LAYOUT.fps}
         width={LAYOUT.width}
         height={LAYOUT.height}

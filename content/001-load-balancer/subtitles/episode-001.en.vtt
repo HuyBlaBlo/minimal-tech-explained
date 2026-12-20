@@ -1,0 +1,219 @@
+WEBVTT
+
+00:00:00.567 --> 00:00:03.100
+Imagine an online shop on launch day.
+
+00:00:03.700 --> 00:00:07.533
+A viral post sends many visitors
+to the site.
+
+00:00:08.033 --> 00:00:10.567
+One server handles every request.
+
+00:00:11.133 --> 00:00:16.567
+It slows down. Then it crashes,
+and the whole shop goes offline.
+
+00:00:17.433 --> 00:00:22.633
+How do websites avoid this?
+Most of them put a load balancer
+
+00:00:22.667 --> 00:00:27.000
+in front of their servers.
+Let's see how it works.
+
+00:00:27.767 --> 00:00:32.333
+Why does one server fail?
+A single machine has limited CPU,
+
+00:00:32.367 --> 00:00:34.567
+memory, and connections.
+
+00:00:35.167 --> 00:00:38.567
+And if it breaks, nothing else can answer.
+
+00:00:39.033 --> 00:00:41.967
+This is called a single point of failure.
+
+00:00:42.433 --> 00:00:44.733
+So we add more servers.
+
+00:00:45.000 --> 00:00:48.000
+But extra servers help only
+
+00:00:48.033 --> 00:00:51.467
+if something spreads the requests
+between them.
+
+00:00:52.133 --> 00:00:55.333
+That is the job of a load balancer.
+
+00:00:56.433 --> 00:01:00.400
+A load balancer is software
+or hardware that sits
+
+00:01:00.433 --> 00:01:05.667
+in front of several servers. It decides
+which server handles each request.
+
+00:01:05.933 --> 00:01:09.467
+The group of servers
+behind it is called the backend pool.
+
+00:01:10.133 --> 00:01:13.333
+In our shop, the pool has three servers:
+
+00:01:13.467 --> 00:01:18.433
+App-1, App-2, and App-3.
+Usually, the shop's address points
+
+00:01:18.467 --> 00:01:22.200
+to the load balancer, not to one server.
+
+00:01:22.833 --> 00:01:28.633
+Customers talk to the balancer.
+The balancer talks to the servers.
+
+00:01:29.100 --> 00:01:32.933
+To choose a server,
+the balancer uses an algorithm.
+
+00:01:33.100 --> 00:01:37.433
+That just means a rule.
+The simplest rule is round robin:
+
+00:01:37.733 --> 00:01:41.533
+server one, server two,
+server three, and then again.
+
+00:01:41.767 --> 00:01:46.533
+Other rules exist. Least connections,
+for example, picks the server
+
+00:01:46.567 --> 00:01:51.933
+with the fewest active connections.
+But the balancer must also know
+
+00:01:51.967 --> 00:01:55.933
+which servers are working.
+So it runs health checks.
+
+00:01:56.167 --> 00:01:59.433
+An active health check is a test request,
+
+00:01:59.567 --> 00:02:03.233
+like GET slash health, sent on a timer.
+
+00:02:03.400 --> 00:02:06.700
+A passive health check
+watches real traffic.
+
+00:02:06.900 --> 00:02:11.467
+If real requests fail or time out,
+the server is marked as failed.
+
+00:02:11.967 --> 00:02:14.333
+A failed server gets no new requests.
+
+00:02:15.800 --> 00:02:20.200
+Now let's follow one request.
+App-2 is failing its health checks.
+
+00:02:20.567 --> 00:02:22.767
+A customer opens the product page.
+
+00:02:23.033 --> 00:02:27.133
+The browser sends GET slash products
+to the load balancer.
+
+00:02:27.433 --> 00:02:32.533
+The balancer checks the pool.
+App-1 is healthy. App-2 is unhealthy.
+
+00:02:32.800 --> 00:02:38.400
+App-3 is healthy. Round robin now
+runs over the healthy servers only.
+
+00:02:38.733 --> 00:02:42.500
+It picks App-3.
+The balancer forwards the request
+
+00:02:42.533 --> 00:02:46.533
+to App-3, and adds headers
+such as X-Forwarded-For.
+
+00:02:47.333 --> 00:02:50.333
+App-3 sends 200 OK back to the balancer.
+
+00:02:50.433 --> 00:02:53.633
+The balancer sends 200 OK to the browser.
+
+00:02:54.167 --> 00:02:59.433
+The customer gets one answer,
+and never knows which server replied.
+
+00:02:59.767 --> 00:03:04.233
+In the background, health checks keep
+running. App-2 stays out of the pool
+
+00:03:04.267 --> 00:03:06.367
+until it passes enough checks
+
+00:03:06.400 --> 00:03:11.167
+in a row. This is the proxy model.
+Some designs forward traffic without
+
+00:03:11.200 --> 00:03:14.700
+ending the client connection.
+We will keep it simple here.
+
+00:03:16.533 --> 00:03:20.033
+A load balancer is powerful,
+but it has limits.
+
+00:03:20.200 --> 00:03:24.600
+First, detection takes time.
+Active checks find problems early.
+
+00:03:25.033 --> 00:03:29.633
+Passive checks learn from real errors,
+so some users may see a failure first.
+
+00:03:30.133 --> 00:03:34.833
+Second, the balancer itself can fail.
+If you have only one, everything behind
+
+00:03:34.867 --> 00:03:40.067
+it becomes unreachable. So production
+systems use redundant balancers.
+
+00:03:40.200 --> 00:03:45.300
+That adds cost and complexity.
+A balancer also cannot fix a single-server
+
+00:03:45.333 --> 00:03:49.400
+setup. With only one backend,
+there is nothing to fail over to.
+
+00:03:50.067 --> 00:03:54.467
+So, a load balancer spreads requests
+across several servers,
+
+00:03:54.600 --> 00:03:58.200
+and it avoids the broken ones.
+It does not make one server
+
+00:03:58.233 --> 00:04:01.400
+faster. Health checks are
+what create availability.
+
+00:04:02.133 --> 00:04:05.800
+And every choice has a trade-off,
+even the balancer itself,
+
+00:04:06.100 --> 00:04:10.233
+which needs a backup.
+Next time you see a slash health endpoint,
+
+00:04:10.300 --> 00:04:12.067
+you will know why it is there.

@@ -476,8 +476,10 @@ const Scene04RequestFlowInner: React.FC = () => {
         <div
           style={{
             position: "absolute",
-            left: POOL_BOXES[1].cx - POOL_BOXES[1].w / 2,
-            width: POOL_BOXES[1].w,
+            // Wider than the card so the label stays on ONE line; centred on the card, inside the 40 px gap between App-2 and App-3.
+            left: POOL_BOXES[1].cx - 220,
+            width: 440,
+            height: 24,
             top: POOL_BOXES[1].cy + POOL_BOXES[1].h / 2 + SPACING.xs,
             display: "flex",
             alignItems: "center",
@@ -493,7 +495,7 @@ const Scene04RequestFlowInner: React.FC = () => {
             filled={BAR_FILLED * getLinearProgress({ frame, startFrame: T14, durationInFrames: BAR_FILL_FRAMES })}
             width={SPACING.huge + SPACING.xl}
           />
-          <Label size="label" variant="muted" style={{ lineHeight: 1 }}>
+          <Label size="label" variant="muted" style={{ lineHeight: 1, whiteSpace: "nowrap" }}>
             Passes in a row
           </Label>
         </div>
