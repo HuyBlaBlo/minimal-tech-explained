@@ -1,4 +1,4 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { MyComposition } from "./Composition";
 import { ComponentShowcase } from "./compositions/ComponentShowcase";
 import { SceneShowcase } from "./compositions/SceneShowcase";
@@ -11,6 +11,7 @@ import { Scene04RequestFlow, SCENE_04_FRAMES } from "./compositions/001-load-bal
 import { Scene05TradeOffs, SCENE_05_FRAMES } from "./compositions/001-load-balancer/Scene05TradeOffs";
 import { Scene06Summary, SCENE_06_FRAMES } from "./compositions/001-load-balancer/Scene06Summary";
 import { ConnectionShowcase } from "./compositions/ConnectionShowcase";
+import { Episode001Thumbnail, THUMB_HEIGHT, THUMB_WIDTH } from "./compositions/001-load-balancer/Thumbnail";
 import { Episode001Master, MASTER_FRAMES } from "./compositions/001-load-balancer/Master";
 import { StyleShowcase, STYLE_SHOWCASE_FRAMES } from "./compositions/StyleShowcase";
 import { ConnectionAudit } from "./components/diagrams";
@@ -105,6 +106,9 @@ export const RemotionRoot: React.FC = () => {
         width={LAYOUT.width}
         height={LAYOUT.height}
       />
+
+      {/* Episode 001 thumbnail (1280x720 still) */}
+      <Still id="Episode001Thumbnail" component={Episode001Thumbnail} width={THUMB_WIDTH} height={THUMB_HEIGHT} />
 
       {/* Episode 001 master (workflow step 12): all six scenes at their global starts, voice once */}
       <Composition
