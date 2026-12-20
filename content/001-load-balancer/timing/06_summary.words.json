@@ -1,0 +1,287 @@
+[
+ {
+  "word": "So,",
+  "start": 0.0,
+  "end": 0.62
+ },
+ {
+  "word": "a",
+  "start": 0.76,
+  "end": 1.16
+ },
+ {
+  "word": "lot",
+  "start": 1.16,
+  "end": 1.32
+ },
+ {
+  "word": "of",
+  "start": 1.32,
+  "end": 1.38
+ },
+ {
+  "word": "balancers",
+  "start": 1.38,
+  "end": 1.88
+ },
+ {
+  "word": "suppress",
+  "start": 1.88,
+  "end": 2.12
+ },
+ {
+  "word": "requests",
+  "start": 2.12,
+  "end": 2.66
+ },
+ {
+  "word": "across",
+  "start": 2.66,
+  "end": 3.06
+ },
+ {
+  "word": "several",
+  "start": 3.06,
+  "end": 3.58
+ },
+ {
+  "word": "servers,",
+  "start": 3.58,
+  "end": 3.88
+ },
+ {
+  "word": "and",
+  "start": 4.18,
+  "end": 4.62
+ },
+ {
+  "word": "it",
+  "start": 4.62,
+  "end": 4.74
+ },
+ {
+  "word": "avoids",
+  "start": 4.74,
+  "end": 5.34
+ },
+ {
+  "word": "the",
+  "start": 5.34,
+  "end": 5.48
+ },
+ {
+  "word": "broken",
+  "start": 5.48,
+  "end": 5.74
+ },
+ {
+  "word": "one.",
+  "start": 5.74,
+  "end": 6.06
+ },
+ {
+  "word": "It",
+  "start": 6.34,
+  "end": 6.9
+ },
+ {
+  "word": "doesn't",
+  "start": 6.9,
+  "end": 7.36
+ },
+ {
+  "word": "make",
+  "start": 7.36,
+  "end": 7.56
+ },
+ {
+  "word": "one",
+  "start": 7.56,
+  "end": 7.78
+ },
+ {
+  "word": "server",
+  "start": 7.78,
+  "end": 8.16
+ },
+ {
+  "word": "faster.",
+  "start": 8.16,
+  "end": 8.54
+ },
+ {
+  "word": "Health",
+  "start": 9.18,
+  "end": 9.5
+ },
+ {
+  "word": "checks",
+  "start": 9.5,
+  "end": 9.82
+ },
+ {
+  "word": "are",
+  "start": 9.82,
+  "end": 10.04
+ },
+ {
+  "word": "what",
+  "start": 10.04,
+  "end": 10.2
+ },
+ {
+  "word": "creates",
+  "start": 10.2,
+  "end": 10.46
+ },
+ {
+  "word": "availability,",
+  "start": 10.46,
+  "end": 11.04
+ },
+ {
+  "word": "and",
+  "start": 11.62,
+  "end": 12.26
+ },
+ {
+  "word": "every",
+  "start": 12.26,
+  "end": 12.6
+ },
+ {
+  "word": "choice",
+  "start": 12.6,
+  "end": 12.9
+ },
+ {
+  "word": "has",
+  "start": 12.9,
+  "end": 13.08
+ },
+ {
+  "word": "a",
+  "start": 13.08,
+  "end": 13.24
+ },
+ {
+  "word": "trade",
+  "start": 13.24,
+  "end": 13.46
+ },
+ {
+  "word": "-off.",
+  "start": 13.46,
+  "end": 13.64
+ },
+ {
+  "word": "Even",
+  "start": 13.8,
+  "end": 14.36
+ },
+ {
+  "word": "the",
+  "start": 14.36,
+  "end": 14.56
+ },
+ {
+  "word": "balancer",
+  "start": 14.56,
+  "end": 14.92
+ },
+ {
+  "word": "itself",
+  "start": 14.92,
+  "end": 15.24
+ },
+ {
+  "word": "will",
+  "start": 15.24,
+  "end": 16.08
+ },
+ {
+  "word": "need",
+  "start": 16.08,
+  "end": 16.28
+ },
+ {
+  "word": "a",
+  "start": 16.28,
+  "end": 16.4
+ },
+ {
+  "word": "backup.",
+  "start": 16.4,
+  "end": 16.68
+ },
+ {
+  "word": "Next",
+  "start": 17.06,
+  "end": 17.58
+ },
+ {
+  "word": "time",
+  "start": 17.58,
+  "end": 17.92
+ },
+ {
+  "word": "you",
+  "start": 17.92,
+  "end": 18.28
+ },
+ {
+  "word": "see",
+  "start": 18.28,
+  "end": 18.5
+ },
+ {
+  "word": "a",
+  "start": 18.5,
+  "end": 18.64
+ },
+ {
+  "word": "Slack",
+  "start": 18.64,
+  "end": 18.88
+ },
+ {
+  "word": "health",
+  "start": 18.88,
+  "end": 19.18
+ },
+ {
+  "word": "endpoint,",
+  "start": 19.18,
+  "end": 19.68
+ },
+ {
+  "word": "you",
+  "start": 19.98,
+  "end": 20.34
+ },
+ {
+  "word": "will",
+  "start": 20.34,
+  "end": 20.44
+ },
+ {
+  "word": "know",
+  "start": 20.44,
+  "end": 20.72
+ },
+ {
+  "word": "why",
+  "start": 20.72,
+  "end": 21.08
+ },
+ {
+  "word": "it's",
+  "start": 21.08,
+  "end": 21.3
+ },
+ {
+  "word": "there.",
+  "start": 21.3,
+  "end": 21.62
+ }
+]

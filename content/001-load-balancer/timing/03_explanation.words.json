@@ -1,0 +1,847 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "load",
+  "start": 0.34,
+  "end": 0.56
+ },
+ {
+  "word": "balancer",
+  "start": 0.56,
+  "end": 1.04
+ },
+ {
+  "word": "is",
+  "start": 1.04,
+  "end": 1.48
+ },
+ {
+  "word": "software",
+  "start": 1.48,
+  "end": 2.26
+ },
+ {
+  "word": "or",
+  "start": 2.26,
+  "end": 2.78
+ },
+ {
+  "word": "hardware",
+  "start": 2.78,
+  "end": 3.26
+ },
+ {
+  "word": "that",
+  "start": 3.26,
+  "end": 3.94
+ },
+ {
+  "word": "is",
+  "start": 3.94,
+  "end": 4.14
+ },
+ {
+  "word": "in",
+  "start": 4.14,
+  "end": 4.32
+ },
+ {
+  "word": "front",
+  "start": 4.32,
+  "end": 4.64
+ },
+ {
+  "word": "of",
+  "start": 4.64,
+  "end": 4.88
+ },
+ {
+  "word": "several",
+  "start": 4.88,
+  "end": 5.34
+ },
+ {
+  "word": "servers.",
+  "start": 5.34,
+  "end": 5.74
+ },
+ {
+  "word": "It",
+  "start": 6.06,
+  "end": 6.46
+ },
+ {
+  "word": "decides",
+  "start": 6.46,
+  "end": 6.84
+ },
+ {
+  "word": "which",
+  "start": 6.84,
+  "end": 7.22
+ },
+ {
+  "word": "server",
+  "start": 7.22,
+  "end": 7.58
+ },
+ {
+  "word": "handles",
+  "start": 7.58,
+  "end": 8.2
+ },
+ {
+  "word": "its",
+  "start": 8.2,
+  "end": 8.54
+ },
+ {
+  "word": "request.",
+  "start": 8.54,
+  "end": 8.92
+ },
+ {
+  "word": "The",
+  "start": 9.26,
+  "end": 9.78
+ },
+ {
+  "word": "group",
+  "start": 9.78,
+  "end": 10.18
+ },
+ {
+  "word": "of",
+  "start": 10.18,
+  "end": 10.44
+ },
+ {
+  "word": "servers",
+  "start": 10.44,
+  "end": 10.86
+ },
+ {
+  "word": "behind",
+  "start": 10.86,
+  "end": 11.2
+ },
+ {
+  "word": "is",
+  "start": 11.2,
+  "end": 11.58
+ },
+ {
+  "word": "called",
+  "start": 11.58,
+  "end": 11.86
+ },
+ {
+  "word": "the",
+  "start": 11.86,
+  "end": 12.18
+ },
+ {
+  "word": "back",
+  "start": 12.18,
+  "end": 12.36
+ },
+ {
+  "word": "-end",
+  "start": 12.36,
+  "end": 12.48
+ },
+ {
+  "word": "pool.",
+  "start": 12.48,
+  "end": 12.7
+ },
+ {
+  "word": "In",
+  "start": 13.28,
+  "end": 13.96
+ },
+ {
+  "word": "our",
+  "start": 13.96,
+  "end": 14.2
+ },
+ {
+  "word": "shop,",
+  "start": 14.2,
+  "end": 14.54
+ },
+ {
+  "word": "the",
+  "start": 14.78,
+  "end": 15.18
+ },
+ {
+  "word": "pool",
+  "start": 15.18,
+  "end": 15.52
+ },
+ {
+  "word": "has",
+  "start": 15.52,
+  "end": 15.8
+ },
+ {
+  "word": "three",
+  "start": 15.8,
+  "end": 16.12
+ },
+ {
+  "word": "servers,",
+  "start": 16.12,
+  "end": 16.66
+ },
+ {
+  "word": "app1,",
+  "start": 16.96,
+  "end": 17.78
+ },
+ {
+  "word": "app2,",
+  "start": 17.86,
+  "end": 18.52
+ },
+ {
+  "word": "and",
+  "start": 18.7,
+  "end": 18.88
+ },
+ {
+  "word": "app3.",
+  "start": 18.88,
+  "end": 19.32
+ },
+ {
+  "word": "Usually,",
+  "start": 19.56,
+  "end": 20.24
+ },
+ {
+  "word": "the",
+  "start": 20.48,
+  "end": 20.94
+ },
+ {
+  "word": "shop's",
+  "start": 20.94,
+  "end": 21.38
+ },
+ {
+  "word": "address",
+  "start": 21.38,
+  "end": 21.64
+ },
+ {
+  "word": "points",
+  "start": 21.64,
+  "end": 22.24
+ },
+ {
+  "word": "to",
+  "start": 22.24,
+  "end": 22.56
+ },
+ {
+  "word": "the",
+  "start": 22.56,
+  "end": 22.88
+ },
+ {
+  "word": "load",
+  "start": 22.88,
+  "end": 23.28
+ },
+ {
+  "word": "balancer,",
+  "start": 23.28,
+  "end": 23.9
+ },
+ {
+  "word": "not",
+  "start": 24.14,
+  "end": 24.98
+ },
+ {
+  "word": "to",
+  "start": 24.98,
+  "end": 25.16
+ },
+ {
+  "word": "one",
+  "start": 25.16,
+  "end": 25.32
+ },
+ {
+  "word": "server.",
+  "start": 25.32,
+  "end": 25.72
+ },
+ {
+  "word": "customer",
+  "start": 25.72,
+  "end": 26.88
+ },
+ {
+  "word": "talks",
+  "start": 26.88,
+  "end": 27.46
+ },
+ {
+  "word": "to",
+  "start": 27.46,
+  "end": 27.72
+ },
+ {
+  "word": "the",
+  "start": 27.72,
+  "end": 28.04
+ },
+ {
+  "word": "balancer,",
+  "start": 28.04,
+  "end": 28.38
+ },
+ {
+  "word": "and",
+  "start": 28.66,
+  "end": 29.56
+ },
+ {
+  "word": "the",
+  "start": 29.56,
+  "end": 29.92
+ },
+ {
+  "word": "balancer",
+  "start": 29.92,
+  "end": 30.3
+ },
+ {
+  "word": "talks",
+  "start": 30.3,
+  "end": 30.92
+ },
+ {
+  "word": "to",
+  "start": 30.92,
+  "end": 31.14
+ },
+ {
+  "word": "the",
+  "start": 31.14,
+  "end": 31.5
+ },
+ {
+  "word": "server.",
+  "start": 31.5,
+  "end": 31.94
+ },
+ {
+  "word": "To",
+  "start": 32.28,
+  "end": 33.0
+ },
+ {
+  "word": "choose",
+  "start": 33.0,
+  "end": 33.4
+ },
+ {
+  "word": "a",
+  "start": 33.4,
+  "end": 33.64
+ },
+ {
+  "word": "server,",
+  "start": 33.64,
+  "end": 34.0
+ },
+ {
+  "word": "the",
+  "start": 34.22,
+  "end": 34.62
+ },
+ {
+  "word": "balancer",
+  "start": 34.62,
+  "end": 35.0
+ },
+ {
+  "word": "uses",
+  "start": 35.0,
+  "end": 35.34
+ },
+ {
+  "word": "an",
+  "start": 35.34,
+  "end": 35.7
+ },
+ {
+  "word": "algorithm,",
+  "start": 35.7,
+  "end": 35.98
+ },
+ {
+  "word": "that",
+  "start": 36.46,
+  "end": 36.96
+ },
+ {
+  "word": "just",
+  "start": 36.96,
+  "end": 37.12
+ },
+ {
+  "word": "means",
+  "start": 37.12,
+  "end": 37.38
+ },
+ {
+  "word": "a",
+  "start": 37.38,
+  "end": 37.66
+ },
+ {
+  "word": "rule.",
+  "start": 37.66,
+  "end": 37.88
+ },
+ {
+  "word": "The",
+  "start": 38.4,
+  "end": 39.12
+ },
+ {
+  "word": "simplest",
+  "start": 39.12,
+  "end": 39.42
+ },
+ {
+  "word": "rule",
+  "start": 39.42,
+  "end": 39.76
+ },
+ {
+  "word": "is",
+  "start": 39.76,
+  "end": 40.08
+ },
+ {
+  "word": "round",
+  "start": 40.08,
+  "end": 40.46
+ },
+ {
+  "word": "-robin,",
+  "start": 40.46,
+  "end": 40.78
+ },
+ {
+  "word": "server1,",
+  "start": 40.96,
+  "end": 41.9
+ },
+ {
+  "word": "server2,",
+  "start": 42.08,
+  "end": 42.72
+ },
+ {
+  "word": "server3,",
+  "start": 43.0,
+  "end": 43.7
+ },
+ {
+  "word": "and",
+  "start": 43.8,
+  "end": 44.26
+ },
+ {
+  "word": "then",
+  "start": 44.26,
+  "end": 44.6
+ },
+ {
+  "word": "again.",
+  "start": 44.6,
+  "end": 44.8
+ },
+ {
+  "word": "All",
+  "start": 45.2,
+  "end": 45.58
+ },
+ {
+  "word": "the",
+  "start": 45.58,
+  "end": 45.74
+ },
+ {
+  "word": "rules",
+  "start": 45.74,
+  "end": 45.9
+ },
+ {
+  "word": "exist,",
+  "start": 45.9,
+  "end": 46.14
+ },
+ {
+  "word": "least",
+  "start": 46.44,
+  "end": 46.96
+ },
+ {
+  "word": "connections.",
+  "start": 46.96,
+  "end": 47.46
+ },
+ {
+  "word": "For",
+  "start": 48.06,
+  "end": 48.42
+ },
+ {
+  "word": "example,",
+  "start": 48.42,
+  "end": 48.76
+ },
+ {
+  "word": "pick",
+  "start": 48.94,
+  "end": 49.4
+ },
+ {
+  "word": "the",
+  "start": 49.4,
+  "end": 49.86
+ },
+ {
+  "word": "server",
+  "start": 49.86,
+  "end": 50.32
+ },
+ {
+  "word": "with",
+  "start": 50.32,
+  "end": 50.64
+ },
+ {
+  "word": "the",
+  "start": 50.64,
+  "end": 50.86
+ },
+ {
+  "word": "fewest",
+  "start": 50.86,
+  "end": 51.32
+ },
+ {
+  "word": "active",
+  "start": 51.32,
+  "end": 51.7
+ },
+ {
+  "word": "connections.",
+  "start": 51.7,
+  "end": 52.18
+ },
+ {
+  "word": "But",
+  "start": 52.94,
+  "end": 53.7
+ },
+ {
+  "word": "the",
+  "start": 53.7,
+  "end": 54.34
+ },
+ {
+  "word": "banister",
+  "start": 54.34,
+  "end": 54.8
+ },
+ {
+  "word": "must",
+  "start": 54.8,
+  "end": 54.98
+ },
+ {
+  "word": "also",
+  "start": 54.98,
+  "end": 55.38
+ },
+ {
+  "word": "know",
+  "start": 55.38,
+  "end": 55.74
+ },
+ {
+  "word": "which",
+  "start": 55.74,
+  "end": 56.04
+ },
+ {
+  "word": "servers",
+  "start": 56.04,
+  "end": 56.52
+ },
+ {
+  "word": "are",
+  "start": 56.52,
+  "end": 56.94
+ },
+ {
+  "word": "working.",
+  "start": 56.94,
+  "end": 57.32
+ },
+ {
+  "word": "So",
+  "start": 57.62,
+  "end": 58.14
+ },
+ {
+  "word": "it",
+  "start": 58.14,
+  "end": 58.36
+ },
+ {
+  "word": "runs",
+  "start": 58.36,
+  "end": 58.54
+ },
+ {
+  "word": "health",
+  "start": 58.54,
+  "end": 58.94
+ },
+ {
+  "word": "check,",
+  "start": 58.94,
+  "end": 59.32
+ },
+ {
+  "word": "an",
+  "start": 59.56,
+  "end": 60.0
+ },
+ {
+  "word": "active",
+  "start": 60.0,
+  "end": 60.46
+ },
+ {
+  "word": "health",
+  "start": 60.46,
+  "end": 60.72
+ },
+ {
+  "word": "check",
+  "start": 60.72,
+  "end": 61.2
+ },
+ {
+  "word": "is",
+  "start": 61.2,
+  "end": 61.68
+ },
+ {
+  "word": "a",
+  "start": 61.68,
+  "end": 62.06
+ },
+ {
+  "word": "test",
+  "start": 62.06,
+  "end": 62.38
+ },
+ {
+  "word": "request,",
+  "start": 62.38,
+  "end": 62.72
+ },
+ {
+  "word": "like",
+  "start": 63.06,
+  "end": 63.58
+ },
+ {
+  "word": "get",
+  "start": 63.58,
+  "end": 64.48
+ },
+ {
+  "word": "select",
+  "start": 64.48,
+  "end": 64.76
+ },
+ {
+  "word": "health,",
+  "start": 64.76,
+  "end": 65.22
+ },
+ {
+  "word": "send",
+  "start": 65.44,
+  "end": 66.02
+ },
+ {
+  "word": "all",
+  "start": 66.02,
+  "end": 66.2
+ },
+ {
+  "word": "the",
+  "start": 66.2,
+  "end": 66.26
+ },
+ {
+  "word": "timer.",
+  "start": 66.26,
+  "end": 66.56
+ },
+ {
+  "word": "A",
+  "start": 67.02,
+  "end": 67.4
+ },
+ {
+  "word": "passive",
+  "start": 67.4,
+  "end": 67.84
+ },
+ {
+  "word": "health",
+  "start": 67.84,
+  "end": 68.24
+ },
+ {
+  "word": "check",
+  "start": 68.24,
+  "end": 68.64
+ },
+ {
+  "word": "watches",
+  "start": 68.64,
+  "end": 69.22
+ },
+ {
+  "word": "real",
+  "start": 69.22,
+  "end": 69.52
+ },
+ {
+  "word": "traffic.",
+  "start": 69.52,
+  "end": 69.9
+ },
+ {
+  "word": "If",
+  "start": 70.28,
+  "end": 70.74
+ },
+ {
+  "word": "real",
+  "start": 70.74,
+  "end": 71.02
+ },
+ {
+  "word": "requests",
+  "start": 71.02,
+  "end": 71.4
+ },
+ {
+  "word": "fail",
+  "start": 71.4,
+  "end": 71.82
+ },
+ {
+  "word": "all",
+  "start": 71.82,
+  "end": 72.06
+ },
+ {
+  "word": "time",
+  "start": 72.06,
+  "end": 72.3
+ },
+ {
+  "word": "out,",
+  "start": 72.3,
+  "end": 72.5
+ },
+ {
+  "word": "the",
+  "start": 72.6,
+  "end": 72.86
+ },
+ {
+  "word": "server",
+  "start": 72.86,
+  "end": 73.26
+ },
+ {
+  "word": "is",
+  "start": 73.26,
+  "end": 73.62
+ },
+ {
+  "word": "marked",
+  "start": 73.62,
+  "end": 74.1
+ },
+ {
+  "word": "as",
+  "start": 74.1,
+  "end": 74.32
+ },
+ {
+  "word": "failed.",
+  "start": 74.32,
+  "end": 74.64
+ },
+ {
+  "word": "A",
+  "start": 75.38,
+  "end": 75.76
+ },
+ {
+  "word": "failed",
+  "start": 75.76,
+  "end": 76.08
+ },
+ {
+  "word": "server",
+  "start": 76.08,
+  "end": 76.48
+ },
+ {
+  "word": "gets",
+  "start": 76.48,
+  "end": 76.8
+ },
+ {
+  "word": "no",
+  "start": 76.8,
+  "end": 77.02
+ },
+ {
+  "word": "new",
+  "start": 77.02,
+  "end": 77.26
+ },
+ {
+  "word": "requests.",
+  "start": 77.26,
+  "end": 77.68
+ }
+]

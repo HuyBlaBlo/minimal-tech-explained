@@ -41,6 +41,13 @@
 | [N]–[M] | [Animate connection / packet] | [Spoken phrase] |
 | [M]–end | [Hold, highlight or transition] | [Spoken phrase] |
 
+**Emphasis targets** (plan what lights up on which spoken word; see `docs/EMPHASIS_GUIDE.md`):
+
+| Cue / spoken word | Target id | State | Level | Notes (list order, spotlight, label change) |
+|---|---|---|---|---|
+| [e.g. 03A-4 "App-1"] | [app-1] | focus | secondary | [label Server -> App-1; then done] |
+| [e.g. 03C-5 "marked as failed"] | [app-2] | alert | primary | [red pulse; chip -> Unhealthy] |
+
 - **Transition:** [Cut / Fade / Slide / None]
 - **Audio / SFX:** [File with license, or none]
 - **Risk to check:** [Clipping / overlap / readability / incorrect logic]
@@ -56,6 +63,7 @@
 
 - [ ] Every scene has one clear purpose and a matching narration cue.
 - [ ] Diagram behavior and error/response logic have been checked.
+- [ ] Every scene lists its emphasis targets (cue -> target -> state); at most one primary emphasis at a time.
 - [ ] On-screen text remains readable at mobile size.
 - [ ] Timings can be updated after recording without redesigning everything.
 - [ ] Existing Remotion components are reused wherever possible.

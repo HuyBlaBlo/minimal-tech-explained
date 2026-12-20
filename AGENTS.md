@@ -13,6 +13,7 @@ Maintain a reusable **React + TypeScript + Remotion** production system for 3–
    - `docs/CHANNEL_BRIEF.md` — audience and editorial direction.
    - `docs/STYLE_GUIDE.md` — visual system and layout.
    - `docs/ANIMATION_GUIDE.md` — frame-based motion standards.
+   - `docs/EMPHASIS_GUIDE.md` — when and how scenes highlight what the narration stresses (`emphasis.ts` tracks).
    - `docs/WORKFLOW.md` — production workflow.
    - `docs/VIDEO_PRODUCTION_STEP_BY_STEP.md` — episode creation process.
    - `docs/ASSETS_AND_AUDIO.md` — assets, audio, subtitles and licensing.

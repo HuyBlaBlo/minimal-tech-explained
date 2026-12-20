@@ -1,6 +1,12 @@
 import React from "react";
 import {
   BASE_COLORS,
+  ROLE_COLORS,
+  ROLE_INK,
+  ROLE_ON,
+  ROLE_FOCUS,
+  RoleName,
+  WHITE,
   FONT_FAMILIES,
   FONT_SIZES,
   FONT_WEIGHTS,
@@ -9,69 +15,118 @@ import {
   COMPONENT_SPACING,
   RADIUS,
   BORDER_WIDTH,
+  EmphasisState,
+  blendColors,
+  withAlpha,
 } from "../../theme";
+import { useEmphasisInput } from "../emphasis/Emphasis";
+import { EmphasisValue, resolveEmphasis } from "../emphasis/engine";
+import { dimOpacity, glowShadow } from "../emphasis/fx";
 
-export type BadgeState = "success" | "warning" | "error" | "neutral" | "primary" | "secondary";
+/**
+ * Colour family of a badge: success = green, warning = orange, error = danger red, neutral = muted
+ * grey, primary / secondary / probe = neutral slate (tags and label chips are never a role colour),
+ * server = cyan. Status badges are outlined chips; they never turn into a solid fill.
+ */
+export type BadgeState =
+  | "success"
+  | "warning"
+  | "error"
+  | "neutral"
+  | "primary"
+  | "secondary"
+  | "probe"
+  | "server";
 
 export interface BadgeProps {
   label: string;
+  /** Leading icon so state is never conveyed by colour alone. */
+  icon?: React.ReactNode;
   state?: BadgeState;
   variant?: "solid" | "outline" | "subtle";
+  /** 0..1 amount of emphasis, or the full value from useEmphasis() / <Emphasis>: brighter border and text, small glow. */
+  emphasis?: number | EmphasisValue;
+  /** Target id in the scene emphasis track. */
+  emphasisTarget?: string;
+  emphasisState?: EmphasisState;
   style?: React.CSSProperties;
 }
 
 interface StateColorConfig {
-  color: string;
-  bgSubtle: string;
+  /** Text / outline colour on the dark canvas. */
+  ink: string;
+  /** Brighter tint used when stressed. */
+  focus: string;
+  /** Solid fill colour and the text on it (variant "solid" only). */
+  solid: string;
+  on: string;
 }
 
+const cfgOf = (role: RoleName): StateColorConfig => ({
+  ink: ROLE_INK[role],
+  focus: ROLE_FOCUS[role],
+  solid: ROLE_COLORS[role],
+  on: ROLE_ON[role],
+});
 const STATE_COLORS: Record<BadgeState, StateColorConfig> = {
-  success: {
-    color: BASE_COLORS.success,
-    bgSubtle: "rgba(139, 224, 167, 0.12)",
-  },
-  warning: {
-    color: BASE_COLORS.warning,
-    bgSubtle: "rgba(245, 192, 99, 0.12)",
-  },
-  error: {
-    color: BASE_COLORS.error,
-    bgSubtle: "rgba(240, 120, 120, 0.12)",
-  },
+  success: cfgOf("success"),
+  warning: cfgOf("warning"),
+  error: cfgOf("danger"),
   neutral: {
-    color: BASE_COLORS.muted,
-    bgSubtle: "rgba(155, 174, 176, 0.12)",
+    ink: BASE_COLORS.muted,
+    focus: WHITE,
+    solid: ROLE_COLORS.neutral,
+    on: ROLE_ON.neutral,
   },
-  primary: {
-    color: BASE_COLORS.primary,
-    bgSubtle: "rgba(125, 227, 209, 0.12)",
-  },
-  secondary: {
-    color: BASE_COLORS.secondary,
-    bgSubtle: "rgba(140, 168, 255, 0.12)",
-  },
+  primary: cfgOf("probe"),
+  secondary: cfgOf("probe"),
+  probe: cfgOf("probe"),
+  server: cfgOf("server"),
 };
 
+/** Small pill: coloured by role, icon + label. Subtle / outline for secondary things, solid for the stressed one. */
 export const Badge: React.FC<BadgeProps> = ({
   label,
+  icon,
   state = "neutral",
   variant = "subtle",
+  emphasis: emphasisProp,
+  emphasisTarget,
+  emphasisState,
   style,
 }) => {
   const cfg = STATE_COLORS[state];
+  const emphasis = useEmphasisInput(emphasisProp, emphasisTarget);
+  const e = resolveEmphasis(
+    emphasis,
+    emphasisState ?? (typeof emphasis === "number" ? "focus" : undefined),
+  );
 
-  let bg: string = cfg.bgSubtle;
-  let text: string = cfg.color;
-  let border: string = `${BORDER_WIDTH.hairline}px solid ${cfg.color}40`;
+  let bg: string = withAlpha(cfg.ink, 0.14);
+  let text: string = cfg.ink;
+  let border: string = `${BORDER_WIDTH.hairline}px solid ${withAlpha(cfg.ink, 0.5)}`;
 
   if (variant === "outline") {
     bg = "transparent";
-    border = `${BORDER_WIDTH.default}px solid ${cfg.color}`;
+    border = `${BORDER_WIDTH.default}px solid ${cfg.ink}`;
   } else if (variant === "solid") {
-    bg = cfg.color;
-    text = BASE_COLORS.background;
+    bg = cfg.solid;
+    text = cfg.on;
     border = "none";
   }
+  // Emphasis: brighter border and text (never a solid fill); a caller's opaque background is kept.
+  if (variant !== "solid" && e.strength > 0.01) {
+    border = `${BORDER_WIDTH.default}px solid ${blendColors(cfg.ink, cfg.focus, e.strength)}`;
+    text = blendColors(cfg.ink, cfg.focus, e.strength);
+    if (typeof style?.backgroundColor !== "string") {
+      bg = withAlpha(cfg.ink, 0.14 + 0.1 * e.strength);
+    }
+  }
+  if (typeof style?.backgroundColor === "string") {
+    bg = style.backgroundColor;
+  }
+
+  const shadow = glowShadow(e, cfg.ink);
 
   return (
     <span
@@ -86,13 +141,18 @@ export const Badge: React.FC<BadgeProps> = ({
         letterSpacing: LETTER_SPACING.wide,
         textTransform: "uppercase",
         color: text,
-        backgroundColor: bg,
         border,
-        borderRadius: RADIUS.sm,
+        borderRadius: RADIUS.full,
         padding: `${COMPONENT_SPACING.badgePadding.y}px ${COMPONENT_SPACING.badgePadding.x}px`,
+        gap: icon ? 6 : undefined,
+        boxShadow: shadow || undefined,
+        opacity: dimOpacity(e),
+        transform: e.scale !== 1 ? `scale(${e.scale})` : undefined,
         ...style,
+        backgroundColor: bg,
       }}
     >
+      {icon}
       {label}
     </span>
   );

@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { BASE_COLORS, LAYOUT, SPACING, SEMANTIC_COLORS, FONT_FAMILIES, FONT_SIZES, FONT_WEIGHTS, RADIUS } from "../theme";
+import { BASE_COLORS, LAYOUT, SPACING, SEMANTIC_COLORS, FONT_FAMILIES, FONT_SIZES, FONT_WEIGHTS, RADIUS, SHADOWS } from "../theme";
 import { Badge, BadgeState, Label, SceneTitle } from "../components";
 import { Connection } from "../components/diagrams/Connection";
 import { AnimatedArrow } from "../components/diagrams/AnimatedArrow";
@@ -306,7 +306,7 @@ export const RequestFlowScene: React.FC<RequestFlowSceneProps> = ({
               borderRadius: RADIUS.md,
               padding: `8px 16px`,
               backdropFilter: "blur(8px)",
-              boxShadow: "0 4px 16px rgba(0, 0, 0, 0.4)",
+              boxShadow: SHADOWS.soft,
               zIndex: 20,
             }}
           >

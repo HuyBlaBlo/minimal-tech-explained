@@ -1,0 +1,470 @@
+[
+ {
+  "word": "A",
+  "start": 0.36,
+  "end": 0.46,
+  "probability": 0.079
+ },
+ {
+  "word": "load",
+  "start": 0.46,
+  "end": 0.6,
+  "probability": 0.285
+ },
+ {
+  "word": "balancer",
+  "start": 0.6,
+  "end": 0.96,
+  "probability": 0.968
+ },
+ {
+  "word": "is",
+  "start": 0.96,
+  "end": 1.22,
+  "probability": 0.986
+ },
+ {
+  "word": "powerful,",
+  "start": 1.22,
+  "end": 2.06,
+  "probability": 0.809
+ },
+ {
+  "word": "but",
+  "start": 2.24,
+  "end": 2.34,
+  "probability": 0.432
+ },
+ {
+  "word": "it",
+  "start": 2.34,
+  "end": 2.88,
+  "probability": 0.895
+ },
+ {
+  "word": "has",
+  "start": 2.88,
+  "end": 3.04,
+  "probability": 0.808
+ },
+ {
+  "word": "limits.",
+  "start": 3.04,
+  "end": 3.62,
+  "probability": 0.719
+ },
+ {
+  "word": "First,",
+  "start": 4.02,
+  "end": 4.36,
+  "probability": 0.697
+ },
+ {
+  "word": "detection",
+  "start": 4.7,
+  "end": 4.88,
+  "probability": 0.674
+ },
+ {
+  "word": "takes",
+  "start": 4.92,
+  "end": 5.42,
+  "probability": 0.926
+ },
+ {
+  "word": "time.",
+  "start": 5.42,
+  "end": 6.02,
+  "probability": 0.499
+ },
+ {
+  "word": "Active",
+  "start": 6.52,
+  "end": 6.7,
+  "probability": 0.849
+ },
+ {
+  "word": "checks",
+  "start": 6.7,
+  "end": 6.96,
+  "probability": 0.083
+ },
+ {
+  "word": "find",
+  "start": 6.96,
+  "end": 7.3,
+  "probability": 0.433
+ },
+ {
+  "word": "problems",
+  "start": 7.3,
+  "end": 7.56,
+  "probability": 0.859
+ },
+ {
+  "word": "early.",
+  "start": 7.56,
+  "end": 8.21,
+  "probability": 0.89
+ },
+ {
+  "word": "Passive",
+  "start": 8.88,
+  "end": 9.26,
+  "probability": 0.003
+ },
+ {
+  "word": "checks",
+  "start": 9.26,
+  "end": 9.44,
+  "probability": 0.943
+ },
+ {
+  "word": "learn",
+  "start": 9.44,
+  "end": 9.72,
+  "probability": 0.783
+ },
+ {
+  "word": "from",
+  "start": 9.72,
+  "end": 9.98,
+  "probability": 0.991
+ },
+ {
+  "word": "real",
+  "start": 9.98,
+  "end": 10.22,
+  "probability": 0.988
+ },
+ {
+  "word": "errors,",
+  "start": 10.22,
+  "end": 10.78,
+  "probability": 0.709
+ },
+ {
+  "word": "so",
+  "start": 11.04,
+  "end": 11.14,
+  "probability": 0.755
+ },
+ {
+  "word": "some",
+  "start": 11.14,
+  "end": 11.48,
+  "probability": 0.934
+ },
+ {
+  "word": "users",
+  "start": 11.48,
+  "end": 11.74,
+  "probability": 0.945
+ },
+ {
+  "word": "may",
+  "start": 11.74,
+  "end": 11.94,
+  "probability": 0.966
+ },
+ {
+  "word": "see",
+  "start": 11.94,
+  "end": 12.22,
+  "probability": 0.968
+ },
+ {
+  "word": "a",
+  "start": 12.22,
+  "end": 12.36,
+  "probability": 0.96
+ },
+ {
+  "word": "failure",
+  "start": 12.36,
+  "end": 12.68,
+  "probability": 0.863
+ },
+ {
+  "word": "first.",
+  "start": 12.68,
+  "end": 13.22,
+  "probability": 0.964
+ },
+ {
+  "word": "Second,",
+  "start": 13.98,
+  "end": 14.48,
+  "probability": 0.957
+ },
+ {
+  "word": "the",
+  "start": 14.64,
+  "end": 14.68,
+  "probability": 0.679
+ },
+ {
+  "word": "balancer",
+  "start": 14.68,
+  "end": 15.0,
+  "probability": 0.985
+ },
+ {
+  "word": "itself",
+  "start": 15.0,
+  "end": 15.4,
+  "probability": 0.988
+ },
+ {
+  "word": "can",
+  "start": 15.7,
+  "end": 15.8,
+  "probability": 0.972
+ },
+ {
+  "word": "fail.",
+  "start": 15.8,
+  "end": 16.34,
+  "probability": 0.952
+ },
+ {
+  "word": "If",
+  "start": 16.78,
+  "end": 16.88,
+  "probability": 0.897
+ },
+ {
+  "word": "you",
+  "start": 16.88,
+  "end": 17.0,
+  "probability": 0.992
+ },
+ {
+  "word": "have",
+  "start": 17.0,
+  "end": 17.18,
+  "probability": 0.964
+ },
+ {
+  "word": "only",
+  "start": 17.18,
+  "end": 17.3,
+  "probability": 0.241
+ },
+ {
+  "word": "one,",
+  "start": 17.3,
+  "end": 17.58,
+  "probability": 0.94
+ },
+ {
+  "word": "everything",
+  "start": 18.06,
+  "end": 18.18,
+  "probability": 0.969
+ },
+ {
+  "word": "behind",
+  "start": 18.18,
+  "end": 18.7,
+  "probability": 0.973
+ },
+ {
+  "word": "it",
+  "start": 18.7,
+  "end": 18.84,
+  "probability": 0.129
+ },
+ {
+  "word": "becomes",
+  "start": 18.84,
+  "end": 19.06,
+  "probability": 0.905
+ },
+ {
+  "word": "unreachable.",
+  "start": 19.06,
+  "end": 19.61,
+  "probability": 0.969
+ },
+ {
+  "word": "So",
+  "start": 20.68,
+  "end": 20.78,
+  "probability": 0.906
+ },
+ {
+  "word": "production",
+  "start": 20.78,
+  "end": 21.32,
+  "probability": 0.159
+ },
+ {
+  "word": "systems",
+  "start": 21.32,
+  "end": 21.72,
+  "probability": 0.724
+ },
+ {
+  "word": "use",
+  "start": 21.72,
+  "end": 22.22,
+  "probability": 0.878
+ },
+ {
+  "word": "redundant",
+  "start": 22.22,
+  "end": 22.76,
+  "probability": 0.966
+ },
+ {
+  "word": "balancers.",
+  "start": 22.76,
+  "end": 23.68,
+  "probability": 0.605
+ },
+ {
+  "word": "That",
+  "start": 24.02,
+  "end": 24.12,
+  "probability": 0.274
+ },
+ {
+  "word": "adds",
+  "start": 24.12,
+  "end": 24.34,
+  "probability": 0.786
+ },
+ {
+  "word": "cost",
+  "start": 24.38,
+  "end": 24.76,
+  "probability": 0.851
+ },
+ {
+  "word": "and",
+  "start": 24.98,
+  "end": 25.08,
+  "probability": 0.937
+ },
+ {
+  "word": "complexity.",
+  "start": 25.08,
+  "end": 25.63,
+  "probability": 0.983
+ },
+ {
+  "word": "A",
+  "start": 26.84,
+  "end": 26.94,
+  "probability": 0.972
+ },
+ {
+  "word": "balancer",
+  "start": 26.94,
+  "end": 27.26,
+  "probability": 0.991
+ },
+ {
+  "word": "also",
+  "start": 27.26,
+  "end": 27.6,
+  "probability": 0.977
+ },
+ {
+  "word": "cannot",
+  "start": 27.6,
+  "end": 28.0,
+  "probability": 0.852
+ },
+ {
+  "word": "fix",
+  "start": 28.0,
+  "end": 28.32,
+  "probability": 0.002
+ },
+ {
+  "word": "a",
+  "start": 28.32,
+  "end": 28.5,
+  "probability": 0.903
+ },
+ {
+  "word": "single-server",
+  "start": 28.5,
+  "end": 29.18,
+  "probability": 0.463
+ },
+ {
+  "word": "setup.",
+  "start": 29.18,
+  "end": 29.68,
+  "probability": 0.642
+ },
+ {
+  "word": "With",
+  "start": 30.16,
+  "end": 30.26,
+  "probability": 0.104
+ },
+ {
+  "word": "only",
+  "start": 30.26,
+  "end": 30.54,
+  "probability": 0.948
+ },
+ {
+  "word": "one",
+  "start": 30.54,
+  "end": 30.62,
+  "probability": 0.0
+ },
+ {
+  "word": "backend,",
+  "start": 30.62,
+  "end": 31.1,
+  "probability": 0.847
+ },
+ {
+  "word": "there",
+  "start": 31.3,
+  "end": 31.4,
+  "probability": 0.491
+ },
+ {
+  "word": "is",
+  "start": 31.4,
+  "end": 31.54,
+  "probability": 0.55
+ },
+ {
+  "word": "nothing",
+  "start": 31.54,
+  "end": 31.82,
+  "probability": 0.956
+ },
+ {
+  "word": "to",
+  "start": 31.82,
+  "end": 32.14,
+  "probability": 0.962
+ },
+ {
+  "word": "fail",
+  "start": 32.14,
+  "end": 32.32,
+  "probability": 0.466
+ },
+ {
+  "word": "over",
+  "start": 32.32,
+  "end": 32.56,
+  "probability": 0.685
+ },
+ {
+  "word": "to.",
+  "start": 32.56,
+  "end": 33.0,
+  "probability": 0.731
+ }
+]

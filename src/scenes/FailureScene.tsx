@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import {
   BASE_COLORS,
+  SHADOWS,
   LAYOUT,
   SPACING,
   FONT_FAMILIES,
@@ -333,7 +334,7 @@ export const FailureScene: React.FC<FailureSceneProps> = ({
               borderRadius: RADIUS.md,
               padding: `8px 18px`,
               backdropFilter: "blur(8px)",
-              boxShadow: "0 4px 20px rgba(0, 0, 0, 0.5)",
+              boxShadow: SHADOWS.popover,
               zIndex: 25,
             }}
           >

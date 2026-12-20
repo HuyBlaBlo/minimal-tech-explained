@@ -2,6 +2,7 @@ import React from "react";
 import {
   SEMANTIC_COLORS,
   BASE_COLORS,
+  SHADOWS,
   FONT_FAMILIES,
   FONT_SIZES,
   FONT_WEIGHTS,
@@ -122,7 +123,7 @@ export const Connection: React.FC<ConnectionProps> = ({
             stroke={resolvedColor}
             strokeWidth={1.5}
             style={{
-              filter: "drop-shadow(0 4px 10px rgba(0, 0, 0, 0.6))",
+              filter: `drop-shadow(${SHADOWS.dropSvg})`,
             }}
           />
           <text

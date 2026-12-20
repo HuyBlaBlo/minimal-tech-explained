@@ -1,6 +1,7 @@
 import React from "react";
 import {
   BASE_COLORS,
+  SHADOWS,
   SEMANTIC_COLORS,
   FONT_FAMILIES,
   FONT_SIZES,
@@ -40,7 +41,7 @@ export const CodePanel: React.FC<CodePanelProps> = ({
         overflow: "hidden",
         width,
         maxWidth,
-        boxShadow: "0 12px 32px rgba(0, 0, 0, 0.45)",
+        boxShadow: SHADOWS.panel,
         ...style,
       }}
     >

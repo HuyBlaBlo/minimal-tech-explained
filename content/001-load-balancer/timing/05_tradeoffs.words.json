@@ -1,0 +1,407 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "word": "lot",
+  "start": 0.46,
+  "end": 0.62
+ },
+ {
+  "word": "of",
+  "start": 0.62,
+  "end": 0.66
+ },
+ {
+  "word": "balancers",
+  "start": 0.66,
+  "end": 1.06
+ },
+ {
+  "word": "are",
+  "start": 1.06,
+  "end": 1.22
+ },
+ {
+  "word": "powerful,",
+  "start": 1.22,
+  "end": 1.68
+ },
+ {
+  "word": "but",
+  "start": 2.06,
+  "end": 2.42
+ },
+ {
+  "word": "it",
+  "start": 2.42,
+  "end": 2.88
+ },
+ {
+  "word": "has",
+  "start": 2.88,
+  "end": 3.02
+ },
+ {
+  "word": "limits.",
+  "start": 3.02,
+  "end": 3.42
+ },
+ {
+  "word": "First,",
+  "start": 3.76,
+  "end": 4.22
+ },
+ {
+  "word": "detection",
+  "start": 4.4,
+  "end": 4.94
+ },
+ {
+  "word": "takes",
+  "start": 4.94,
+  "end": 5.42
+ },
+ {
+  "word": "time",
+  "start": 5.42,
+  "end": 5.96
+ },
+ {
+  "word": "to",
+  "start": 5.96,
+  "end": 6.18
+ },
+ {
+  "word": "active",
+  "start": 6.18,
+  "end": 6.7
+ },
+ {
+  "word": "check",
+  "start": 6.7,
+  "end": 6.96
+ },
+ {
+  "word": "file",
+  "start": 6.96,
+  "end": 7.3
+ },
+ {
+  "word": "problem",
+  "start": 7.3,
+  "end": 7.64
+ },
+ {
+  "word": "early.",
+  "start": 7.64,
+  "end": 8.14
+ },
+ {
+  "word": "The",
+  "start": 8.34,
+  "end": 8.9
+ },
+ {
+  "word": "patch",
+  "start": 8.9,
+  "end": 9.14
+ },
+ {
+  "word": "check",
+  "start": 9.14,
+  "end": 9.46
+ },
+ {
+  "word": "learns",
+  "start": 9.46,
+  "end": 9.7
+ },
+ {
+  "word": "from",
+  "start": 9.7,
+  "end": 9.98
+ },
+ {
+  "word": "real",
+  "start": 9.98,
+  "end": 10.22
+ },
+ {
+  "word": "errors,",
+  "start": 10.22,
+  "end": 10.68
+ },
+ {
+  "word": "so",
+  "start": 10.92,
+  "end": 11.18
+ },
+ {
+  "word": "some",
+  "start": 11.18,
+  "end": 11.48
+ },
+ {
+  "word": "users",
+  "start": 11.48,
+  "end": 11.74
+ },
+ {
+  "word": "may",
+  "start": 11.74,
+  "end": 11.94
+ },
+ {
+  "word": "see",
+  "start": 11.94,
+  "end": 12.22
+ },
+ {
+  "word": "a",
+  "start": 12.22,
+  "end": 12.36
+ },
+ {
+  "word": "failure",
+  "start": 12.36,
+  "end": 12.7
+ },
+ {
+  "word": "first.",
+  "start": 12.7,
+  "end": 12.94
+ },
+ {
+  "word": "Second,",
+  "start": 13.62,
+  "end": 14.3
+ },
+ {
+  "word": "the",
+  "start": 14.64,
+  "end": 14.66
+ },
+ {
+  "word": "balancer",
+  "start": 14.66,
+  "end": 15.0
+ },
+ {
+  "word": "itself",
+  "start": 15.0,
+  "end": 15.44
+ },
+ {
+  "word": "can",
+  "start": 15.44,
+  "end": 15.8
+ },
+ {
+  "word": "fail.",
+  "start": 15.8,
+  "end": 16.12
+ },
+ {
+  "word": "If",
+  "start": 16.34,
+  "end": 16.9
+ },
+ {
+  "word": "you",
+  "start": 16.9,
+  "end": 17.02
+ },
+ {
+  "word": "have",
+  "start": 17.02,
+  "end": 17.18
+ },
+ {
+  "word": "a",
+  "start": 17.18,
+  "end": 17.2
+ },
+ {
+  "word": "new",
+  "start": 17.2,
+  "end": 17.36
+ },
+ {
+  "word": "one,",
+  "start": 17.36,
+  "end": 17.52
+ },
+ {
+  "word": "everything",
+  "start": 17.88,
+  "end": 18.18
+ },
+ {
+  "word": "behind",
+  "start": 18.18,
+  "end": 18.66
+ },
+ {
+  "word": "becomes",
+  "start": 18.66,
+  "end": 18.96
+ },
+ {
+  "word": "unreachable.",
+  "start": 18.96,
+  "end": 19.88
+ },
+ {
+  "word": "So",
+  "start": 20.22,
+  "end": 20.7
+ },
+ {
+  "word": "production",
+  "start": 20.7,
+  "end": 21.32
+ },
+ {
+  "word": "systems",
+  "start": 21.32,
+  "end": 21.74
+ },
+ {
+  "word": "use",
+  "start": 21.74,
+  "end": 22.22
+ },
+ {
+  "word": "redundant",
+  "start": 22.22,
+  "end": 22.76
+ },
+ {
+  "word": "balancers,",
+  "start": 22.76,
+  "end": 23.68
+ },
+ {
+  "word": "thus",
+  "start": 23.68,
+  "end": 24.2
+ },
+ {
+  "word": "add",
+  "start": 24.2,
+  "end": 24.38
+ },
+ {
+  "word": "cost",
+  "start": 24.38,
+  "end": 24.76
+ },
+ {
+  "word": "and",
+  "start": 24.76,
+  "end": 25.08
+ },
+ {
+  "word": "complexity.",
+  "start": 25.08,
+  "end": 25.64
+ },
+ {
+  "word": "A",
+  "start": 26.28,
+  "end": 26.86
+ },
+ {
+  "word": "balancer",
+  "start": 26.86,
+  "end": 27.26
+ },
+ {
+  "word": "also",
+  "start": 27.26,
+  "end": 27.56
+ },
+ {
+  "word": "cannot",
+  "start": 27.56,
+  "end": 28.0
+ },
+ {
+  "word": "fit",
+  "start": 28.0,
+  "end": 28.3
+ },
+ {
+  "word": "a",
+  "start": 28.3,
+  "end": 28.48
+ },
+ {
+  "word": "single",
+  "start": 28.48,
+  "end": 28.8
+ },
+ {
+  "word": "server",
+  "start": 28.8,
+  "end": 29.12
+ },
+ {
+  "word": "setup,",
+  "start": 29.12,
+  "end": 29.52
+ },
+ {
+  "word": "with",
+  "start": 29.74,
+  "end": 30.28
+ },
+ {
+  "word": "only",
+  "start": 30.28,
+  "end": 30.52
+ },
+ {
+  "word": "backend,",
+  "start": 30.52,
+  "end": 30.9
+ },
+ {
+  "word": "there",
+  "start": 31.12,
+  "end": 31.4
+ },
+ {
+  "word": "is",
+  "start": 31.4,
+  "end": 31.52
+ },
+ {
+  "word": "nothing",
+  "start": 31.52,
+  "end": 31.86
+ },
+ {
+  "word": "to",
+  "start": 31.86,
+  "end": 32.14
+ },
+ {
+  "word": "fall",
+  "start": 32.14,
+  "end": 32.34
+ },
+ {
+  "word": "over",
+  "start": 32.34,
+  "end": 32.58
+ },
+ {
+  "word": "to.",
+  "start": 32.58,
+  "end": 32.74
+ }
+]

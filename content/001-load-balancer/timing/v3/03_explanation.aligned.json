@@ -1,0 +1,1022 @@
+[
+ {
+  "word": "A",
+  "start": 0.2,
+  "end": 0.3,
+  "probability": 0.108
+ },
+ {
+  "word": "load",
+  "start": 0.3,
+  "end": 0.56,
+  "probability": 0.925
+ },
+ {
+  "word": "balancer",
+  "start": 0.56,
+  "end": 1.06,
+  "probability": 0.727
+ },
+ {
+  "word": "is",
+  "start": 1.06,
+  "end": 1.5,
+  "probability": 0.985
+ },
+ {
+  "word": "software",
+  "start": 1.5,
+  "end": 2.26,
+  "probability": 0.816
+ },
+ {
+  "word": "or",
+  "start": 2.3,
+  "end": 2.78,
+  "probability": 0.915
+ },
+ {
+  "word": "hardware",
+  "start": 3.16,
+  "end": 3.26,
+  "probability": 0.976
+ },
+ {
+  "word": "that",
+  "start": 3.26,
+  "end": 3.94,
+  "probability": 0.411
+ },
+ {
+  "word": "sits",
+  "start": 3.94,
+  "end": 4.2,
+  "probability": 0.221
+ },
+ {
+  "word": "in",
+  "start": 4.2,
+  "end": 4.4,
+  "probability": 0.991
+ },
+ {
+  "word": "front",
+  "start": 4.4,
+  "end": 4.7,
+  "probability": 0.996
+ },
+ {
+  "word": "of",
+  "start": 4.7,
+  "end": 4.88,
+  "probability": 0.996
+ },
+ {
+  "word": "several",
+  "start": 4.88,
+  "end": 5.32,
+  "probability": 0.987
+ },
+ {
+  "word": "servers.",
+  "start": 5.32,
+  "end": 6.06,
+  "probability": 0.736
+ },
+ {
+  "word": "It",
+  "start": 6.36,
+  "end": 6.46,
+  "probability": 0.715
+ },
+ {
+  "word": "decides",
+  "start": 6.46,
+  "end": 6.84,
+  "probability": 0.876
+ },
+ {
+  "word": "which",
+  "start": 6.84,
+  "end": 7.22,
+  "probability": 0.993
+ },
+ {
+  "word": "server",
+  "start": 7.22,
+  "end": 7.58,
+  "probability": 0.824
+ },
+ {
+  "word": "handles",
+  "start": 7.58,
+  "end": 8.2,
+  "probability": 0.946
+ },
+ {
+  "word": "each",
+  "start": 8.2,
+  "end": 8.56,
+  "probability": 0.227
+ },
+ {
+  "word": "request.",
+  "start": 8.56,
+  "end": 9.2,
+  "probability": 0.832
+ },
+ {
+  "word": "The",
+  "start": 9.7,
+  "end": 9.8,
+  "probability": 0.898
+ },
+ {
+  "word": "group",
+  "start": 9.8,
+  "end": 10.18,
+  "probability": 0.962
+ },
+ {
+  "word": "of",
+  "start": 10.18,
+  "end": 10.44,
+  "probability": 0.994
+ },
+ {
+  "word": "servers",
+  "start": 10.44,
+  "end": 10.86,
+  "probability": 0.923
+ },
+ {
+  "word": "behind",
+  "start": 10.86,
+  "end": 11.24,
+  "probability": 0.893
+ },
+ {
+  "word": "it",
+  "start": 11.24,
+  "end": 11.56,
+  "probability": 0.25
+ },
+ {
+  "word": "is",
+  "start": 11.56,
+  "end": 11.64,
+  "probability": 0.841
+ },
+ {
+  "word": "called",
+  "start": 11.64,
+  "end": 11.86,
+  "probability": 0.996
+ },
+ {
+  "word": "the",
+  "start": 11.86,
+  "end": 12.18,
+  "probability": 0.893
+ },
+ {
+  "word": "backend",
+  "start": 12.18,
+  "end": 12.42,
+  "probability": 0.186
+ },
+ {
+  "word": "pool.",
+  "start": 12.42,
+  "end": 13.0,
+  "probability": 0.884
+ },
+ {
+  "word": "In",
+  "start": 13.9,
+  "end": 14.0,
+  "probability": 0.968
+ },
+ {
+  "word": "our",
+  "start": 14.0,
+  "end": 14.2,
+  "probability": 0.994
+ },
+ {
+  "word": "shop,",
+  "start": 14.2,
+  "end": 14.7,
+  "probability": 0.644
+ },
+ {
+  "word": "the",
+  "start": 15.08,
+  "end": 15.18,
+  "probability": 0.457
+ },
+ {
+  "word": "pool",
+  "start": 15.18,
+  "end": 15.52,
+  "probability": 0.971
+ },
+ {
+  "word": "has",
+  "start": 15.52,
+  "end": 15.82,
+  "probability": 0.984
+ },
+ {
+  "word": "three",
+  "start": 15.82,
+  "end": 16.12,
+  "probability": 0.646
+ },
+ {
+  "word": "servers:",
+  "start": 16.12,
+  "end": 16.88,
+  "probability": 0.728
+ },
+ {
+  "word": "App-1,",
+  "start": 17.24,
+  "end": 17.88,
+  "probability": 0.501
+ },
+ {
+  "word": "App-2,",
+  "start": 18.08,
+  "end": 18.68,
+  "probability": 0.764
+ },
+ {
+  "word": "and",
+  "start": 18.84,
+  "end": 18.9,
+  "probability": 0.791
+ },
+ {
+  "word": "App-3.",
+  "start": 18.9,
+  "end": 19.52,
+  "probability": 0.894
+ },
+ {
+  "word": "Usually,",
+  "start": 19.92,
+  "end": 20.42,
+  "probability": 0.938
+ },
+ {
+  "word": "the",
+  "start": 20.88,
+  "end": 20.98,
+  "probability": 0.702
+ },
+ {
+  "word": "shop's",
+  "start": 20.98,
+  "end": 21.38,
+  "probability": 0.861
+ },
+ {
+  "word": "address",
+  "start": 21.42,
+  "end": 21.64,
+  "probability": 0.752
+ },
+ {
+  "word": "points",
+  "start": 21.64,
+  "end": 22.24,
+  "probability": 0.849
+ },
+ {
+  "word": "to",
+  "start": 22.24,
+  "end": 22.6,
+  "probability": 0.984
+ },
+ {
+  "word": "the",
+  "start": 22.6,
+  "end": 22.92,
+  "probability": 0.93
+ },
+ {
+  "word": "load",
+  "start": 22.92,
+  "end": 23.28,
+  "probability": 0.97
+ },
+ {
+  "word": "balancer,",
+  "start": 23.28,
+  "end": 23.98,
+  "probability": 0.887
+ },
+ {
+  "word": "not",
+  "start": 24.8,
+  "end": 24.92,
+  "probability": 0.772
+ },
+ {
+  "word": "to",
+  "start": 25.06,
+  "end": 25.16,
+  "probability": 0.983
+ },
+ {
+  "word": "one",
+  "start": 25.16,
+  "end": 25.32,
+  "probability": 0.979
+ },
+ {
+  "word": "server.",
+  "start": 25.32,
+  "end": 25.72,
+  "probability": 0.966
+ },
+ {
+  "word": "Customers",
+  "start": 26.6,
+  "end": 27.12,
+  "probability": 0.906
+ },
+ {
+  "word": "talk",
+  "start": 27.12,
+  "end": 27.44,
+  "probability": 0.933
+ },
+ {
+  "word": "to",
+  "start": 27.6,
+  "end": 27.7,
+  "probability": 0.994
+ },
+ {
+  "word": "the",
+  "start": 27.7,
+  "end": 27.98,
+  "probability": 0.965
+ },
+ {
+  "word": "balancer.",
+  "start": 27.98,
+  "end": 28.62,
+  "probability": 0.545
+ },
+ {
+  "word": "The",
+  "start": 29.36,
+  "end": 29.8,
+  "probability": 0.017
+ },
+ {
+  "word": "balancer",
+  "start": 29.8,
+  "end": 29.98,
+  "probability": 0.651
+ },
+ {
+  "word": "talks",
+  "start": 29.98,
+  "end": 30.34,
+  "probability": 0.0
+ },
+ {
+  "word": "to",
+  "start": 30.34,
+  "end": 31.12,
+  "probability": 0.992
+ },
+ {
+  "word": "the",
+  "start": 31.12,
+  "end": 31.5,
+  "probability": 0.955
+ },
+ {
+  "word": "servers.",
+  "start": 31.5,
+  "end": 32.18,
+  "probability": 0.189
+ },
+ {
+  "word": "To",
+  "start": 32.86,
+  "end": 33.02,
+  "probability": 0.194
+ },
+ {
+  "word": "choose",
+  "start": 33.04,
+  "end": 33.38,
+  "probability": 0.969
+ },
+ {
+  "word": "a",
+  "start": 33.38,
+  "end": 33.64,
+  "probability": 0.867
+ },
+ {
+  "word": "server,",
+  "start": 33.64,
+  "end": 34.2,
+  "probability": 0.924
+ },
+ {
+  "word": "the",
+  "start": 34.52,
+  "end": 34.62,
+  "probability": 0.576
+ },
+ {
+  "word": "balancer",
+  "start": 34.62,
+  "end": 35.0,
+  "probability": 0.789
+ },
+ {
+  "word": "uses",
+  "start": 35.0,
+  "end": 35.36,
+  "probability": 0.699
+ },
+ {
+  "word": "an",
+  "start": 35.36,
+  "end": 35.7,
+  "probability": 0.963
+ },
+ {
+  "word": "algorithm.",
+  "start": 35.7,
+  "end": 36.46,
+  "probability": 0.247
+ },
+ {
+  "word": "That",
+  "start": 36.86,
+  "end": 36.96,
+  "probability": 0.547
+ },
+ {
+  "word": "just",
+  "start": 36.96,
+  "end": 37.12,
+  "probability": 0.845
+ },
+ {
+  "word": "means",
+  "start": 37.12,
+  "end": 37.42,
+  "probability": 0.713
+ },
+ {
+  "word": "a",
+  "start": 37.42,
+  "end": 37.66,
+  "probability": 0.947
+ },
+ {
+  "word": "rule.",
+  "start": 37.66,
+  "end": 38.1,
+  "probability": 0.893
+ },
+ {
+  "word": "The",
+  "start": 39.0,
+  "end": 39.1,
+  "probability": 0.959
+ },
+ {
+  "word": "simplest",
+  "start": 39.1,
+  "end": 39.42,
+  "probability": 0.987
+ },
+ {
+  "word": "rule",
+  "start": 39.42,
+  "end": 39.76,
+  "probability": 0.974
+ },
+ {
+  "word": "is",
+  "start": 39.76,
+  "end": 40.06,
+  "probability": 0.982
+ },
+ {
+  "word": "round",
+  "start": 40.06,
+  "end": 40.44,
+  "probability": 0.282
+ },
+ {
+  "word": "robin:",
+  "start": 40.44,
+  "end": 40.98,
+  "probability": 0.251
+ },
+ {
+  "word": "server",
+  "start": 41.5,
+  "end": 41.64,
+  "probability": 0.575
+ },
+ {
+  "word": "one,",
+  "start": 41.64,
+  "end": 42.08,
+  "probability": 0.458
+ },
+ {
+  "word": "server",
+  "start": 42.44,
+  "end": 42.54,
+  "probability": 0.966
+ },
+ {
+  "word": "two,",
+  "start": 42.54,
+  "end": 42.96,
+  "probability": 0.966
+ },
+ {
+  "word": "server",
+  "start": 43.22,
+  "end": 43.34,
+  "probability": 0.98
+ },
+ {
+  "word": "three,",
+  "start": 43.34,
+  "end": 43.76,
+  "probability": 0.755
+ },
+ {
+  "word": "and",
+  "start": 44.14,
+  "end": 44.36,
+  "probability": 0.83
+ },
+ {
+  "word": "then",
+  "start": 44.36,
+  "end": 44.58,
+  "probability": 0.947
+ },
+ {
+  "word": "again.",
+  "start": 44.58,
+  "end": 45.06,
+  "probability": 0.916
+ },
+ {
+  "word": "Other",
+  "start": 45.54,
+  "end": 45.64,
+  "probability": 0.003
+ },
+ {
+  "word": "rules",
+  "start": 45.64,
+  "end": 45.9,
+  "probability": 0.347
+ },
+ {
+  "word": "exist.",
+  "start": 45.9,
+  "end": 46.38,
+  "probability": 0.53
+ },
+ {
+  "word": "Least",
+  "start": 46.8,
+  "end": 47.1,
+  "probability": 0.58
+ },
+ {
+  "word": "connections,",
+  "start": 47.1,
+  "end": 47.92,
+  "probability": 0.428
+ },
+ {
+  "word": "for",
+  "start": 48.32,
+  "end": 48.42,
+  "probability": 0.724
+ },
+ {
+  "word": "example,",
+  "start": 48.42,
+  "end": 48.82,
+  "probability": 0.876
+ },
+ {
+  "word": "picks",
+  "start": 49.3,
+  "end": 49.4,
+  "probability": 0.008
+ },
+ {
+  "word": "the",
+  "start": 49.4,
+  "end": 49.92,
+  "probability": 0.939
+ },
+ {
+  "word": "server",
+  "start": 49.92,
+  "end": 50.32,
+  "probability": 0.636
+ },
+ {
+  "word": "with",
+  "start": 50.32,
+  "end": 50.64,
+  "probability": 0.672
+ },
+ {
+  "word": "the",
+  "start": 50.76,
+  "end": 50.86,
+  "probability": 0.815
+ },
+ {
+  "word": "fewest",
+  "start": 50.86,
+  "end": 51.34,
+  "probability": 0.708
+ },
+ {
+  "word": "active",
+  "start": 51.34,
+  "end": 51.76,
+  "probability": 0.94
+ },
+ {
+  "word": "connections.",
+  "start": 51.76,
+  "end": 52.56,
+  "probability": 0.934
+ },
+ {
+  "word": "But",
+  "start": 53.68,
+  "end": 53.84,
+  "probability": 0.907
+ },
+ {
+  "word": "the",
+  "start": 53.84,
+  "end": 54.34,
+  "probability": 0.556
+ },
+ {
+  "word": "balancer",
+  "start": 54.34,
+  "end": 54.74,
+  "probability": 0.983
+ },
+ {
+  "word": "must",
+  "start": 54.74,
+  "end": 55.0,
+  "probability": 0.978
+ },
+ {
+  "word": "also",
+  "start": 55.0,
+  "end": 55.4,
+  "probability": 0.977
+ },
+ {
+  "word": "know",
+  "start": 55.4,
+  "end": 55.74,
+  "probability": 0.981
+ },
+ {
+  "word": "which",
+  "start": 55.74,
+  "end": 56.04,
+  "probability": 0.732
+ },
+ {
+  "word": "servers",
+  "start": 56.04,
+  "end": 56.56,
+  "probability": 0.876
+ },
+ {
+  "word": "are",
+  "start": 56.56,
+  "end": 56.94,
+  "probability": 0.962
+ },
+ {
+  "word": "working.",
+  "start": 56.94,
+  "end": 57.52,
+  "probability": 0.858
+ },
+ {
+  "word": "So",
+  "start": 58.12,
+  "end": 58.22,
+  "probability": 0.926
+ },
+ {
+  "word": "it",
+  "start": 58.22,
+  "end": 58.36,
+  "probability": 0.714
+ },
+ {
+  "word": "runs",
+  "start": 58.36,
+  "end": 58.56,
+  "probability": 0.805
+ },
+ {
+  "word": "health",
+  "start": 58.56,
+  "end": 58.98,
+  "probability": 0.68
+ },
+ {
+  "word": "checks.",
+  "start": 58.98,
+  "end": 59.48,
+  "probability": 0.155
+ },
+ {
+  "word": "An",
+  "start": 59.94,
+  "end": 60.04,
+  "probability": 0.187
+ },
+ {
+  "word": "active",
+  "start": 60.04,
+  "end": 60.44,
+  "probability": 0.064
+ },
+ {
+  "word": "health",
+  "start": 60.44,
+  "end": 60.74,
+  "probability": 0.194
+ },
+ {
+  "word": "check",
+  "start": 60.74,
+  "end": 61.1,
+  "probability": 0.979
+ },
+ {
+  "word": "is",
+  "start": 61.1,
+  "end": 61.7,
+  "probability": 0.956
+ },
+ {
+  "word": "a",
+  "start": 61.7,
+  "end": 62.06,
+  "probability": 0.926
+ },
+ {
+  "word": "test",
+  "start": 62.06,
+  "end": 62.4,
+  "probability": 0.489
+ },
+ {
+  "word": "request,",
+  "start": 62.4,
+  "end": 62.98,
+  "probability": 0.674
+ },
+ {
+  "word": "like",
+  "start": 63.34,
+  "end": 63.46,
+  "probability": 0.277
+ },
+ {
+  "word": "GET",
+  "start": 63.46,
+  "end": 64.48,
+  "probability": 0.007
+ },
+ {
+  "word": "slash",
+  "start": 64.48,
+  "end": 64.68,
+  "probability": 0.0
+ },
+ {
+  "word": "health,",
+  "start": 64.68,
+  "end": 65.38,
+  "probability": 0.567
+ },
+ {
+  "word": "sent",
+  "start": 65.88,
+  "end": 65.98,
+  "probability": 0.019
+ },
+ {
+  "word": "on",
+  "start": 65.98,
+  "end": 66.2,
+  "probability": 0.901
+ },
+ {
+  "word": "a",
+  "start": 66.2,
+  "end": 66.24,
+  "probability": 0.363
+ },
+ {
+  "word": "timer.",
+  "start": 66.24,
+  "end": 66.76,
+  "probability": 0.771
+ },
+ {
+  "word": "A",
+  "start": 67.16,
+  "end": 67.48,
+  "probability": 0.918
+ },
+ {
+  "word": "passive",
+  "start": 67.62,
+  "end": 67.84,
+  "probability": 0.99
+ },
+ {
+  "word": "health",
+  "start": 67.84,
+  "end": 68.24,
+  "probability": 0.989
+ },
+ {
+  "word": "check",
+  "start": 68.24,
+  "end": 68.64,
+  "probability": 0.991
+ },
+ {
+  "word": "watches",
+  "start": 68.64,
+  "end": 69.22,
+  "probability": 0.973
+ },
+ {
+  "word": "real",
+  "start": 69.22,
+  "end": 69.52,
+  "probability": 0.852
+ },
+ {
+  "word": "traffic.",
+  "start": 69.52,
+  "end": 70.22,
+  "probability": 0.857
+ },
+ {
+  "word": "If",
+  "start": 70.66,
+  "end": 70.8,
+  "probability": 0.941
+ },
+ {
+  "word": "real",
+  "start": 70.8,
+  "end": 71.04,
+  "probability": 0.933
+ },
+ {
+  "word": "requests",
+  "start": 71.04,
+  "end": 71.38,
+  "probability": 0.566
+ },
+ {
+  "word": "fail",
+  "start": 71.38,
+  "end": 71.82,
+  "probability": 0.956
+ },
+ {
+  "word": "or",
+  "start": 71.82,
+  "end": 72.06,
+  "probability": 0.778
+ },
+ {
+  "word": "time",
+  "start": 72.06,
+  "end": 72.3,
+  "probability": 0.917
+ },
+ {
+  "word": "out,",
+  "start": 72.3,
+  "end": 72.6,
+  "probability": 0.658
+ },
+ {
+  "word": "the",
+  "start": 72.78,
+  "end": 72.86,
+  "probability": 0.838
+ },
+ {
+  "word": "server",
+  "start": 72.88,
+  "end": 73.26,
+  "probability": 0.977
+ },
+ {
+  "word": "is",
+  "start": 73.26,
+  "end": 73.62,
+  "probability": 0.949
+ },
+ {
+  "word": "marked",
+  "start": 73.62,
+  "end": 74.1,
+  "probability": 0.748
+ },
+ {
+  "word": "as",
+  "start": 74.1,
+  "end": 74.32,
+  "probability": 0.973
+ },
+ {
+  "word": "failed.",
+  "start": 74.32,
+  "end": 75.0,
+  "probability": 0.535
+ },
+ {
+  "word": "A",
+  "start": 75.72,
+  "end": 75.82,
+  "probability": 0.976
+ },
+ {
+  "word": "failed",
+  "start": 75.82,
+  "end": 76.1,
+  "probability": 0.968
+ },
+ {
+  "word": "server",
+  "start": 76.1,
+  "end": 76.46,
+  "probability": 0.988
+ },
+ {
+  "word": "gets",
+  "start": 76.46,
+  "end": 76.78,
+  "probability": 0.971
+ },
+ {
+  "word": "no",
+  "start": 76.78,
+  "end": 77.02,
+  "probability": 0.995
+ },
+ {
+  "word": "new",
+  "start": 77.02,
+  "end": 77.28,
+  "probability": 0.991
+ },
+ {
+  "word": "requests.",
+  "start": 77.28,
+  "end": 77.88,
+  "probability": 0.822
+ }
+]

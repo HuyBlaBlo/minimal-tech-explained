@@ -3,6 +3,10 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import {
   BASE_COLORS,
   SEMANTIC_COLORS,
+  ROLE_INK,
+  WHITE,
+  blendColors,
+  SHADOWS,
   FONT_FAMILIES,
   FONT_SIZES,
   FONT_WEIGHTS,
@@ -15,6 +19,9 @@ import {
   SPRING_PRESETS,
   getSpringProgress,
 } from "../../theme";
+import { useEmphasisInput } from "../emphasis/Emphasis";
+import { EmphasisValue, resolveEmphasis } from "../emphasis/engine";
+import { dimOpacity, liftFill } from "../emphasis/fx";
 
 export interface InfoCardProps {
   title?: string;
@@ -22,8 +29,13 @@ export interface InfoCardProps {
   children?: React.ReactNode;
   width?: number | string;
   maxWidth?: number | string;
-  accentColor?: string; // Border accent or header accent
+  /** Ignored: cards are neutral. Kept so older callers compile. */
+  accentColor?: string;
   highlight?: boolean;
+  /** 0..1 amount of focus, or the full value from useEmphasis() / <Emphasis> (brighter border and text, white left tick). */
+  emphasis?: number | EmphasisValue;
+  /** Target id in the scene emphasis track. */
+  emphasisTarget?: string;
   animated?: boolean;
   startFrame?: number;
   style?: React.CSSProperties;
@@ -35,8 +47,9 @@ export const InfoCard: React.FC<InfoCardProps> = ({
   children,
   width,
   maxWidth,
-  accentColor,
   highlight = false,
+  emphasis: emphasisProp,
+  emphasisTarget,
   animated = false,
   startFrame = 0,
   style,
@@ -57,29 +70,33 @@ export const InfoCard: React.FC<InfoCardProps> = ({
   const scale = animated ? 0.9 + progress * 0.1 : 1;
   const translateY = animated ? (1 - progress) * 16 : 0;
 
-  const resolvedBorder = accentColor
-    ? `${BORDER_WIDTH.thick}px solid ${accentColor}`
-    : highlight
-      ? `${BORDER_WIDTH.thick}px solid ${SEMANTIC_COLORS.borderFocus}`
-      : `${BORDER_WIDTH.default}px solid ${SEMANTIC_COLORS.borderDefault}`;
-
-  const resolvedBoxShadow = highlight || accentColor
-    ? `0 8px 32px rgba(0, 0, 0, 0.4), 0 0 24px ${accentColor ? `${accentColor}33` : "rgba(125, 227, 209, 0.15)"}`
-    : "0 8px 24px rgba(0, 0, 0, 0.35)";
+  const e = resolveEmphasis(useEmphasisInput(emphasisProp, emphasisTarget));
+  // Cards are neutral: surface fill, neutral border, white text. Emphasis = brighter border and text
+  // plus a small white tick on the left; never a role colour.
+  const lift = Math.max(e.strength, highlight ? 1 : 0);
+  const border = `${BORDER_WIDTH.default}px solid ${blendColors(SEMANTIC_COLORS.borderDefault, ROLE_INK.neutral, lift)}`;
+  const resolvedBoxShadow =
+    highlight || lift > 0 ? SHADOWS.cardAccent : SHADOWS.card;
 
   return (
     <div
       style={{
         display: "flex",
         flexDirection: "column",
-        backgroundColor: highlight ? BASE_COLORS.surfaceHover : SEMANTIC_COLORS.cardBackground,
-        border: resolvedBorder,
+        position: "relative",
+        backgroundColor: liftFill(
+          highlight ? BASE_COLORS.surfaceHover : SEMANTIC_COLORS.cardBackground,
+          e,
+          WHITE,
+          0.25,
+        ),
+        border,
         borderRadius: RADIUS.lg,
         padding: `${COMPONENT_SPACING.cardPadding.y}px ${COMPONENT_SPACING.cardPadding.x}px`,
         boxShadow: resolvedBoxShadow,
         width,
         maxWidth,
-        opacity,
+        opacity: opacity * dimOpacity(e),
         transform:
           animated && (translateY !== 0 || scale !== 1)
             ? `translate3d(0, ${translateY}px, 0) scale(${scale})`
@@ -87,6 +104,20 @@ export const InfoCard: React.FC<InfoCardProps> = ({
         ...style,
       }}
     >
+      {lift > 0.01 && (
+        <div
+          style={{
+            position: "absolute",
+            left: 6,
+            top: "28%",
+            height: "44%",
+            width: 3,
+            borderRadius: 2,
+            backgroundColor: WHITE,
+            opacity: lift,
+          }}
+        />
+      )}
       {title && (
         <h3
           style={{
@@ -97,7 +128,7 @@ export const InfoCard: React.FC<InfoCardProps> = ({
             fontWeight: FONT_WEIGHTS.semiBold,
             lineHeight: LINE_HEIGHTS.snug,
             letterSpacing: LETTER_SPACING.tight,
-            color: accentColor ?? BASE_COLORS.text,
+            color: BASE_COLORS.text,
           }}
         >
           {title}
@@ -113,7 +144,7 @@ export const InfoCard: React.FC<InfoCardProps> = ({
             fontSize: FONT_SIZES.label,
             fontWeight: FONT_WEIGHTS.regular,
             lineHeight: LINE_HEIGHTS.normal,
-            color: BASE_COLORS.muted,
+            color: blendColors(BASE_COLORS.muted, BASE_COLORS.text, lift),
           }}
         >
           {description}

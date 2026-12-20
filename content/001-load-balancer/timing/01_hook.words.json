@@ -1,0 +1,282 @@
+[
+ {
+  "word": "It",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "made",
+  "start": 0.34,
+  "end": 0.52
+ },
+ {
+  "word": "an",
+  "start": 0.52,
+  "end": 0.86
+ },
+ {
+  "word": "online",
+  "start": 0.86,
+  "end": 1.14
+ },
+ {
+  "word": "store",
+  "start": 1.14,
+  "end": 1.4
+ },
+ {
+  "word": "on",
+  "start": 1.4,
+  "end": 1.8
+ },
+ {
+  "word": "launch",
+  "start": 1.8,
+  "end": 2.32
+ },
+ {
+  "word": "day.",
+  "start": 2.32,
+  "end": 2.7
+ },
+ {
+  "word": "A",
+  "start": 2.86,
+  "end": 3.5
+ },
+ {
+  "word": "viral",
+  "start": 3.5,
+  "end": 3.9
+ },
+ {
+  "word": "post",
+  "start": 3.9,
+  "end": 4.22
+ },
+ {
+  "word": "sends",
+  "start": 4.22,
+  "end": 4.62
+ },
+ {
+  "word": "many",
+  "start": 4.62,
+  "end": 5.12
+ },
+ {
+  "word": "visitors",
+  "start": 5.12,
+  "end": 5.54
+ },
+ {
+  "word": "to",
+  "start": 5.54,
+  "end": 6.08
+ },
+ {
+  "word": "the",
+  "start": 6.08,
+  "end": 6.48
+ },
+ {
+  "word": "site.",
+  "start": 6.48,
+  "end": 6.8
+ },
+ {
+  "word": "One",
+  "start": 7.14,
+  "end": 7.82
+ },
+ {
+  "word": "server",
+  "start": 7.82,
+  "end": 8.16
+ },
+ {
+  "word": "handles",
+  "start": 8.16,
+  "end": 8.82
+ },
+ {
+  "word": "every",
+  "start": 8.82,
+  "end": 9.36
+ },
+ {
+  "word": "request.",
+  "start": 9.36,
+  "end": 9.86
+ },
+ {
+  "word": "It",
+  "start": 10.3,
+  "end": 10.94
+ },
+ {
+  "word": "slows",
+  "start": 10.94,
+  "end": 11.16
+ },
+ {
+  "word": "down,",
+  "start": 11.16,
+  "end": 11.6
+ },
+ {
+  "word": "then",
+  "start": 11.76,
+  "end": 12.3
+ },
+ {
+  "word": "it",
+  "start": 12.3,
+  "end": 12.56
+ },
+ {
+  "word": "crashes.",
+  "start": 12.56,
+  "end": 12.88
+ },
+ {
+  "word": "And",
+  "start": 13.4,
+  "end": 14.08
+ },
+ {
+  "word": "the",
+  "start": 14.08,
+  "end": 14.32
+ },
+ {
+  "word": "whole",
+  "start": 14.32,
+  "end": 14.56
+ },
+ {
+  "word": "store",
+  "start": 14.56,
+  "end": 14.9
+ },
+ {
+  "word": "goes",
+  "start": 14.9,
+  "end": 15.16
+ },
+ {
+  "word": "on",
+  "start": 15.16,
+  "end": 15.42
+ },
+ {
+  "word": "supply.",
+  "start": 15.42,
+  "end": 15.8
+ },
+ {
+  "word": "How",
+  "start": 16.62,
+  "end": 17.3
+ },
+ {
+  "word": "do",
+  "start": 17.3,
+  "end": 17.46
+ },
+ {
+  "word": "websites",
+  "start": 17.46,
+  "end": 17.9
+ },
+ {
+  "word": "avoid",
+  "start": 17.9,
+  "end": 18.32
+ },
+ {
+  "word": "this?",
+  "start": 18.32,
+  "end": 18.58
+ },
+ {
+  "word": "Most",
+  "start": 19.42,
+  "end": 20.1
+ },
+ {
+  "word": "of",
+  "start": 20.1,
+  "end": 20.18
+ },
+ {
+  "word": "them",
+  "start": 20.18,
+  "end": 20.38
+ },
+ {
+  "word": "put",
+  "start": 20.38,
+  "end": 20.78
+ },
+ {
+  "word": "load",
+  "start": 20.78,
+  "end": 21.58
+ },
+ {
+  "word": "balancer",
+  "start": 21.58,
+  "end": 22.36
+ },
+ {
+  "word": "in",
+  "start": 22.36,
+  "end": 22.88
+ },
+ {
+  "word": "front",
+  "start": 22.88,
+  "end": 23.18
+ },
+ {
+  "word": "of",
+  "start": 23.18,
+  "end": 23.36
+ },
+ {
+  "word": "their",
+  "start": 23.36,
+  "end": 23.64
+ },
+ {
+  "word": "servers.",
+  "start": 23.64,
+  "end": 24.26
+ },
+ {
+  "word": "Let's",
+  "start": 25.04,
+  "end": 25.72
+ },
+ {
+  "word": "see",
+  "start": 25.72,
+  "end": 25.74
+ },
+ {
+  "word": "how",
+  "start": 25.74,
+  "end": 25.92
+ },
+ {
+  "word": "it",
+  "start": 25.92,
+  "end": 26.04
+ },
+ {
+  "word": "works.",
+  "start": 26.04,
+  "end": 26.22
+ }
+]

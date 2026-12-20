@@ -55,7 +55,7 @@ In this video:
 
 - **Main visual:** [One clear idea]
 - **Text (optional):** [Short phrase]
-- **Color direction:** Dark background with mint/blue/violet accents
+- **Color direction:** Dark background with role accents (azure servers, green load balancer, slate neutrals)
 - **Asset / licensing notes:** [Details]
 
 ## Pinned comment (optional)

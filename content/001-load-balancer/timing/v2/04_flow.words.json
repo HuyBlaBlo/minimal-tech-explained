@@ -1,0 +1,727 @@
+[
+ {
+  "word": "Now,",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "word": "let's",
+  "start": 0.58,
+  "end": 1.02
+ },
+ {
+  "word": "follow",
+  "start": 1.02,
+  "end": 1.22
+ },
+ {
+  "word": "one",
+  "start": 1.22,
+  "end": 1.42
+ },
+ {
+  "word": "request,",
+  "start": 1.42,
+  "end": 1.82
+ },
+ {
+  "word": "app2",
+  "start": 2.12,
+  "end": 2.76
+ },
+ {
+  "word": "is",
+  "start": 2.76,
+  "end": 3.0
+ },
+ {
+  "word": "failing",
+  "start": 3.0,
+  "end": 3.36
+ },
+ {
+  "word": "its",
+  "start": 3.36,
+  "end": 3.66
+ },
+ {
+  "word": "health",
+  "start": 3.66,
+  "end": 4.02
+ },
+ {
+  "word": "check,",
+  "start": 4.02,
+  "end": 4.34
+ },
+ {
+  "word": "the",
+  "start": 4.54,
+  "end": 5.08
+ },
+ {
+  "word": "customer",
+  "start": 5.08,
+  "end": 5.52
+ },
+ {
+  "word": "open",
+  "start": 5.52,
+  "end": 6.04
+ },
+ {
+  "word": "the",
+  "start": 6.04,
+  "end": 6.3
+ },
+ {
+  "word": "broke",
+  "start": 6.3,
+  "end": 6.5
+ },
+ {
+  "word": "bay,",
+  "start": 6.5,
+  "end": 6.84
+ },
+ {
+  "word": "the",
+  "start": 7.06,
+  "end": 7.62
+ },
+ {
+  "word": "browser",
+  "start": 7.62,
+  "end": 8.08
+ },
+ {
+  "word": "send",
+  "start": 8.08,
+  "end": 8.66
+ },
+ {
+  "word": "get",
+  "start": 8.66,
+  "end": 9.06
+ },
+ {
+  "word": "select",
+  "start": 9.06,
+  "end": 9.3
+ },
+ {
+  "word": "product",
+  "start": 9.3,
+  "end": 9.66
+ },
+ {
+  "word": "to",
+  "start": 9.66,
+  "end": 10.04
+ },
+ {
+  "word": "the",
+  "start": 10.04,
+  "end": 10.34
+ },
+ {
+  "word": "load",
+  "start": 10.34,
+  "end": 10.66
+ },
+ {
+  "word": "balancer,",
+  "start": 10.66,
+  "end": 11.18
+ },
+ {
+  "word": "the",
+  "start": 11.44,
+  "end": 12.02
+ },
+ {
+  "word": "balancer",
+  "start": 12.02,
+  "end": 12.4
+ },
+ {
+  "word": "check",
+  "start": 12.4,
+  "end": 12.82
+ },
+ {
+  "word": "the",
+  "start": 12.82,
+  "end": 13.1
+ },
+ {
+  "word": "pool,",
+  "start": 13.1,
+  "end": 13.34
+ },
+ {
+  "word": "app1",
+  "start": 13.56,
+  "end": 14.44
+ },
+ {
+  "word": "is",
+  "start": 14.44,
+  "end": 14.72
+ },
+ {
+  "word": "healthy,",
+  "start": 14.72,
+  "end": 15.24
+ },
+ {
+  "word": "app2",
+  "start": 15.48,
+  "end": 16.02
+ },
+ {
+  "word": "is",
+  "start": 16.02,
+  "end": 16.22
+ },
+ {
+  "word": "unhealthy,",
+  "start": 16.22,
+  "end": 16.62
+ },
+ {
+  "word": "and",
+  "start": 17.06,
+  "end": 17.36
+ },
+ {
+  "word": "app3",
+  "start": 17.36,
+  "end": 17.68
+ },
+ {
+  "word": "is",
+  "start": 17.68,
+  "end": 18.2
+ },
+ {
+  "word": "healthy,",
+  "start": 18.2,
+  "end": 18.86
+ },
+ {
+  "word": "but",
+  "start": 19.08,
+  "end": 19.64
+ },
+ {
+  "word": "robin",
+  "start": 19.64,
+  "end": 20.02
+ },
+ {
+  "word": "now",
+  "start": 20.02,
+  "end": 20.26
+ },
+ {
+  "word": "run",
+  "start": 20.26,
+  "end": 20.62
+ },
+ {
+  "word": "over",
+  "start": 20.62,
+  "end": 21.0
+ },
+ {
+  "word": "the",
+  "start": 21.0,
+  "end": 21.24
+ },
+ {
+  "word": "healthy",
+  "start": 21.24,
+  "end": 21.64
+ },
+ {
+  "word": "server",
+  "start": 21.64,
+  "end": 22.12
+ },
+ {
+  "word": "only,",
+  "start": 22.12,
+  "end": 22.54
+ },
+ {
+  "word": "it",
+  "start": 22.88,
+  "end": 23.3
+ },
+ {
+  "word": "pick",
+  "start": 23.3,
+  "end": 23.7
+ },
+ {
+  "word": "app3,",
+  "start": 23.7,
+  "end": 24.32
+ },
+ {
+  "word": "the",
+  "start": 24.52,
+  "end": 25.12
+ },
+ {
+  "word": "balancer",
+  "start": 25.12,
+  "end": 25.56
+ },
+ {
+  "word": "for",
+  "start": 25.56,
+  "end": 25.78
+ },
+ {
+  "word": "work",
+  "start": 25.78,
+  "end": 26.1
+ },
+ {
+  "word": "the",
+  "start": 26.1,
+  "end": 26.48
+ },
+ {
+  "word": "request",
+  "start": 26.48,
+  "end": 26.9
+ },
+ {
+  "word": "to",
+  "start": 26.9,
+  "end": 27.14
+ },
+ {
+  "word": "app3,",
+  "start": 27.14,
+  "end": 27.68
+ },
+ {
+  "word": "and",
+  "start": 27.72,
+  "end": 28.32
+ },
+ {
+  "word": "and",
+  "start": 28.32,
+  "end": 28.42
+ },
+ {
+  "word": "add",
+  "start": 28.42,
+  "end": 28.78
+ },
+ {
+  "word": "header",
+  "start": 28.78,
+  "end": 29.24
+ },
+ {
+  "word": "such",
+  "start": 29.24,
+  "end": 29.6
+ },
+ {
+  "word": "as",
+  "start": 29.6,
+  "end": 29.8
+ },
+ {
+  "word": "it's",
+  "start": 29.8,
+  "end": 30.16
+ },
+ {
+  "word": "forwarded",
+  "start": 30.16,
+  "end": 30.72
+ },
+ {
+  "word": "for",
+  "start": 30.72,
+  "end": 30.76
+ },
+ {
+  "word": "A3",
+  "start": 31.32,
+  "end": 32.02
+ },
+ {
+  "word": "sends",
+  "start": 32.02,
+  "end": 32.42
+ },
+ {
+  "word": "to",
+  "start": 32.42,
+  "end": 32.66
+ },
+ {
+  "word": "a",
+  "start": 32.66,
+  "end": 32.74
+ },
+ {
+  "word": "row",
+  "start": 32.74,
+  "end": 32.92
+ },
+ {
+  "word": "K",
+  "start": 32.92,
+  "end": 33.16
+ },
+ {
+  "word": "back",
+  "start": 33.16,
+  "end": 33.62
+ },
+ {
+  "word": "to",
+  "start": 33.62,
+  "end": 33.82
+ },
+ {
+  "word": "the",
+  "start": 33.82,
+  "end": 34.02
+ },
+ {
+  "word": "balancer",
+  "start": 34.02,
+  "end": 34.34
+ },
+ {
+  "word": "The",
+  "start": 34.34,
+  "end": 35.04
+ },
+ {
+  "word": "balancer",
+  "start": 35.04,
+  "end": 35.28
+ },
+ {
+  "word": "sends",
+  "start": 35.28,
+  "end": 35.82
+ },
+ {
+  "word": "to",
+  "start": 35.82,
+  "end": 36.12
+ },
+ {
+  "word": "a",
+  "start": 36.12,
+  "end": 36.24
+ },
+ {
+  "word": "row",
+  "start": 36.24,
+  "end": 36.4
+ },
+ {
+  "word": "K",
+  "start": 36.4,
+  "end": 36.68
+ },
+ {
+  "word": "to",
+  "start": 36.68,
+  "end": 36.98
+ },
+ {
+  "word": "the",
+  "start": 36.98,
+  "end": 37.22
+ },
+ {
+  "word": "browser",
+  "start": 37.22,
+  "end": 37.58
+ },
+ {
+  "word": "The",
+  "start": 38.32,
+  "end": 38.72
+ },
+ {
+  "word": "customer",
+  "start": 38.72,
+  "end": 39.26
+ },
+ {
+  "word": "gets",
+  "start": 39.26,
+  "end": 39.66
+ },
+ {
+  "word": "one",
+  "start": 39.66,
+  "end": 40.08
+ },
+ {
+  "word": "answer",
+  "start": 40.08,
+  "end": 40.58
+ },
+ {
+  "word": "and",
+  "start": 40.58,
+  "end": 41.28
+ },
+ {
+  "word": "never",
+  "start": 41.28,
+  "end": 41.76
+ },
+ {
+  "word": "knew",
+  "start": 41.76,
+  "end": 42.08
+ },
+ {
+  "word": "which",
+  "start": 42.08,
+  "end": 42.56
+ },
+ {
+  "word": "server",
+  "start": 42.56,
+  "end": 42.82
+ },
+ {
+  "word": "replied",
+  "start": 42.82,
+  "end": 43.26
+ },
+ {
+  "word": "it",
+  "start": 43.26,
+  "end": 43.7
+ },
+ {
+  "word": "In",
+  "start": 44.04,
+  "end": 44.36
+ },
+ {
+  "word": "the",
+  "start": 44.36,
+  "end": 44.46
+ },
+ {
+  "word": "background,",
+  "start": 44.46,
+  "end": 44.9
+ },
+ {
+  "word": "health",
+  "start": 45.18,
+  "end": 45.46
+ },
+ {
+  "word": "check",
+  "start": 45.46,
+  "end": 45.74
+ },
+ {
+  "word": "keeps",
+  "start": 45.74,
+  "end": 46.06
+ },
+ {
+  "word": "running",
+  "start": 46.06,
+  "end": 46.52
+ },
+ {
+  "word": "Up",
+  "start": 47.24,
+  "end": 47.56
+ },
+ {
+  "word": "to",
+  "start": 47.56,
+  "end": 47.72
+ },
+ {
+  "word": "stay",
+  "start": 47.72,
+  "end": 48.02
+ },
+ {
+  "word": "off",
+  "start": 48.02,
+  "end": 48.3
+ },
+ {
+  "word": "the",
+  "start": 48.3,
+  "end": 48.48
+ },
+ {
+  "word": "pool",
+  "start": 48.48,
+  "end": 48.82
+ },
+ {
+  "word": "until",
+  "start": 48.82,
+  "end": 49.52
+ },
+ {
+  "word": "the",
+  "start": 49.52,
+  "end": 49.84
+ },
+ {
+  "word": "passing",
+  "start": 49.84,
+  "end": 50.16
+ },
+ {
+  "word": "knob",
+  "start": 50.16,
+  "end": 50.48
+ },
+ {
+  "word": "checks",
+  "start": 50.48,
+  "end": 50.88
+ },
+ {
+  "word": "in",
+  "start": 50.88,
+  "end": 51.16
+ },
+ {
+  "word": "a",
+  "start": 51.16,
+  "end": 51.24
+ },
+ {
+  "word": "row",
+  "start": 51.24,
+  "end": 51.52
+ },
+ {
+  "word": "This",
+  "start": 52.32,
+  "end": 52.64
+ },
+ {
+  "word": "is",
+  "start": 52.64,
+  "end": 52.76
+ },
+ {
+  "word": "the",
+  "start": 52.76,
+  "end": 53.06
+ },
+ {
+  "word": "forcing",
+  "start": 53.06,
+  "end": 53.34
+ },
+ {
+  "word": "model",
+  "start": 53.34,
+  "end": 53.72
+ },
+ {
+  "word": "Some",
+  "start": 54.02,
+  "end": 54.34
+ },
+ {
+  "word": "design",
+  "start": 54.34,
+  "end": 54.6
+ },
+ {
+  "word": "for",
+  "start": 54.6,
+  "end": 54.86
+ },
+ {
+  "word": "work",
+  "start": 54.86,
+  "end": 55.04
+ },
+ {
+  "word": "traffic",
+  "start": 55.04,
+  "end": 55.38
+ },
+ {
+  "word": "without",
+  "start": 55.38,
+  "end": 55.72
+ },
+ {
+  "word": "ending",
+  "start": 55.72,
+  "end": 56.16
+ },
+ {
+  "word": "the",
+  "start": 56.16,
+  "end": 56.34
+ },
+ {
+  "word": "client",
+  "start": 56.34,
+  "end": 56.66
+ },
+ {
+  "word": "connection",
+  "start": 56.66,
+  "end": 57.06
+ },
+ {
+  "word": "We",
+  "start": 57.06,
+  "end": 57.88
+ },
+ {
+  "word": "will",
+  "start": 57.88,
+  "end": 58.02
+ },
+ {
+  "word": "keep",
+  "start": 58.02,
+  "end": 58.28
+ },
+ {
+  "word": "it",
+  "start": 58.28,
+  "end": 58.4
+ },
+ {
+  "word": "simple",
+  "start": 58.4,
+  "end": 58.56
+ },
+ {
+  "word": "here.",
+  "start": 58.56,
+  "end": 58.84
+ }
+]

@@ -27,9 +27,13 @@ export const FONT_WEIGHTS = {
 } as const;
 
 export const FONT_SIZES = {
-  badge: 14,
-  label: 18,
-  code: 20,
+  /** Semibold only: smallest text allowed (meter labels, sublabels). */
+  badge: 20,
+  /** Smallest in-diagram label (1920x1080). */
+  label: 22,
+  /** Node and chip labels. */
+  diagram: 22,
+  code: 22,
   body: 24,
   bodyLarge: 28,
   subheading: 36,

@@ -47,6 +47,35 @@ Do not let effects cause unwanted layout shifts, hide essential labels or compet
 - Visually distinguish success, warning, failure and recovery through consistent semantic colors.
 - In a failure scene, clearly depict the cause, affected node, failed request and resulting response or retry (only if technically accurate for the chosen system).
 
+## Emphasis (narration-synced highlighting)
+
+Full guide: `docs/EMPHASIS_GUIDE.md`. Tokens: `src/theme/emphasis.ts`. Engine: `src/components/emphasis/`.
+
+| State | Meaning | Look |
+|---|---|---|
+| `idle` | resting | role colour as designed |
+| `dim` | receded (spotlight) | node colours blend 55% toward the surface (blue-grey server), chips stay full strength |
+| `focus` | being spoken about | inner ring, fill brightening, content scale pulse, one-shot ping ring, soft glow (primary only) |
+| `done` | already spoken about | slightly brighter fill + thin inner ring, so viewers see progress |
+| `alert` | error pulse | ring and glow in danger red, pulsing |
+
+**Envelope (30 FPS):** attack **7** frames (ease-out) -> hold while the word is spoken -> release **11** frames -> settle in `done` (or `idle` with `after: "idle"`). Scale pulse **1.0 -> 1.06 -> 1.03** (two springs), then back to 1.0 on release. Ping ring: 20 frames, expands 26 px and fades. Spotlight dim level 0.45. All numbers are `EMPHASIS` in `src/theme/emphasis.ts`; never copy them into a component.
+
+**Label change** (`Server` -> `App-1`): `AnimatedLabel` / `previousLabel` + `labelChangeFrame`. Old text slides up 18 px and fades out in 8 frames; new text slides in from below in 10 frames on a flash plate in the role accent (dark plate with coloured text on a solid node) that holds 9 frames, then fades in 16. Pair it with a focus window on the same word so the node also pulses.
+
+**Line draw-on with origin dot:** a connection draws from its source (`appear={{ start, duration: 15 }}`, ease-out); the origin dot on the sending edge appears with the first pixels, the arrowhead rides the tip. Retract (`disappear`) runs back toward the source and fades the dot last.
+
+Do:
+- Start an emphasis window on the word's start frame (minus the cue lead) and end it on the word's end.
+- Let list items light up one after another; the earlier ones settle in `done`.
+- Keep emphasis on the node boundary, content and overlays: the ring is drawn INSIDE the node boundary, the scale pulse scales the node CONTENT, so lines never move or get covered. The ping ring is the only overlay that passes over lines, for 20 frames, thin and fading.
+
+Don't:
+- Run two primary emphases at the same time in a scene (`validateEmphasisTrack` warns).
+- Add blur / glow to many elements (one glowing element at a time; lines and packets are always crisp: no glow, no blur).
+- Move, resize or hide a line, label or packet to make room for emphasis.
+- Drive emphasis with timers or CSS keyframes; use the track.
+
 ## Sequence-local frames versus composition-global frames
 
 Understanding frame context in Remotion is essential:

@@ -1,0 +1,344 @@
+[
+ {
+  "word": "So,",
+  "start": 0.0,
+  "end": 0.1,
+  "probability": 0.504
+ },
+ {
+  "word": "a",
+  "start": 1.06,
+  "end": 1.16,
+  "probability": 0.311
+ },
+ {
+  "word": "load",
+  "start": 1.16,
+  "end": 1.3,
+  "probability": 0.047
+ },
+ {
+  "word": "balancer",
+  "start": 1.3,
+  "end": 1.7,
+  "probability": 0.908
+ },
+ {
+  "word": "spreads",
+  "start": 1.7,
+  "end": 2.06,
+  "probability": 0.033
+ },
+ {
+  "word": "requests",
+  "start": 2.06,
+  "end": 2.62,
+  "probability": 0.632
+ },
+ {
+  "word": "across",
+  "start": 2.62,
+  "end": 3.04,
+  "probability": 0.964
+ },
+ {
+  "word": "several",
+  "start": 3.04,
+  "end": 3.58,
+  "probability": 0.919
+ },
+ {
+  "word": "servers,",
+  "start": 3.58,
+  "end": 4.16,
+  "probability": 0.657
+ },
+ {
+  "word": "and",
+  "start": 4.52,
+  "end": 4.62,
+  "probability": 0.854
+ },
+ {
+  "word": "it",
+  "start": 4.62,
+  "end": 4.74,
+  "probability": 0.972
+ },
+ {
+  "word": "avoids",
+  "start": 4.74,
+  "end": 5.32,
+  "probability": 0.97
+ },
+ {
+  "word": "the",
+  "start": 5.32,
+  "end": 5.48,
+  "probability": 0.959
+ },
+ {
+  "word": "broken",
+  "start": 5.48,
+  "end": 5.74,
+  "probability": 0.991
+ },
+ {
+  "word": "ones.",
+  "start": 5.74,
+  "end": 6.18,
+  "probability": 0.576
+ },
+ {
+  "word": "It",
+  "start": 6.86,
+  "end": 6.96,
+  "probability": 0.76
+ },
+ {
+  "word": "does",
+  "start": 6.96,
+  "end": 7.16,
+  "probability": 0.041
+ },
+ {
+  "word": "not",
+  "start": 7.16,
+  "end": 7.36,
+  "probability": 0.791
+ },
+ {
+  "word": "make",
+  "start": 7.36,
+  "end": 7.58,
+  "probability": 0.971
+ },
+ {
+  "word": "one",
+  "start": 7.58,
+  "end": 7.78,
+  "probability": 0.953
+ },
+ {
+  "word": "server",
+  "start": 7.78,
+  "end": 8.18,
+  "probability": 0.968
+ },
+ {
+  "word": "faster.",
+  "start": 8.18,
+  "end": 8.68,
+  "probability": 0.876
+ },
+ {
+  "word": "Health",
+  "start": 9.38,
+  "end": 9.52,
+  "probability": 0.68
+ },
+ {
+  "word": "checks",
+  "start": 9.52,
+  "end": 9.82,
+  "probability": 0.811
+ },
+ {
+  "word": "are",
+  "start": 9.82,
+  "end": 10.06,
+  "probability": 0.52
+ },
+ {
+  "word": "what",
+  "start": 10.06,
+  "end": 10.2,
+  "probability": 0.989
+ },
+ {
+  "word": "create",
+  "start": 10.2,
+  "end": 10.46,
+  "probability": 0.172
+ },
+ {
+  "word": "availability.",
+  "start": 10.46,
+  "end": 11.11,
+  "probability": 0.747
+ },
+ {
+  "word": "And",
+  "start": 12.06,
+  "end": 12.32,
+  "probability": 0.56
+ },
+ {
+  "word": "every",
+  "start": 12.42,
+  "end": 12.6,
+  "probability": 0.967
+ },
+ {
+  "word": "choice",
+  "start": 12.6,
+  "end": 12.92,
+  "probability": 0.55
+ },
+ {
+  "word": "has",
+  "start": 12.92,
+  "end": 13.08,
+  "probability": 0.876
+ },
+ {
+  "word": "a",
+  "start": 13.08,
+  "end": 13.24,
+  "probability": 0.838
+ },
+ {
+  "word": "trade-off,",
+  "start": 13.24,
+  "end": 13.72,
+  "probability": 0.623
+ },
+ {
+  "word": "even",
+  "start": 14.22,
+  "end": 14.36,
+  "probability": 0.849
+ },
+ {
+  "word": "the",
+  "start": 14.36,
+  "end": 14.56,
+  "probability": 0.96
+ },
+ {
+  "word": "balancer",
+  "start": 14.56,
+  "end": 14.88,
+  "probability": 0.968
+ },
+ {
+  "word": "itself,",
+  "start": 14.88,
+  "end": 15.5,
+  "probability": 0.598
+ },
+ {
+  "word": "which",
+  "start": 16.02,
+  "end": 16.12,
+  "probability": 0.024
+ },
+ {
+  "word": "needs",
+  "start": 16.12,
+  "end": 16.28,
+  "probability": 0.72
+ },
+ {
+  "word": "a",
+  "start": 16.28,
+  "end": 16.4,
+  "probability": 0.855
+ },
+ {
+  "word": "backup.",
+  "start": 16.4,
+  "end": 16.8,
+  "probability": 0.887
+ },
+ {
+  "word": "Next",
+  "start": 17.48,
+  "end": 17.58,
+  "probability": 0.988
+ },
+ {
+  "word": "time",
+  "start": 17.58,
+  "end": 17.92,
+  "probability": 0.994
+ },
+ {
+  "word": "you",
+  "start": 17.92,
+  "end": 18.28,
+  "probability": 0.534
+ },
+ {
+  "word": "see",
+  "start": 18.3,
+  "end": 18.5,
+  "probability": 0.984
+ },
+ {
+  "word": "a",
+  "start": 18.5,
+  "end": 18.64,
+  "probability": 0.98
+ },
+ {
+  "word": "slash",
+  "start": 18.64,
+  "end": 18.78,
+  "probability": 0.002
+ },
+ {
+  "word": "health",
+  "start": 18.8,
+  "end": 19.18,
+  "probability": 0.686
+ },
+ {
+  "word": "endpoint,",
+  "start": 19.18,
+  "end": 19.94,
+  "probability": 0.956
+ },
+ {
+  "word": "you",
+  "start": 20.24,
+  "end": 20.34,
+  "probability": 0.935
+ },
+ {
+  "word": "will",
+  "start": 20.34,
+  "end": 20.44,
+  "probability": 0.863
+ },
+ {
+  "word": "know",
+  "start": 20.44,
+  "end": 20.72,
+  "probability": 0.988
+ },
+ {
+  "word": "why",
+  "start": 20.72,
+  "end": 21.06,
+  "probability": 0.938
+ },
+ {
+  "word": "it",
+  "start": 21.06,
+  "end": 21.24,
+  "probability": 0.901
+ },
+ {
+  "word": "is",
+  "start": 21.24,
+  "end": 21.34,
+  "probability": 0.415
+ },
+ {
+  "word": "there.",
+  "start": 21.34,
+  "end": 21.78,
+  "probability": 0.946
+ }
+]
