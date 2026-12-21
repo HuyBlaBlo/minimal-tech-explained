@@ -11,6 +11,7 @@ import {
   EASING_PRESETS,
   SEMANTIC_COLORS,
 } from "../../theme";
+import { Point } from "./geometry";
 import { EmphasisValue, resolveEmphasis } from "../emphasis/engine";
 import { dimOpacity } from "../emphasis/fx";
 import {
@@ -18,6 +19,7 @@ import {
   RouteType,
   clamp01,
   connectionGeometry,
+  viaGeometry,
   mix,
   mixColor,
   pointAtFraction,
@@ -69,6 +71,9 @@ export interface FlowConnectionProps {
   type?: RouteType;
   /** x of the vertical spine for type "hvh". */
   spineX?: number;
+  /** Additive: explicit bend points (rounded corners, radius `radius`). Overrides `type` / `spineX`. */
+  via?: Point[];
+  radius?: number;
   /** Overall strength 0..1 (layered emphasis: background lanes use <= 0.25). */
   opacity?: number;
   strokeWidth?: number;
@@ -119,6 +124,8 @@ export const FlowConnection: React.FC<FlowConnectionProps> = ({
   color,
   type = "straight",
   spineX,
+  via,
+  radius,
   opacity: strength = 1,
   strokeWidth,
   appear,
@@ -148,7 +155,7 @@ export const FlowConnection: React.FC<FlowConnectionProps> = ({
   const visible = pa * (1 - pd);
   const fadeOut = 1 - clamp01((rawRetract - 0.55) / 0.45);
 
-  const geo = connectionGeometry(from, to, type, spineX);
+  const geo = via ? viaGeometry(from, to, via, radius) : connectionGeometry(from, to, type, spineX);
   const L = geo.length;
 
   let base: LineStyle = { ...KIND_STYLE[kind] };

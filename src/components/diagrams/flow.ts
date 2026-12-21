@@ -105,6 +105,17 @@ export const connectionGeometry = (
   return { pathD, length: Math.max(1, getLength(pathD)), start, end };
 };
 
+/**
+ * Route through explicit waypoints with rounded corners (additive, used by lane trees and bypass routes).
+ * Start and end are anchor points on node boundaries; `via` are the bend points in between.
+ */
+export const viaGeometry = (from: Anchor, to: Anchor, via: Point[], radius: number = ROUTE_RADIUS): ConnectionGeometry => {
+  const start = anchorPoint(from);
+  const end = anchorPoint(to);
+  const pathD = roundedPolyline([start, ...via, end], radius);
+  return { pathD, length: Math.max(1, getLength(pathD)), start, end };
+};
+
 export const pointAtFraction = (geo: ConnectionGeometry, fraction: number): Point => {
   const p = getPointAtLength(geo.pathD, geo.length * clamp01(fraction));
   return p ?? geo.start;

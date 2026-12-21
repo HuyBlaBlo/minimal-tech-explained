@@ -76,6 +76,19 @@ Don't:
 - Move, resize or hide a line, label or packet to make room for emphasis.
 - Drive emphasis with timers or CSS keyframes; use the track.
 
+## Data-flow components (caching set)
+
+All `src/components/dataflow/` components are frame-based and take scene-local frames:
+
+- `startFrame` / `endFrame`: enter and exit envelopes of 8 frames each (`ENTER_FRAMES`, `EXIT_FRAMES`), in line with the emphasis attack (7) and release (11). Without `endFrame` a component stays.
+- Lanes: `LaneTree` draws the trunk first (`trunkFrames`, 14), then each branch `stagger` frames (8) after the previous one, each over `branchFrames` (16). A bypass lane is a `FlowConnection` with `via` bend points.
+- `DataItem`: travels `from`..`to` of a path fraction over `durationInFrames` with ease-in-out; a ghost copy fades in just after it leaves. Use `itemClearFraction()` so the item starts and stops clear of the nodes.
+- `DataTable` rows: slide-in 10 frames + 36-frame highlight; slide-out 10 frames on eviction; the row slot stays (fixed row height). Row state changes are `events: [{ frame, state }]`.
+- `TtlBar`: drains linearly from `drainStart` over `drainFrames`; amber in the last quarter; dimmed with a cross when empty.
+- `BrowserWindow` address typing: `typeStart` + `charsPerFrame`; the caret blink is frame-based.
+- `ComponentCard` focus: the solid header layer wipes over the tint from the left (no colour blend), so text is always on its own checked fill.
+- No CSS transitions or keyframes, no timers. Frame positions must be explicit: the audit and the showcase use sequence-local frames.
+
 ## Sequence-local frames versus composition-global frames
 
 Understanding frame context in Remotion is essential:

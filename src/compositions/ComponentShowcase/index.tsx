@@ -30,6 +30,10 @@ import {
   Glow,
   Shake,
   Highlight,
+  IconNode,
+  StatusTag,
+  TtlBar,
+  Zone,
 } from "../../components";
 
 export const ComponentShowcase: React.FC = () => {
@@ -932,6 +936,31 @@ node = get_node("session:user_8912")`}
             </div>
           </div>
         </div>
+      </Sequence>
+
+      {/* Part 5: caching component set (see docs/COMPONENT_CATALOG.md and the CachingComponentsShowcase composition) */}
+      <Sequence from={600} durationInFrames={90}>
+        <AbsoluteFill style={{ backgroundColor: BASE_COLORS.background }}>
+          <div style={{ position: "absolute", left: LAYOUT.safeZone.x, top: 40 }}>
+            <Label mono size="badge" variant="secondary">
+              PART 5: CACHING SET (FRAMES 600-690)
+            </Label>
+          </div>
+          <Zone left={140} top={200} width={760} height={330} label="Zone: cache tone" tone="cache" dashed />
+          <div style={{ position: "absolute", left: 220, top: 300, display: "flex", gap: 90 }}>
+            <IconNode icon="browser" label="Browser" role="client" size="lg" startFrame={4} />
+            <IconNode icon="cache" label="Cache" role="cache" size="lg" startFrame={10} state="focus" />
+            <IconNode icon="database" label="Database" size="lg" startFrame={16} />
+          </div>
+          <div style={{ position: "absolute", left: 1000, top: 220, display: "flex", flexDirection: "column", gap: 20, alignItems: "flex-start" }}>
+            <StatusTag kind="hit" startFrame={20} />
+            <StatusTag kind="miss" startFrame={26} />
+            <StatusTag kind="stale" startFrame={32} />
+            <StatusTag kind="expired" startFrame={38} />
+            <StatusTag kind="evicted" startFrame={44} />
+          </div>
+          <TtlBar left={140} top={640} width={460} drainStart={20} drainFrames={60} label="TTL" startFrame={12} />
+        </AbsoluteFill>
       </Sequence>
     </AbsoluteFill>
   );

@@ -1,6 +1,6 @@
 // Guard: scene files must use theme tokens, never raw colours or hard-coded fonts.
 //
-//   node scripts/check-raw-colors.mjs            # scenes + compositions (fails on a violation)
+//   node scripts/check-raw-colors.mjs            # scenes + compositions + src/components/dataflow (fails on a violation)
 //   node scripts/check-raw-colors.mjs --all      # also report src/components (informational, never fails)
 //
 // A violation is, outside src/theme/:
@@ -12,7 +12,8 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SCENE_DIRS = ["src/scenes", "src/compositions"];
+// src/components/dataflow is the strict, token-only component set (caching / data-flow diagrams): it is guarded like a scene.
+const SCENE_DIRS = ["src/scenes", "src/compositions", "src/components/dataflow"];
 const INFO_DIRS = ["src/components"];
 const all = process.argv.includes("--all");
 

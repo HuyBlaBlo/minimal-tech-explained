@@ -32,7 +32,7 @@ let failed = false;
 
 for (const id of ids) {
   // Layout rules (gaps, crossings, labels on lines) apply to the M1 wiring scenes (03, 04, and later 05, 06).
-  const inputProps = { audit: true, auditLayout: /Scene0[3-6]/.test(id) };
+  const inputProps = { audit: true, auditLayout: /Scene0[3-6]|CachingComponentsShowcase/.test(id) };
   const composition = await selectComposition({ serveUrl, id, inputProps, puppeteerInstance: browser });
   const byFrame = new Map();
   let seen = 0;

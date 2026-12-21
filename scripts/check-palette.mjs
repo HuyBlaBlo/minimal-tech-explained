@@ -33,6 +33,11 @@ const {
   POOL_STROKE,
   POOL_STROKE_OPACITY,
   METER,
+  ZONE,
+  ZONE_TONES,
+  CARD_HEADER_TINT,
+  STATUS_TAG_ROLE,
+  STATUS_TAG_DIM_BLEND,
 } = tokens;
 const emphasisJs = esbuild.transformSync(
   fs.readFileSync(path.join(root, "src/theme/emphasis.ts"), "utf8"),
@@ -339,6 +344,70 @@ check(
 );
 check("graphic", "card tick (white) vs surface", "#FFFFFF", N.surface, 3);
 
+// 9. Caching component set (src/components/dataflow): cache role, zones, status tags, tables, TTL bar, cards.
+{
+  const hdrTint = (role, done = false) => mixHex(N.surface, INK[role], done ? CARD_HEADER_TINT.done : CARD_HEADER_TINT.rest);
+  // 9a. Architecture card header: tint at rest / done, solid in focus, and every frame of the transition
+  for (const r of ["server", "cache", "client", "neutral", "probe"]) {
+    check("text", `card header ${r}: title ink on REST tint`, INK[r], hdrTint(r), 4.5);
+    check("text", `card header ${r}: title ink on DONE tint`, mixHex(INK[r], FOCUS[r], 0.15), hdrTint(r, true), 4.5);
+    check("text", `card header ${r}: dark text on SOLID (focus)`, ON[r], R[r], 4.5);
+    check("text", `card header ${r}: subtitle (muted) on REST tint`, N.muted, hdrTint(r), 4.5);
+    // focus: the solid fill WIPES over the tint (two layers, each with its own text colour), so no pixel ever
+    // shows text on a fill it was not checked against.
+  }
+  // 9b. Zones: label ink on the calibrated tint (rest, focus, dimmed), border vs canvas
+  for (const t of ZONE_TONES) {
+    const fill = mixHex(N.background, INK[t], ZONE.fill);
+    const fillF = mixHex(N.background, INK[t], ZONE.fillFocus);
+    const stroke = mixHex(N.background, INK[t], ZONE.stroke);
+    check("text", `zone ${t}: label ink on tint`, INK[t], fill, 4.5);
+    check("text", `zone ${t}: label (focus tint) on focus fill`, FOCUS[t], fillF, 4.5);
+    check("text", `zone ${t}: label DIMMED (blend labelDim) on DIMMED fill`, mixHex(INK[t], N.surface, ZONE.labelDim), mixHex(fill, N.surface, dim * 0.8), 4.5);
+    check("graphic", `zone ${t}: border (stroke ${ZONE.stroke}) vs canvas`, stroke, N.background, 3);
+    check("graphic", `zone ${t}: border vs its own tint`, stroke, fill, 3);
+  }
+  // 9c. Status tags: ink on the chip surface (text) and outline vs canvas (graphic)
+  for (const [kind, role] of Object.entries(STATUS_TAG_ROLE)) {
+    const dimmed = kind === "expired" || kind === "evicted";
+    const ink = dimmed ? mixHex(N.muted, N.surface, STATUS_TAG_DIM_BLEND) : INK[role];
+    check("text", `tag ${kind}: word on chip surface`, ink, N.surface, 4.5);
+    check("graphic", `tag ${kind}: outline / icon vs chip surface`, ink, N.surface, 3);
+    check("graphic", `tag ${kind}: outline vs canvas`, ink, N.background, 3);
+  }
+  // 9d. Data table / cache table: text on header, on the new / hit highlight, muted expired text, example tag
+  check("text", "table header (muted) on raised header", N.muted, N.surfaceHover, 4.5);
+  check("text", "table cell text on surface", N.text, N.surface, 4.5);
+  check("text", "table cell text on NEW highlight (cache tint 20%)", N.text, mixHex(N.surface, INK.cache, 0.2), 4.5);
+  check("text", "table cell text on HIT highlight (success tint 20%)", N.text, mixHex(N.surface, INK.success, 0.2), 4.5);
+  check("text", "expired row text (muted) on surface", N.muted, N.surface, 4.5);
+  check("text", "'example' tag text (muted) on raised header", N.muted, N.surfaceHover, 4.5);
+  check("graphic", "cache table frame (cache ink) vs canvas", INK.cache, N.background, 3);
+  check("graphic", "client table frame (white) vs canvas", INK.client, N.background, 3);
+  // 9e. TTL bar: violet fill, amber warning fill, dashed expired outline
+  check("graphic", "TTL bar fill (cache) vs track", INK.cache, N.surfaceSubtle, 3);
+  check("graphic", "TTL bar warning fill (amber) vs track", METER.fill, N.surfaceSubtle, 3);
+  check("graphic", "TTL bar expired outline (muted) vs canvas", N.muted, N.background, 3);
+  check("text", "TTL label on canvas", N.text, N.background, 4.5);
+  // 9f. Browser window, data item, version cards, icon labels
+  check("text", "browser tab / address text on tab surface", N.text, N.surface, 4.5);
+  check("text", "browser address text on address field (canvas)", N.text, N.background, 4.5);
+  check("graphic", "browser window outline vs canvas", INK.client, N.background, 3);
+  check("text", "data item key text on surface", N.text, N.surface, 4.5);
+  check("graphic", "data item GHOST outline (probe) vs surface", INK.probe, N.surface, 3);
+  check("text", "data item GHOST key (muted) on surface", N.muted, N.surface, 4.5);
+  check("text", "version card value text on value well", N.text, N.background, 4.5);
+  check("text", "version card version word (muted) on surface", N.muted, N.surface, 4.5);
+  check("text", "icon label (white) on canvas", N.text, N.background, 4.5);
+  check("text", "icon sublabel (muted) on canvas", N.muted, N.background, 4.5);
+  check("text", "line label (muted) on canvas", N.muted, N.background, 4.5);
+  check("text", "line label (muted) on zone tint (cache)", N.muted, mixHex(N.background, INK.cache, ZONE.fill), 4.5);
+  check("text", "line label (muted) on zone tint (server)", N.muted, mixHex(N.background, INK.server, ZONE.fill), 4.5);
+  check("graphic", "icon line (cache) vs canvas", INK.cache, N.background, 3);
+  check("graphic", "callout line (probe) vs canvas", INK.probe, N.background, 3);
+  check("text", "cache chip row text on card surface", N.text, N.surface, 4.5);
+}
+
 console.log("== CONTRAST (WCAG 2.x) ==");
 for (const x of rows) {
   console.log(
@@ -372,6 +441,16 @@ const pairs = [
   ["load balancer vs response line", R.loadBalancer, R.response, "solid node vs dashed line"],
   ["warning vs success", R.warning, R.success, '"!" vs check icon, label'],
   ["server outline vs client outline", R.server, R.client, "icon (server stack vs browser), label"],
+  ["cache vs server outline", R.cache, R.server, "bolt-in-layers icon vs server-stack icon, label"],
+  ["cache vs load balancer fill", R.cache, R.loadBalancer, "outline vs solid node, bolt-in-layers vs fork icon, label"],
+  ["cache vs danger", R.cache, R.danger, "bolt-in-layers icon vs X icon, label"],
+  ["cache vs warning", R.cache, R.warning, "bolt-in-layers icon vs clock / ! icon, label"],
+  ["cache vs probe slate", R.cache, R.probe, "icon shape, label"],
+  ["cache vs client / database white", R.cache, R.client, "bolt-in-layers vs cylinder icon, label"],
+  ["cache vs success", R.cache, R.success, "icon shape, check icon on the tag"],
+  ["Hit tag vs Miss tag (success vs probe)", INK.success, INK.probe, "check vs hollow circle, word"],
+  ["Stale tag vs Miss tag (warning vs probe)", INK.warning, INK.probe, "clock vs hollow circle, word"],
+  ["Hit tag vs Stale tag (success vs warning)", INK.success, INK.warning, "check vs clock, word"],
 ];
 const kinds = ["deuteranopia", "protanopia", "tritanopia"];
 console.log(

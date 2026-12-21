@@ -1,17 +1,17 @@
-# Graph Report - minimal-tech-explainer  (2026-12-20)
+# Graph Report - minimal-tech-explainer  (2026-12-21)
 
 ## Corpus Check
-- 388 files · ~227,508 words
+- 421 files · ~268,268 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 10 file(s) not represented in the graph (top: .geojson 4, (none) 3, .csv 3)
+- Unclassified: 12 file(s) not represented in the graph (top: .geojson 4, (none) 3, .csv 3)
 
 ## Summary
-- 2881 nodes · 4626 edges · 229 communities (214 shown, 15 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 52 edges (avg confidence: 0.93)
+- 3272 nodes · 5608 edges · 243 communities (228 shown, 15 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 93 edges (avg confidence: 0.92)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1c4817ef`
+- Built from commit: `6e9f3079`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,7 +22,7 @@
 - remotion-markup/REFERENCE.md
 - package.json
 - types.ts
-- ComponentShowcase/index.tsx
+- SystemNodes.tsx
 - remotion-best-practices/remotion-markup/transitions.md
 - remotion-interactivity/REFERENCE.md
 - remotion-captions/SKILL.md
@@ -39,8 +39,8 @@
 - remotion-best-practices/remotion-markup/compositions.md
 - skills/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
 - Delaying, trimming
-- remotion-saas/SKILL.md
-- remotion-captions/REFERENCE.md
+- skills/remotion-saas/rendering.md
+- src_theme_index_base_colors
 - remotion-best-practices/SKILL.md
 - remotion-create/REFERENCE.md
 - skills/remotion-markup/transitions.md
@@ -86,7 +86,7 @@
 - MapTiler maps in Remotion
 - Export to OpenTimelineIO
 - remotion-saas/REFERENCE.md
-- flow.ts
+- FlowConnection.tsx
 - MapTiler maps in Remotion
 - Audio Visualization in Remotion
 - Using Animated images in Remotion
@@ -140,7 +140,7 @@
 - remotion-maps/SKILL.md
 - CesiumJS — 3D flyovers in Remotion
 - Using Three.js and React Three Fiber in Remotion
-- remotion-best-practices/remotion-markup/compositions.md
+- remotion-captions/REFERENCE.md
 - Color correction
 - Measuring text in Remotion
 - skills/remotion-markup/remotion-maps/REFERENCE.md
@@ -209,7 +209,7 @@
 - remotion-docs/SKILL.md
 - skills/remotion-markup/images.md
 - Video matting
-- remotion-best-practices/remotion-saas/rendering.md
+- check-subtitles.mjs
 - Scene04RequestFlow.tsx
 - skills/remotion-markup/measuring-dom-nodes.md
 - skills/remotion-markup/motion-blur.md
@@ -227,64 +227,78 @@
 - Audio report — Episode 001
 - Draft cue table — Episode 001
 - INDEX.md
-- skills/remotion-saas/rendering.md
-- Using calculateMetadata
+- CachingComponentsShowcase/index.tsx
+- 6. Khung prompt cho từng bước
 - Root.tsx
-- Adding AI voiceover to a Remotion composition
-- Editable timeline structure
+- ComponentShowcase/index.tsx
+- StatusTag.tsx
 - render-stills.mjs
 - check-palette.mjs
 - AdvancedSceneShowcase/index.tsx
-- Importing .srt subtitles into Remotion
+- Research — How Does Caching Reduce Database Load?
 - ConnectionAudit.tsx
 - check-emphasis.mjs
 - StyleShowcase/index.tsx
 - check-raw-colors.mjs
 - typography.ts
-- Open the preview
-- remotion-docs/REFERENCE.md
+- engine.ts
+- Effects.tsx
 - Emphasis map — Episode 001 (audit and result)
+- EP002 — Narration Practice Guide (002-caching)
+- English Narration Script — How Does Caching Reduce Database Load?
+- YouTube Metadata — [Video Topic]
+- Emphasis Guide — lighting up what the narration stresses
+- focus
+- Storyboard — [Video Topic]
+- Color palette (by role)
+- Danh sách tài nguyên và giấy phép — [Tên video]
+- Component Catalog — data-flow / caching set
+- P1
+- Đánh giá hiệu quả — [Tên video]
+- Kiểm tra chất lượng — [Tên video]
+- theme/emphasis.ts
+- renderSideDiagram
 
 ## God Nodes (most connected - your core abstractions)
-1. `react` - 69 edges
-2. `remotion` - 56 edges
-3. `Badge()` - 31 edges
-4. `EmphasisValue` - 29 edges
-5. `BASE_COLORS` - 27 edges
-6. `resolveEmphasis()` - 24 edges
-7. `BaseNode()` - 21 edges
-8. `Scene05TradeOffsInner()` - 20 edges
-9. `fade()` - 20 edges
-10. `Point` - 20 edges
+1. `react` - 84 edges
+2. `remotion` - 60 edges
+3. `EmphasisValue` - 33 edges
+4. `clamp01()` - 29 edges
+5. `useDataflowLook()` - 28 edges
+6. `Point` - 28 edges
+7. `resolveEmphasis()` - 28 edges
+8. `DataflowCommonProps` - 27 edges
+9. `6. Khung prompt cho từng bước` - 22 edges
+10. `BaseNode()` - 21 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `ComponentCard` --references--> `cardHeight()`  [INFERRED]
+  docs/COMPONENT_CATALOG.md → src/components/dataflow/ComponentCard.tsx
+- `Emphasis Guide — lighting up what the narration stresses` --references--> `EmphasisState`  [INFERRED]
+  docs/EMPHASIS_GUIDE.md → src/theme/emphasis.ts
+- `2. WHAT effect` --references--> `focus()`  [INFERRED]
+  docs/EMPHASIS_GUIDE.md → src/components/emphasis/alignment.ts
 - `4. API` --references--> `useEmphasis()`  [INFERRED]
   docs/EMPHASIS_GUIDE.md → src/components/emphasis/Emphasis.tsx
 - `Components (storyboard §5 and §2.2–2.3)` --references--> `Pulse()`  [INFERRED]
   content/001-load-balancer/timing/component-audit.md → src/components/effects/Effects.tsx
-- `Components (storyboard §5 and §2.2–2.3)` --references--> `Shake()`  [INFERRED]
-  content/001-load-balancer/timing/component-audit.md → src/components/effects/Effects.tsx
-- `Dynamic duration, width, and height` --references--> `calculateMetadata()`  [INFERRED]
-  .agents/skills/remotion-best-practices/remotion-markup/compositions.md → src/Composition.tsx
-- `Step 1: Read the timeline out of the code` --references--> `calculateMetadata()`  [INFERRED]
-  .agents/skills/remotion-best-practices/remotion-render/opentimeline.md → src/Composition.tsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (229 total, 15 thin omitted)
+## Communities (243 total, 15 thin omitted)
 
 ### Community 0 - "react"
-Cohesion: 0.13
-Nodes (23): react, AnimatedArrowProps, Arrow(), ArrowProps, ConnectionProps, DashedLine(), DashedLineProps, ConnectionGeometry (+15 more)
+Cohesion: 0.11
+Nodes (21): react, LabelBox, labelCollides(), pathPoints(), CapacityMeterProps, GhostNodeProps, LabeledPacket(), LabeledPacketProps (+13 more)
 
 ### Community 1 - "remotion-markup/SKILL.md"
 Cohesion: 0.04
 Nodes (44): Cropping, Color picker, 3D content, Advanced Images, Advanced sequencing, Arabic and right-to-left text, Assets, Audio visualization (+36 more)
 
 ### Community 2 - "theme/index.ts"
-Cohesion: 0.14
-Nodes (25): remotion, DetectionTimelineProps, LabelProps, LabelSize, LabelVariant, VARIANT_COLORS, SceneTitleProps, CodePanelProps (+17 more)
+Cohesion: 0.15
+Nodes (19): remotion, AnimatedArrow(), Connection(), getNodeAnchor(), Packet(), COMPARISON_DIAGRAM_STAGE, resolveDiagramConnections(), ExplanationScene() (+11 more)
 
 ### Community 3 - "remotion-markup/REFERENCE.md"
 Cohesion: 0.04
@@ -295,12 +309,12 @@ Cohesion: 0.06
 Nodes (37): allowScripts, esbuild, dependencies, react@19.3.1, react-dom@19.3.1, remotion@4.0.545, @remotion/cli@4.0.545, @remotion/google-fonts@4.0.545 (+29 more)
 
 ### Community 5 - "types.ts"
-Cohesion: 0.18
-Nodes (22): NodeState, ConnectionState, ConnectionAnchor, BadgeState, ComparisonSceneProps, DEFAULT_DIAGRAM_NODE_HEIGHT, DEFAULT_DIAGRAM_NODE_WIDTH, ResolvedDiagramConnection (+14 more)
+Cohesion: 0.19
+Nodes (19): Components (storyboard §5 and §2.2–2.3), NodeState, ConnectionState, ConnectionAnchor, BadgeState, ComparisonSceneProps, ResolvedDiagramConnection, FailureSceneProps (+11 more)
 
-### Community 6 - "ComponentShowcase/index.tsx"
-Cohesion: 0.08
-Nodes (44): Components (storyboard §5 and §2.2–2.3), AnimatedArrow(), BaseNode(), BaseNodeProps, Connection(), getNodeAnchor(), APIIcon(), CacheIcon() (+36 more)
+### Community 6 - "SystemNodes.tsx"
+Cohesion: 0.17
+Nodes (25): BaseNode(), BaseNodeProps, APIIcon(), CacheIcon(), ClientIcon(), CloudIcon(), DatabaseIcon(), LoadBalancerIcon() (+17 more)
 
 ### Community 7 - "remotion-best-practices/remotion-markup/transitions.md"
 Cohesion: 0.08
@@ -327,8 +341,8 @@ Cohesion: 0.15
 Nodes (14): bearing(), CesiumFlythrough(), setCamera(), settle(), tilesAreLoaded(), CesiumFlythroughProps, clamp(), FlyoverMode (+6 more)
 
 ### Community 13 - "remotion-interactivity/SKILL.md"
-Cohesion: 0.13
-Nodes (13): Effects should be inline too, Animate using `interpolate()`, Choose schema fields, Effects should be inline too, Give interactive elements a descriptive name, Keep all CSS styles inline, Keep SVG paths editable with `Interactive.Path`, Make an HTML element interactive using `Interactive` (+5 more)
+Cohesion: 0.10
+Nodes (17): Effects should be inline too, Animate using `interpolate()`, Choose schema fields, Effects should be inline too, Give interactive elements a descriptive name, Keep all CSS styles inline, Keep SVG paths editable with `Interactive.Path`, Make an HTML element interactive using `Interactive` (+9 more)
 
 ### Community 14 - "skills/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx"
 Cohesion: 0.15
@@ -366,32 +380,32 @@ Nodes (15): A, AB, B, clip, __dir, even, havKm(), hs (+7 more)
 Cohesion: 0.11
 Nodes (15): Choose the timing boundary, Delaying, trimming, `durationInFrames`, Fallback, `from`, `loop`, Order of operations, `playbackRate` (+7 more)
 
-### Community 23 - "remotion-saas/SKILL.md"
-Cohesion: 0.25
-Nodes (6): Angular, Choosing a template or a framework, Rendering, Svelte, The `<Player>`, With Vue
+### Community 23 - "skills/remotion-saas/rendering.md"
+Cohesion: 0.12
+Nodes (14): Azure Container Apps, Cloudflare Containers, Comparison of SSR methods, GitHub Actions, Plain Node.js APIs, Remotion Lambda, Steps to set up Lambda, Vercel (+6 more)
 
-### Community 24 - "remotion-captions/REFERENCE.md"
-Cohesion: 0.18
-Nodes (9): Displaying captions, Generating captions, Importing captions, Post-creation, Choosing a model, Prerequisites, Transcribing, Transcribing audio (+1 more)
+### Community 24 - "src_theme_index_base_colors"
+Cohesion: 0.09
+Nodes (59): Data-flow components (caching set), BrowserWindow, DataTable and CacheTable, BROWSER_BAR_H, BROWSER_CHROME_H, BROWSER_TAB_H, BrowserWindow(), BrowserWindowProps, bodyText() (+51 more)
 
 ### Community 25 - "remotion-best-practices/SKILL.md"
-Cohesion: 0.12
-Nodes (14): Upgrade Remotion, Captions, Creating a SaaS, automation or application, Creating a video, Interactivity, Licensing, Looking up Remotion APIs and documentation, Maps (+6 more)
+Cohesion: 0.08
+Nodes (22): Fetching a page as Markdown, Searching the docs, Workflow, Upgrade Remotion, Captions, Creating a SaaS, automation or application, Creating a video, If you are using another agent client with an in-app browser (+14 more)
 
 ### Community 26 - "remotion-create/REFERENCE.md"
-Cohesion: 0.13
-Nodes (11): Designing a video, Empty folder, Follow-up, Interactivity Best Practices, Is this a multi-scene video?, Is this a timeline of clips?, Non-empty folder, Open the preview before building the video (+3 more)
+Cohesion: 0.09
+Nodes (17): Designing a video, Empty folder, Follow-up, Interactivity Best Practices, Is this a multi-scene video?, Is this a timeline of clips?, Non-empty folder, Open the preview before building the video (+9 more)
 
 ### Community 27 - "skills/remotion-markup/transitions.md"
 Cohesion: 0.13
 Nodes (14): Available transition types, Calculating total composition duration, Custom presentation, Duration calculation, Getting the duration of a transition, Mixing transitions and overlays, Overlay example, Overlay props (+6 more)
 
 ### Community 28 - "BaseNode.tsx"
-Cohesion: 0.05
-Nodes (75): Emphasis (narration-synced highlighting), 3. Rules, EMPHASIS_STATES, GLYPH, NodeDomainState, DIMMED_OPACITY, CapacityMeter(), CapacityMeterProps (+67 more)
+Cohesion: 0.11
+Nodes (28): EMPHASIS_STATES, GLYPH, NodeDomainState, CapacityMeter(), CapacityMeterState, STATE_COLOR, GhostNode(), StatusGlyph() (+20 more)
 
 ### Community 29 - "Scene02Problem.tsx"
-Cohesion: 0.03
+Cohesion: 0.04
 Nodes (63): buildRequestSpawns(), LOAD_LEVELS, REQUEST_GAP, REQUEST_SPAWNS, requestGap(), RequestSpawn, RESPONSE_GAP, RESPONSE_SPAWNS (+55 more)
 
 ### Community 30 - "compilerOptions"
@@ -403,8 +417,8 @@ Cohesion: 0.15
 Nodes (10): Designing a video, Empty folder, Follow-up, Interactivity Best Practices, Is this a multi-scene video?, Is this a timeline of clips?, Non-empty folder, Open the preview before building the video (+2 more)
 
 ### Community 32 - "cues.ts"
-Cohesion: 0.10
-Nodes (20): Cue, CUE_LEAD_FRAMES, FPS, LEAD_IN_FRAMES, SCENE_01_CUES, SCENE_02_CUES, SCENE_03_CUES, SCENE_04_CUES (+12 more)
+Cohesion: 0.07
+Nodes (32): Cue, CUE_LEAD_FRAMES, FPS, LEAD_IN_FRAMES, SCENE_01_CUES, SCENE_02_CUES, SCENE_03_CUES, SCENE_04_CUES (+24 more)
 
 ### Community 33 - "001-load-balancer/emphasis.ts"
 Cohesion: 0.09
@@ -419,8 +433,8 @@ Cohesion: 0.17
 Nodes (11): English Narration Script — [Video Topic], Pronunciation notes, Scene 01 — Hook, Scene 02 — Problem, Scene 03 — Explanation, Scene 04 — Request Flow, Scene 05 — Trade-offs / Failure, Scene 06 — Summary (+3 more)
 
 ### Community 36 - "alignment.ts"
-Cohesion: 0.10
-Nodes (22): 1. WHEN to emphasise, 2. WHAT effect, 4. API, 5. Writing `emphasis.ts` for a scene, Emphasis Guide — lighting up what the narration stresses, AlignedWord, createWordClock(), endFrame() (+14 more)
+Cohesion: 0.29
+Nodes (7): AlignedWord, normalizeWord(), WordClock, WordClockConfig, WordQuery, WordSpan, EmphasisWindow
 
 ### Community 37 - "Hướng dẫn tài nguyên, thu âm và phụ đề"
 Cohesion: 0.17
@@ -447,8 +461,8 @@ Cohesion: 0.13
 Nodes (14): 1. Loudness is far below target (all six files), 2. Leading and trailing silence, 3. Script mismatches (ASR-based, not human-verified), 4. Low-confidence cues (8; times and frames left empty), 5. Medium-confidence cues (20), 6. Naming inconsistencies, 7. Other notes, Decisions you still have to make (+6 more)
 
 ### Community 44 - "remotion-render/REFERENCE.md"
-Cohesion: 0.22
-Nodes (6): Remotion License, General rendering strategy, License key, OpenTimelineIO export (optional), Passing input props, Transparent videos
+Cohesion: 0.15
+Nodes (9): Remotion License, General rendering strategy, License key, OpenTimelineIO export (optional), Passing input props, Transparent videos, Rendering Transparent Videos, Transparent ProRes (+1 more)
 
 ### Community 45 - "3D Flyover — architecture reference"
 Cohesion: 0.20
@@ -551,12 +565,12 @@ Cohesion: 0.22
 Nodes (9): Do not, Export to OpenTimelineIO, Native clips and rendered fallbacks, Step 1: Read the timeline out of the code, Step 2: Convert frames to OTIO time, Step 3: Preserve rendered output and audio fidelity, Step 4: Localize media beside the `.otio` file, Step 5: Write the `.otio` file (+1 more)
 
 ### Community 70 - "remotion-saas/REFERENCE.md"
-Cohesion: 0.25
-Nodes (6): Angular, Choosing a template or a framework, Rendering, Svelte, The `<Player>`, With Vue
+Cohesion: 0.12
+Nodes (14): Angular, Choosing a template or a framework, Rendering, Svelte, The `<Player>`, With Vue, Azure Container Apps, Cloudflare Containers (+6 more)
 
-### Community 71 - "flow.ts"
-Cohesion: 0.08
-Nodes (43): DetectionTimeline(), Anchor, anchorPoint(), boxBottom(), boxLeft(), boxRight(), boxTop(), clamp01() (+35 more)
+### Community 71 - "FlowConnection.tsx"
+Cohesion: 0.06
+Nodes (81): Connection extensions (additive), DataItem, branchGeometry(), JUNCTION_SIZE, junctionBox(), Lane(), LaneBranch, LaneTree() (+73 more)
 
 ### Community 72 - "MapTiler maps in Remotion"
 Cohesion: 0.22
@@ -675,8 +689,8 @@ Cohesion: 0.25
 Nodes (7): interface, brand_color, default_prompt, display_name, icon_large, icon_small, short_description
 
 ### Community 101 - "BlockedConnection.tsx"
-Cohesion: 0.08
-Nodes (28): BlockCap(), BlockCapProps, BlockedConnection(), BlockedConnectionProps, DimmedProps, GapMarker(), GapMarkerProps, FadeIn() (+20 more)
+Cohesion: 0.15
+Nodes (15): BlockCap(), BlockCapProps, BlockedConnection(), BlockedConnectionProps, DIMMED_OPACITY, DimmedProps, GapMarker(), GapMarkerProps (+7 more)
 
 ### Community 102 - "Using `<HtmlInCanvas>` in Remotion"
 Cohesion: 0.25
@@ -715,8 +729,8 @@ Cohesion: 0.25
 Nodes (8): 1. Kiểm tra trạng thái trước khi làm việc, 2. Quy tắc phân loại dữ liệu trên Git, 3. Quy trình Commit chuẩn, 4. Quản lý nhánh (Branching strategy), 5. Quy trình sao lưu media ngoại tuyến (Offline & Cloud Backup), Git và sao lưu (Backup) — Hướng dẫn thực hành, Những thứ CẦN lưu trên Git:, Những thứ KHÔNG ĐƯỢC đưa lên Git:
 
 ### Community 111 - "Style Guide — Minimalist Tech Explainer"
-Cohesion: 0.14
-Nodes (14): Canvas and layout, Code and terminal panels, Color palette (by role), Components and diagrams, Line grammar, Neutrals (`NEUTRAL_COLORS`, also `BASE_COLORS.*`), Roles (`ROLE_COLORS` = fill / line, `ROLE_ON` = text on a fill, `ROLE_INK` = hue as text or thin line on dark, `ROLE_FOCUS` = emphasis tint), Rules (+6 more)
+Cohesion: 0.20
+Nodes (10): Caching and data-flow roles (added for Episode 002 and later), Canvas and layout, Code and terminal panels, Components and diagrams, Rules for the data-flow set, Status tags (icon + word, never colour alone), Style Guide — Minimalist Tech Explainer, Thumbnail direction (+2 more)
 
 ### Community 112 - "Coding Agent Instructions — Minimal Tech Explainer"
 Cohesion: 0.29
@@ -735,8 +749,8 @@ Cohesion: 0.29
 Nodes (6): Animate using `useCurrentFrame()`, No animations not driven by `useCurrentFrame()`, Prerequisites, Using `<Sequence>` inside `<ThreeCanvas>`, Using Three.js and React Three Fiber in Remotion, Using ThreeCanvas
 
 ### Community 116 - "colors.ts"
-Cohesion: 0.11
-Nodes (21): BaseColors, blendColors(), channel(), contrastRatio(), lum(), METER, NEUTRAL_COLORS, NeutralColors (+13 more)
+Cohesion: 0.08
+Nodes (29): Tokens (`src/theme/colors.ts`), BaseColors, blendColors(), CARD_HEADER_TINT, channel(), contrastRatio(), lum(), METER (+21 more)
 
 ### Community 117 - "Color correction"
 Cohesion: 0.17
@@ -747,8 +761,8 @@ Cohesion: 0.29
 Nodes (6): Best practices, Checking text overflow, Fitting text to a width, Measuring text dimensions, Measuring text in Remotion, Prerequisites
 
 ### Community 119 - "PoolStatusPanel.tsx"
-Cohesion: 0.18
-Nodes (10): PoolStatusPanelProps, PoolStatusRow, ChipStatus, SHADOWS, Layout, BORDER_WIDTH, COMPONENT_SPACING, ComponentSpacing (+2 more)
+Cohesion: 0.13
+Nodes (17): CodePanelProps, PoolStatusPanel(), PoolStatusPanelProps, PoolStatusRow, ChipStatus, Icon(), StatusChip(), SHADOWS (+9 more)
 
 ### Community 120 - "CesiumJS — 3D flyovers in Remotion"
 Cohesion: 0.29
@@ -770,9 +784,9 @@ Nodes (7): Build the flight, Camera behavior, CesiumJS — 3D flyovers in Remoti
 Cohesion: 0.29
 Nodes (6): Animate using `useCurrentFrame()`, No animations not driven by `useCurrentFrame()`, Prerequisites, Using `<Sequence>` inside `<ThreeCanvas>`, Using Three.js and React Three Fiber in Remotion, Using ThreeCanvas
 
-### Community 125 - "remotion-best-practices/remotion-markup/compositions.md"
-Cohesion: 0.10
-Nodes (17): Adding the Basic Captions element, Displaying captions alongside video content, Displaying captions in Remotion, Prerequisites, White-space preservation, Default Props and scaffold metadata, Dynamic duration, width, and height, Folders (+9 more)
+### Community 125 - "remotion-captions/REFERENCE.md"
+Cohesion: 0.07
+Nodes (24): Adding the Basic Captions element, Displaying captions alongside video content, Displaying captions in Remotion, Prerequisites, White-space preservation, Importing .srt subtitles into Remotion, Prerequisites, Reading an .srt file (+16 more)
 
 ### Community 126 - "Color correction"
 Cohesion: 0.17
@@ -859,8 +873,8 @@ Cohesion: 0.06
 Nodes (46): box(), BRACKET_BOX, bracketLane(), c1Req2, c1Res2, cueB2, ErrorMark(), failTag() (+38 more)
 
 ### Community 147 - "calculateMetadata"
-Cohesion: 0.14
-Nodes (13): Keep composition metadata inline, Adding AI voiceover to a Remotion composition, Delaying audio start, Dynamic composition duration with calculateMetadata, Generating audio with ElevenLabs, Prerequisites, Rendering audio in the component, Rendering Transparent Videos (+5 more)
+Cohesion: 0.09
+Nodes (23): Keep composition metadata inline, Adding AI voiceover to a Remotion composition, Delaying audio start, Dynamic composition duration with calculateMetadata, Generating audio with ElevenLabs, Prerequisites, Rendering audio in the component, Keep composition metadata inline (+15 more)
 
 ### Community 148 - "Remotion Maps"
 Cohesion: 0.33
@@ -963,8 +977,8 @@ Cohesion: 0.22
 Nodes (8): Decisions left for you, Files, Independent check against the audio energy (extra, not requested), Method, Numbers, Problems, Special cases, Timing v3 — forced alignment, Episode 001
 
 ### Community 175 - "Scene03Explanation.tsx"
-Cohesion: 0.06
-Nodes (24): AFTER_LANDINGS, APP_NAME_FRAMES, browserReq, DOTS, PacketPlan, PACKETS, RR_APPS, RR_LANDINGS (+16 more)
+Cohesion: 0.04
+Nodes (30): AFTER_LANDINGS, APP_NAME_FRAMES, browserReq, DOTS, PacketPlan, PACKETS, RR_APPS, RR_LANDINGS (+22 more)
 
 ### Community 176 - "Flyover data sources"
 Cohesion: 0.40
@@ -1030,17 +1044,17 @@ Nodes (3): Dynamic image paths, Getting image dimensions, Sizing and positioning
 Cohesion: 0.50
 Nodes (3): Compose the result, Generate the layers, Video matting
 
-### Community 194 - "remotion-best-practices/remotion-saas/rendering.md"
-Cohesion: 0.22
-Nodes (8): Azure Container Apps, Cloudflare Containers, Comparison of SSR methods, GitHub Actions, Plain Node.js APIs, Remotion Lambda, Steps to set up Lambda, Vercel
+### Community 194 - "check-subtitles.mjs"
+Cohesion: 0.07
+Nodes (40): all, allAligned, badDur, blocks, conf, cps(), crossing, cues (+32 more)
 
 ### Community 195 - "Scene04RequestFlow.tsx"
 Cohesion: 0.05
 Nodes (36): cueVisualStart(), APP_LABELS, browserReq, browserRes, capPulse(), cue9, cueStart(), ease (+28 more)
 
 ### Community 202 - "Component audit — Episode 001 (before Workflow step 10)"
-Cohesion: 0.29
-Nodes (6): Component audit — Episode 001 (before Workflow step 10), Docs check, Legend, Scene templates (storyboard §2.4), Summary, NodeType
+Cohesion: 0.25
+Nodes (7): Component audit — Episode 001 (before Workflow step 10), Docs check, Legend, Scene templates (storyboard §2.4), Summary, StepByStepScene(), NodeType
 
 ### Community 203 - "Processed voice copies — Episode 001 (v2)"
 Cohesion: 0.33
@@ -1066,69 +1080,125 @@ Nodes (3): Audio report v2 — Episode 001, Sample counts vs v1 and vs `voice/ra
 Cohesion: 0.50
 Nodes (3): Draft cue table v2 — Episode 001 (processed audio), Low-confidence cues: gap windows (no time guessed), Per-scene total frames
 
-### Community 212 - "skills/remotion-saas/rendering.md"
-Cohesion: 0.22
-Nodes (8): Azure Container Apps, Cloudflare Containers, Comparison of SSR methods, GitHub Actions, Plain Node.js APIs, Remotion Lambda, Steps to set up Lambda, Vercel
+### Community 212 - "CachingComponentsShowcase/index.tsx"
+Cohesion: 0.06
+Nodes (36): CARD_HEADER_H, CardChip, cardHeight(), chipOf(), chipRows(), chipWidth(), ComponentCard(), ComponentCardProps (+28 more)
 
-### Community 213 - "Using calculateMetadata"
-Cohesion: 0.29
-Nodes (7): Matching dimensions of a video, Return value, Setting a default outName, Setting duration based on a video, Setting duration based on multiple videos, Transforming props, Using calculateMetadata
+### Community 213 - "6. Khung prompt cho từng bước"
+Cohesion: 0.05
+Nodes (36): 0. Cách dùng file này, 1. Ba nguyên tắc cốt lõi (không đổi giữa các tập), 2. Sơ đồ 9 giai đoạn, 3. Đầu ra bắt buộc cho MỖI tập mới, 4. Bảng model và effort mặc định, 5.1 Claude Chat Project, 5.2 Các chat cho mỗi tập (tạo khi cần, đặt `00X` = mã tập), 5.3 Cấu trúc thư mục mỗi tập (+28 more)
 
 ### Community 214 - "Root.tsx"
-Cohesion: 0.10
-Nodes (17): MyComposition(), SCENE_01_FRAMES, SCENE_02_FRAMES, SCENE_03_FRAMES, SCENE_04_FRAMES, SCENE_05_FRAMES, SCENE_06_FRAMES, STYLE_SHOWCASE_FRAMES (+9 more)
+Cohesion: 0.09
+Nodes (19): MyComposition(), SCENE_01_FRAMES, SCENE_02_FRAMES, SCENE_03_FRAMES, SCENE_04_FRAMES, SCENE_05_FRAMES, SCENE_06_FRAMES, CACHING_SHOWCASE_FRAMES (+11 more)
 
-### Community 215 - "Adding AI voiceover to a Remotion composition"
-Cohesion: 0.33
-Nodes (6): Adding AI voiceover to a Remotion composition, Delaying audio start, Dynamic composition duration with calculateMetadata, Generating audio with ElevenLabs, Prerequisites, Rendering audio in the component
-
-### Community 216 - "Editable timeline structure"
-Cohesion: 0.40
-Nodes (4): Choose how items share time, Complete example, Editable timeline structure, Give substantial groups their own timelines
+### Community 216 - "StatusTag.tsx"
+Cohesion: 0.11
+Nodes (18): DataflowCommonProps, DataItemProps, DataTableProps, LineLabelProps, BADGE_STATE, ExitArrow(), HollowCircle(), iconFor() (+10 more)
 
 ### Community 217 - "render-stills.mjs"
-Cohesion: 0.14
-Nodes (11): { bundle }, ids, { renderFrames, selectComposition, openBrowser }, require, root, { bundle }, outDir, [outDirArg, ...specs] (+3 more)
+Cohesion: 0.08
+Nodes (19): APPROVED_LEN, APPROVED_START, dir, esbuild, files, master, require, root (+11 more)
 
 ### Community 218 - "check-palette.mjs"
 Cohesion: 0.12
 Nodes (24): bestOn(), check(), contrast(), CVD, deltaE2000(), esbuild, hex(), kinds (+16 more)
 
-### Community 220 - "Importing .srt subtitles into Remotion"
-Cohesion: 0.50
-Nodes (4): Importing .srt subtitles into Remotion, Prerequisites, Reading an .srt file, Using imported captions
+### Community 219 - "AdvancedSceneShowcase/index.tsx"
+Cohesion: 0.12
+Nodes (5): PointerStop, RotationPointerProps, AdvancedSceneShowcase(), TechnicalSceneShowcase(), BASE_COLORS
+
+### Community 220 - "Research — How Does Caching Reduce Database Load?"
+Cohesion: 0.10
+Nodes (19): 0.1 Core versus extended content, 0. Decisions (owner's review of 2026-12-21 recorded), 10. Out-of-scope caches: why they are different (one sentence each), 1. The problem, 2. Key concepts, 3. How it works (cache-aside), 4. Example request flow, 5.1 Topic notes (the 12 research questions) (+11 more)
 
 ### Community 221 - "ConnectionAudit.tsx"
 Cohesion: 0.32
 Nodes (10): audit(), boundaryDistance(), collectNodes(), ConnectionAudit(), effectiveOpacity(), layoutAudit(), NodeInfo, parsePoint() (+2 more)
 
 ### Community 222 - "check-emphasis.mjs"
-Cohesion: 0.14
+Cohesion: 0.15
 Nodes (7): aligned, app1, clock, esbuild, require, root, track
 
 ### Community 223 - "StyleShowcase/index.tsx"
-Cohesion: 0.07
-Nodes (23): Caption(), Cell(), COLS, Header(), LABEL_TRACK, LabelChangePage(), LINE_ROWS, LinesPage() (+15 more)
+Cohesion: 0.06
+Nodes (31): CLIENT, Episode001Thumbnail(), fill(), LB, Scaled(), SERVERS, THUMB_HEIGHT, THUMB_WIDTH (+23 more)
 
 ### Community 224 - "check-raw-colors.mjs"
 Cohesion: 0.16
 Nodes (12): all, INFO_DIRS, LEGACY, legacyHits, root, RULES, scan(), SCENE_DIRS (+4 more)
 
 ### Community 225 - "typography.ts"
-Cohesion: 0.22
-Nodes (8): { fontFamily: interFamily }, { fontFamily: jetBrainsMonoFamily }, LOADED_FONTS, FontFamilies, FontSizes, FontWeights, TYPOGRAPHY_PRESETS, TypographyPresets
+Cohesion: 0.11
+Nodes (21): DetectionTimeline(), DetectionTimelineProps, LabelProps, LabelSize, LabelVariant, VARIANT_COLORS, SceneTitle(), SceneTitleProps (+13 more)
 
-### Community 226 - "Open the preview"
-Cohesion: 0.40
-Nodes (5): If you are using another agent client with an in-app browser, If you are using Cursor, If you do not have an in-app browser, More options, Open the preview
+### Community 226 - "engine.ts"
+Cohesion: 0.16
+Nodes (13): EmphasisContext, EmphasisContextValue, EmphasisProps, EmphasisProviderProps, clamp01(), EmphasisTrack, EmphasisWindowState, evaluateEmphasis() (+5 more)
 
-### Community 227 - "remotion-docs/REFERENCE.md"
-Cohesion: 0.50
-Nodes (3): Fetching a page as Markdown, Searching the docs, Workflow
+### Community 227 - "Effects.tsx"
+Cohesion: 0.15
+Nodes (13): FadeIn(), FadeInProps, FadeOut(), FadeOutProps, GlowProps, Highlight(), HighlightProps, Pulse() (+5 more)
 
 ### Community 228 - "Emphasis map — Episode 001 (audit and result)"
 Cohesion: 0.50
 Nodes (3): Audit: before this pass, Emphasis map — Episode 001 (audit and result), Result: every scene has a track
+
+### Community 229 - "EP002 — Narration Practice Guide (002-caching)"
+Cohesion: 0.13
+Nodes (14): 10. Cách luyện (gợi ý), 11. Ghi chú để bạn quyết định, 1. Ký hiệu, 2. Quy tắc chung, 3. Scene 01 — Hook, 4. Scene 02 — Problem, 5. Scene 03 — Explanation, 6. Scene 04 — Request Flow (chú ý đặc biệt) (+6 more)
+
+### Community 230 - "English Narration Script — How Does Caching Reduce Database Load?"
+Cohesion: 0.15
+Nodes (12): English Narration Script — How Does Caching Reduce Database Load?, Estimated word count, Pronunciation notes, Scene 01 — Hook, Scene 02 — Problem, Scene 03 — Explanation, Scene 04 — Request Flow, Scene 05 — Trade-offs / Failure (+4 more)
+
+### Community 231 - "YouTube Metadata — [Video Topic]"
+Cohesion: 0.18
+Nodes (10): Attribution (only if required), Chapters, Description (English, ready for YouTube after review), Keywords / tags, Pinned comment (optional), Sources and further reading, Thumbnail direction, Title ideas (+2 more)
+
+### Community 232 - "Emphasis Guide — lighting up what the narration stresses"
+Cohesion: 0.22
+Nodes (8): Emphasis (narration-synced highlighting), 2. WHAT effect, 3. Rules, 4. API, 5. Writing `emphasis.ts` for a scene, Emphasis Guide — lighting up what the narration stresses, EmphasisProvider(), validateEmphasisTrack()
+
+### Community 233 - "focus"
+Cohesion: 0.39
+Nodes (8): 1. WHEN to emphasise, 6. Data-flow components and emphasis (caching set), createWordClock(), endFrame(), find(), focus(), frame(), list()
+
+### Community 234 - "Storyboard — [Video Topic]"
+Cohesion: 0.29
+Nodes (6): Additional needs, Scene details, Scene [NN] — [Scene Name], Storyboard approval, Storyboard — [Video Topic], Timeline overview
+
+### Community 235 - "Color palette (by role)"
+Cohesion: 0.29
+Nodes (7): Color palette (by role), Line grammar, Neutrals (`NEUTRAL_COLORS`, also `BASE_COLORS.*`), Roles (`ROLE_COLORS` = fill / line, `ROLE_ON` = text on a fill, `ROLE_INK` = hue as text or thin line on dark, `ROLE_FOCUS` = emphasis tint), Rules, Tags and containers, Text legibility (enforced in the components)
+
+### Community 236 - "Danh sách tài nguyên và giấy phép — [Tên video]"
+Cohesion: 0.33
+Nodes (5): Danh sách tài nguyên và giấy phép — [Tên video], Ghi công cần đưa vào mô tả video, Kiểm tra cuối, Tài nguyên do mình tự tạo, Tài nguyên sử dụng
+
+### Community 237 - "Component Catalog — data-flow / caching set"
+Cohesion: 0.33
+Nodes (5): Component Catalog — data-flow / caching set, ComponentCard, P2, Showcase, ZoomCallout
+
+### Community 238 - "P1"
+Cohesion: 0.33
+Nodes (6): P1, StatusTag, TechIcon and IconNode, TtlBar, VersionCompare, Zone
+
+### Community 239 - "Đánh giá hiệu quả — [Tên video]"
+Cohesion: 0.40
+Nodes (4): Cải thiện cho video sau, Những điều rút ra, Số liệu, Đánh giá hiệu quả — [Tên video]
+
+### Community 240 - "Kiểm tra chất lượng — [Tên video]"
+Cohesion: 0.40
+Nodes (4): Kiểm tra chất lượng — [Tên video], Lỗi cần sửa, Tổng hợp, Xác nhận
+
+### Community 241 - "theme/emphasis.ts"
+Cohesion: 0.40
+Nodes (4): EMPHASIS, EmphasisState, PULSE_SETTLE_SPRING, PULSE_UP_SPRING
+
+### Community 242 - "renderSideDiagram"
+Cohesion: 0.67
+Nodes (4): ComparisonScene(), renderColumn(), renderSideDiagram(), tradeoffColor()
 
 ## Knowledge Gaps
 - **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
@@ -1136,17 +1206,17 @@ Nodes (3): Audit: before this pass, Emphasis map — Episode 001 (audit and resu
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `calculateMetadata()` connect `calculateMetadata` to `remotion-render/SKILL.md`, `Export to OpenTimelineIO`, `remotion-saas/REFERENCE.md`, `Export to OpenTimelineIO`, `remotion-best-practices/remotion-markup/compositions.md`, `Using calculateMetadata`, `remotion-saas/SKILL.md`, `Adding AI voiceover to a Remotion composition`, `skills/remotion-markup/compositions.md`, `remotion-best-practices/remotion-markup/compositions.md`?**
-  _High betweenness centrality (0.275) - this node is a cross-community bridge._
+- **Why does `calculateMetadata()` connect `calculateMetadata` to `remotion-render/SKILL.md`, `Export to OpenTimelineIO`, `remotion-saas/REFERENCE.md`, `remotion-render/REFERENCE.md`, `Export to OpenTimelineIO`, `remotion-best-practices/remotion-markup/compositions.md`, `skills/remotion-saas/rendering.md`, `skills/remotion-markup/compositions.md`, `remotion-create/REFERENCE.md`?**
+  _High betweenness centrality (0.265) - this node is a cross-community bridge._
 - **Should `react` be split into smaller, more focused modules?**
-  _Cohesion score 0.13277310924369748 - nodes in this community are weakly interconnected._
-- **Why does `remotion` connect `theme/index.ts` to `react`, `package.json`, `types.ts`, `ComponentShowcase/index.tsx`, `remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `skills/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `skills/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `Scene05TradeOffs.tsx`, `calculateMetadata`, `BaseNode.tsx`, `Scene02Problem.tsx`, `Scene06Summary.tsx`, `alignment.ts`, `Scene03Explanation.tsx`, `Scene04RequestFlow.tsx`, `Root.tsx`, `AdvancedSceneShowcase/index.tsx`, `ConnectionAudit.tsx`, `StyleShowcase/index.tsx`, `BlockedConnection.tsx`, `PoolStatusPanel.tsx`?**
-  _High betweenness centrality (0.198) - this node is a cross-community bridge._
+  _Cohesion score 0.11396011396011396 - nodes in this community are weakly interconnected._
+- **Why does `remotion` connect `theme/index.ts` to `react`, `package.json`, `remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `skills/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `skills/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx`, `Scene05TradeOffs.tsx`, `calculateMetadata`, `src_theme_index_base_colors`, `BaseNode.tsx`, `Scene02Problem.tsx`, `Scene06Summary.tsx`, `cues.ts`, `Scene03Explanation.tsx`, `Scene04RequestFlow.tsx`, `FlowConnection.tsx`, `CachingComponentsShowcase/index.tsx`, `Root.tsx`, `ComponentShowcase/index.tsx`, `AdvancedSceneShowcase/index.tsx`, `ConnectionAudit.tsx`, `StyleShowcase/index.tsx`, `typography.ts`, `engine.ts`, `Effects.tsx`, `BlockedConnection.tsx`, `theme/emphasis.ts`, `PoolStatusPanel.tsx`?**
+  _High betweenness centrality (0.170) - this node is a cross-community bridge._
 - **Should `remotion-markup/SKILL.md` be split into smaller, more focused modules?**
   _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
 - **Why does `Keep composition metadata inline` connect `calculateMetadata` to `remotion-interactivity/REFERENCE.md`?**
-  _High betweenness centrality (0.065) - this node is a cross-community bridge._
-- **Should `theme/index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.14095744680851063 - nodes in this community are weakly interconnected._
+  _High betweenness centrality (0.061) - this node is a cross-community bridge._
 - **Should `remotion-markup/REFERENCE.md` be split into smaller, more focused modules?**
   _Cohesion score 0.0392156862745098 - nodes in this community are weakly interconnected._
+- **Should `package.json` be split into smaller, more focused modules?**
+  _Cohesion score 0.06153846153846154 - nodes in this community are weakly interconnected._

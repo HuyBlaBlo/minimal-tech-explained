@@ -66,6 +66,8 @@ export const ROLE_COLORS = {
   probe: "#94A3B8",
   /** Supporting nodes (database, cache, queue, ...): same light slate as the client. */
   neutral: "#E8ECEF",
+  /** Cache (fast copy of data): its own violet hue + its own icon shape (bolt in layers). Never a status colour. */
+  cache: "#C285FF",
 } as const;
 
 export type RoleName = keyof typeof ROLE_COLORS;
@@ -82,6 +84,7 @@ export const ROLE_ON = {
   warning: "#151718",
   probe: "#151718",
   neutral: "#151718",
+  cache: "#151718",
 } as const satisfies Record<RoleName, string>;
 
 /** Role hue as text or thin line on the dark canvas. */
@@ -96,6 +99,7 @@ export const ROLE_INK = {
   warning: "#F5A524",
   probe: "#94A3B8",
   neutral: "#E8ECEF",
+  cache: "#C285FF",
 } as const satisfies Record<RoleName, string>;
 
 /** Light tint a role lifts toward when stressed (focus). */
@@ -110,7 +114,45 @@ export const ROLE_FOCUS = {
   warning: "#FFD79A",
   probe: "#D3DCE8",
   neutral: "#FFFFFF",
+  cache: "#E4C9FF",
 } as const satisfies Record<RoleName, string>;
+
+/**
+ * Zones (labelled region containers, see components/dataflow/Zone): a CALIBRATED tint, not raw opacity.
+ * fill = background blended toward the tone ink by `fill`; border = background blended toward the ink by
+ * `stroke`. Allowed tones: probe (slate), server (cyan), cache (violet), client (white). Never the
+ * load-balancer green, never danger red, never warning amber.
+ */
+export const ZONE = {
+  fill: 0.1,
+  fillFocus: 0.18,
+  stroke: 0.7,
+  strokeFocus: 1,
+  dash: "12 9",
+  /** Label recede at full spotlight dim: blend toward the surface (keeps the label >= 4.5:1 on the dimmed tint). */
+  labelDim: 0.08,
+} as const;
+export type ZoneTone = "probe" | "server" | "cache" | "client";
+export const ZONE_TONES: readonly ZoneTone[] = ["probe", "server", "cache", "client"];
+
+/** Architecture card header: blend of the surface toward the role ink at rest / when done (title ink stays >= 4.5:1). */
+export const CARD_HEADER_TINT = { rest: 0.07, done: 0.1 } as const;
+
+/**
+ * Status tags for cached data. Every tag carries an icon AND a word, never colour alone:
+ * hit = green outline + check, miss = slate outline + hollow circle (NOT red, NOT amber),
+ * stale = amber outline + clock, expired = dimmed + cross, evicted = dimmed + exit arrow.
+ */
+export type StatusTagKind = "hit" | "miss" | "stale" | "expired" | "evicted";
+export const STATUS_TAG_ROLE: Record<StatusTagKind, RoleName> = {
+  hit: "success",
+  miss: "probe",
+  stale: "warning",
+  expired: "probe",
+  evicted: "probe",
+};
+/** Expired / evicted chips are dimmed: their ink is the muted text colour blended this far toward the surface. */
+export const STATUS_TAG_DIM_BLEND = 0.15;
 
 /** Pool / network container: neutral slate dashed outline (effective colour is stroke at this opacity over the canvas). */
 export const POOL_STROKE = "#94A3B8";

@@ -13,6 +13,7 @@ import { Scene06Summary, SCENE_06_FRAMES } from "./compositions/001-load-balance
 import { ConnectionShowcase } from "./compositions/ConnectionShowcase";
 import { Episode001Thumbnail, THUMB_HEIGHT, THUMB_WIDTH } from "./compositions/001-load-balancer/Thumbnail";
 import { Episode001Master, MASTER_FRAMES } from "./compositions/001-load-balancer/Master";
+import { CachingComponentsShowcase, CACHING_SHOWCASE_FRAMES } from "./compositions/CachingComponentsShowcase";
 import { StyleShowcase, STYLE_SHOWCASE_FRAMES } from "./compositions/StyleShowcase";
 import { ConnectionAudit } from "./components/diagrams";
 import { LAYOUT } from "./theme";
@@ -51,7 +52,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="ComponentShowcase"
         component={ComponentShowcase}
-        durationInFrames={600}
+        durationInFrames={690}
         fps={LAYOUT.fps}
         width={LAYOUT.width}
         height={LAYOUT.height}
@@ -102,6 +103,17 @@ export const RemotionRoot: React.FC = () => {
         id="StyleShowcase"
         component={StyleShowcase}
         durationInFrames={STYLE_SHOWCASE_FRAMES}
+        fps={LAYOUT.fps}
+        width={LAYOUT.width}
+        height={LAYOUT.height}
+      />
+
+      {/* Caching component set: generic specimens for Episode 002 and later (no episode scene) */}
+      <Composition
+        id="CachingComponentsShowcase"
+        component={CachingComponentsShowcase}
+        defaultProps={{ audit: false, auditLayout: false }}
+        durationInFrames={CACHING_SHOWCASE_FRAMES}
         fps={LAYOUT.fps}
         width={LAYOUT.width}
         height={LAYOUT.height}

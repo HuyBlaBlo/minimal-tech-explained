@@ -105,3 +105,16 @@ Steps:
 3. In the scene, wrap each emphasised component in `<Emphasis target="...">` and pass the value as `emphasis`.
 4. Scrub the Studio around each window: before / start+7 (full) / end+11 (released). Check that no line, label or packet moved.
 5. Run `npm run lint`, the connection audit and `node scripts/check-raw-colors.mjs`.
+
+## 6. Data-flow components and emphasis (caching set)
+
+Every `src/components/dataflow/` component takes the same emphasis inputs as the rest of the library: `emphasis` (0..1 or the value from `useEmphasis()`), `emphasisTarget` (an id in the scene track) and `state` (`idle`, `dim`, `focus`, `done`, `alert`). Targets to track in `emphasis.ts`: a node, a lane (`LaneBranch.emphasisTarget`), a zone, a table (`DataTable emphasisTarget`), a card, a tag.
+
+| State | Zone | Icon / IconNode | Table / BrowserWindow | ComponentCard | StatusTag | Lane |
+| --- | --- | --- | --- | --- | --- | --- |
+| focus | brighter border + tint | lighter icon, one soft glow, content pulse | brighter frame, glow | header turns solid (wipe), ring | brighter outline | thicker line, glow |
+| dim | tint and label recede (calibrated, label stays 4.5:1) | colours blend toward the surface | frame recedes | tint recedes | chip recedes | line recedes |
+| done | slightly lifted border | slightly lifted icon | slightly lifted frame | thin ring | lifted | unchanged |
+| alert | red ring pulse | red icon + glow | red frame | red outline | red outline | red glow |
+
+Rules: one PRIMARY window at a time, so at most one element glows. Use `alert` only for danger (not for eviction, a miss or a stale entry: those have their own tags). Row state changes inside a table (hit, stale, expired, evicted) are NOT emphasis: they are data events (`TableRow.events`); a table-level focus window can run at the same time to point at the table while its rows change.

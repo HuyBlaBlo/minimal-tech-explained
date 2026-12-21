@@ -113,6 +113,36 @@ Every lane has its own origin dot on the node edge (no shared junctions); lanes 
 - Match the channel palette, but thumbnail legibility takes priority over exact in-video layout.
 - Use original diagrams and properly licensed assets.
 
+## Caching and data-flow roles (added for Episode 002 and later)
+
+Components live in `src/components/dataflow/`; every colour comes from `src/theme/colors.ts`. See `docs/COMPONENT_CATALOG.md`.
+
+| Role / token | Value | Use |
+| --- | --- | --- |
+| `cache` (`ROLE_COLORS`, `ROLE_INK`, `ROLE_FOCUS`, `ROLE_ON`) | violet `#C285FF` (focus tint `#E4C9FF`, text on a solid fill `#151718`) | The cache only: its own icon (a bolt over two layers), its zone, its table frame, the TTL bar. Never a status colour. |
+| Database | existing `neutral` role (white outline) | Unchanged. The cylinder icon tells it apart from the cache. |
+| `ZONE` | tint 0.10, focus tint 0.18, border 0.70, label recede 0.08 | Labelled region containers: calibrated blend of the canvas toward the tone ink, never raw opacity. Tones: `probe`, `server`, `cache`, `client`. Never LB green, danger red or warning amber. |
+| `CARD_HEADER_TINT` | rest 0.07, done 0.10 | Architecture card header tint. It turns solid only in focus. |
+| `STATUS_TAG_ROLE` | see below | Status tags for cached data. |
+
+### Status tags (icon + word, never colour alone)
+
+| Tag | Look | Icon |
+| --- | --- | --- |
+| Hit | green outline chip | check |
+| Miss | slate outline chip (NOT red, NOT amber) | hollow circle |
+| Stale | amber outline chip (a warning) | clock |
+| Expired | dimmed, dashed, struck through | cross |
+| Evicted | dimmed, dashed | arrow leaving a bracket |
+
+### Rules for the data-flow set
+
+- No vendor or brand logos. Icons are original outline drawings; product names appear as plain text only.
+- No numbers by default. Keys, values, TTLs, sizes and counts are free text supplied by the scene. A TTL column or bar shows an `example` tag unless the scene sets `ttlSourced` / `sourced` for a verified value.
+- Minimum text size 22 px (monospace keys too). Contrast and colour-blind results for every new token and state: `node scripts/check-palette.mjs`.
+- Solid fill stays reserved for the single most important element (the LB node, or a focused architecture card header). Glow only on the single focused element; never on a line that is not the focused element.
+- Colour-blind note: the cache violet and the server cyan converge under deuteranopia, so the cache is always told apart by its icon, its label and its outline-versus-icon shape as well.
+
 ## Visual acceptance check
 
 Before approving a scene: verify typography, safe zones, spacing, node geometry, arrow direction, packet alignment, contrast, clipping, and mobile readability. Always inspect the rendered MP4 before publishing.
